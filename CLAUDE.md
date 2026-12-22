@@ -1,0 +1,35 @@
+# Plotblock – Werkstatt für die Shorts
+
+YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). Deutsche Kurzgeschichten in Klötzchen-Optik. Hauptfigur **Kubi**: Sturkopf, türkise Haare, lila Hoodie, hört nie auf andere. Zweite Figur: **der alte Kubi**, genervt, Brille, weißer Bart.
+
+## Stand der Freigabe
+- **Alle Uploads bleiben PRIVAT.** Nur Louis stellt das um, und zwar im Chat. Den Zapier-Workflow dafür nie von allein ändern.
+- Offen: Kinder-Angabe bei YouTube und die Frage, wem das zweite Konto im Drive-Ordner gehört.
+
+## Ablauf für eine neue Folge
+1. `./setup.sh` (lädt Sprachmodelle, dauert ein paar Minuten).
+2. **Auswerten:** Aufrufe und Verlauf der letzten Folgen über Zapier lesen (YouTube „Get Report“, `video_top` und `video_traffic_source_type`; Videodaten per GET `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=...`). Zahlen in `folgen.json` eintragen. Erkenntnisse erst ab etwa 5 veröffentlichten Folgen ableiten, vorher als Vermutung kennzeichnen. Private Videos haben keine aussagekräftigen Zahlen.
+3. **Idee:** 5 Ideen notieren, die beste nehmen. Sie darf keiner früheren Folge ähneln (`folgen.json`): anderer Ort, anderes Problem, andere Art von Wendung. Nicht dieselbe Vorlage neu füllen, denn YouTube vergütet Massenware nicht.
+4. **Bauen:** Ordner `folgen/<nr>-<titel>/` mit `folge.json`, `szene.js`, `ton.py`. Vorbild ist `folgen/001-der-rote-knopf`.
+   - Erst `folge.json` mit den Zeilen schreiben, dann `python3 werkzeuge/stimmen.py folgen/<nr>`. Zeilen unter Treffer 0.8 umformulieren.
+   - Danach Szenenschnitte (`szenen`) und `start` an die echten Längen anpassen. `szenen_echt` weglassen, das gibt es nur bei Folge 1.
+   - `python3 werkzeuge/zeitplan.py folgen/<nr>` ohne WARNUNG.
+   - `szene.js`: neue Kulissen aus `box`, `cyl`, `makeSign`; Figuren aus `makeKubi(alt)`. Bei `zeilen` ist `wer` entweder `k` (Kubi) oder `o` (alter Kubi).
+   - `ton.py`: Musik und Geräusche aus `werkzeuge/tonlib.py`.
+5. **Prüfen vor dem Rendern:** `python3 werkzeuge/rendern.py folgen/<nr> bilder <Zeiten>` mit mindestens 2 Bildern pro Szene, Bild ansehen. Köpfe und Schilder nicht abgeschnitten, Untertitel lesbar, letztes Bild passt zum ersten.
+6. `python3 folgen/<nr>/ton.py`, dann `python3 werkzeuge/rendern.py folgen/<nr> video`. Fertiges Video auf Länge, Ton und ein paar Bilder prüfen.
+7. **Ablegen:** committen und auf `main` pushen, dann in Zapier „Google Drive: Upload File“ mit
+   - Datei: `https://raw.githubusercontent.com/frisch225/plotblock/main/videos/<Titel, URL-kodiert>.mp4`
+   - Ordner: `1Y976fnPqBvjA1Azaoy9w7pGnUPMwTp5B` („Plotblock Shorts fertig“)
+   - Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ lädt es dann hoch. Nie zusätzlich direkt hochladen, sonst gibt es die Folge doppelt.
+8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
+
+## Regeln für die Geschichten
+- 20 bis 35 Sekunden, Hochformat 1080 x 1920, 30 Bilder pro Sekunde.
+- In den ersten 2 Sekunden Konflikt oder Rätsel im Bild. Alle 3 bis 5 Sekunden passiert etwas.
+- Am Ende eine Wendung, möglichst als Endlosschleife. Auch ohne Ton verständlich.
+- Kurze gesprochene Sätze, höchstens 3 Figuren und 2 Orte.
+- Keine Marken, bekannten Figuren, echten Personen, Gewalt, Politik oder gefährliches Nachmachen. „Roblox“ nirgends schreiben.
+
+## Wenn etwas nicht klappt
+Höchstens zwei Anläufe pro Fehler. Lieber keine Folge als eine schlechte: Stand pushen und kurz melden, woran es hängt. Pro Lauf genau eine Folge.

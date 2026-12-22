@@ -1,0 +1,9 @@
+node_modules/
+.stimme/
+.modelle/
+seg/
+mix.wav
+pruefung.jpg
+__pycache__/
+package-lock.json
+package.json

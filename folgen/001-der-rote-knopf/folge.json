@@ -1,0 +1,167 @@
+{
+ "nr": 1,
+ "titel": "Der rote Knopf",
+ "beschreibung": "Kubi sieht ein Schild: NICHT DRÜCKEN! Natürlich drückt er.\n\n#shorts #plottwist #animation",
+ "szenen": [
+  0,
+  1.5,
+  2.65,
+  5.0,
+  6.5,
+  8.0,
+  9.45,
+  10.72,
+  14.02,
+  15.55,
+  17.55,
+  20.6,
+  23.95,
+  25.2,
+  26.2
+ ],
+ "szenen_echt": [
+  0.0,
+  1.5,
+  3.2666666666666666,
+  5.2,
+  6.7,
+  9.133333333333333,
+  10.566666666666666,
+  11.833333333333334,
+  15.133333333333333,
+  16.833333333333332,
+  18.833333333333332,
+  21.866666666666667,
+  25.2,
+  26.466666666666665,
+  27.466666666666665
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Boah! Ein Knopf!",
+   "untertitel": [
+    "BOAH!",
+    "EIN KNOPF!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0.18
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Nicht drücken?",
+   "untertitel": [
+    "NICHT DRÜCKEN?"
+   ],
+   "gefuehl": 0.6,
+   "start": 1.62
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Mir sagt keiner, was ich nicht darf!",
+   "untertitel": [
+    "MIR SAGT KEINER,",
+    "WAS ICH NICHT DARF!"
+   ],
+   "gefuehl": 0.7,
+   "start": 2.8
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Siehste? Passiert gar nix.",
+   "untertitel": [
+    "SIEHSTE?",
+    "PASSIERT GAR NIX."
+   ],
+   "gefuehl": 0.6,
+   "start": 6.55
+  },
+  {
+   "id": "aah",
+   "wer": "k",
+   "text": "",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 0,
+   "start": 8.75,
+   "schrei": 1.08
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Ich hab es dir doch extra aufgeschrieben!",
+   "untertitel": [
+    "ICH HAB ES DIR",
+    "DOCH EXTRA",
+    "AUFGESCHRIEBEN!"
+   ],
+   "gefuehl": 0.95,
+   "start": 10.95,
+   "hall": true
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Hä? Wer bist du denn?",
+   "untertitel": [
+    "HÄ?",
+    "WER BIST DU DENN?"
+   ],
+   "gefuehl": 0.7,
+   "start": 14.12,
+   "hall": true
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Ich bin du. Von gestern.",
+   "untertitel": [
+    "ICH BIN DU.",
+    "VON GESTERN."
+   ],
+   "gefuehl": 0.5,
+   "start": 15.68,
+   "hall": true
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Jetzt bist du dran. Endlich Feierabend!",
+   "untertitel": [
+    "JETZT BIST DU DRAN.",
+    "ENDLICH FEIERABEND!"
+   ],
+   "gefuehl": 0.7,
+   "start": 17.75,
+   "hall": true
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Dann schreib ich es eben deutlicher!",
+   "untertitel": [
+    "DANN SCHREIB ICH",
+    "ES EBEN DEUTLICHER!"
+   ],
+   "gefuehl": 0.7,
+   "start": 20.95,
+   "hall": true
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Oh nein.",
+   "untertitel": [
+    "OH NEIN."
+   ],
+   "gefuehl": 0.7,
+   "start": 24.25,
+   "hall": true
+  }
+ ]
+}
