@@ -1,7 +1,30 @@
 {
  "folgen": [
-  {"nr": 1, "titel": "Der rote Knopf", "datum": "2026-12-22", "idee": "Kubi drückt den verbotenen Knopf, fällt in den Keller und muss selbst das Schild malen. Endlosschleife.", "orte": ["Knopfraum", "Schilderkeller"], "laenge_s": 27.5, "einstieg": "Riesiger Knopf und Schild sofort im Bild", "youtube_id": null, "zahlen": {}}
+  {
+   "nr": 1,
+   "titel": "Der rote Knopf",
+   "datum": "2026-12-22",
+   "idee": "Kubi drückt den verbotenen Knopf, fällt in den Keller und muss selbst das Schild malen. Endlosschleife.",
+   "orte": [
+    "Knopfraum",
+    "Schilderkeller"
+   ],
+   "laenge_s": 27.5,
+   "einstieg": "Riesiger Knopf und Schild sofort im Bild",
+   "youtube_id": "oPqhgAr70oA",
+   "zahlen": {},
+   "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
+   "hinweis": "oPqhgAr70oA (alte Stimmen) hat Louis am 22.12.2026 selbst veröffentlicht. GUXGFgRU1Sk (neue Stimmen) ist privat. Nicht beide gleichzeitig öffentlich."
+  }
  ],
  "ideen": [],
- "erkenntnisse": []
+ "erkenntnisse": [],
+ "andere_videos": [
+  {
+   "titel": "Die Oma die nie aufgibt v2",
+   "youtube_id": "Hmah6AVEkoY",
+   "datum": "2026-12-22",
+   "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen."
+  }
+ ]
 }
