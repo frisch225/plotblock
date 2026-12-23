@@ -40,4 +40,4 @@ else:
     assert all(p.wait()==0 for p in ps); fs=[f'{D}/seg/s{i:02d}.mp4' for i in range(n)]; assert all(map(os.path.exists,fs)),'Szene fehlt'
     open(D+'/seg/liste.txt','w').write(''.join(f"file '{f}'\n" for f in fs))
     t=re.sub(r'[<>:"/\\|?*]','',json.load(open(D+'/folge.json'))['titel']); o=f'{ROOT}/videos/{t}.mp4'; os.makedirs(ROOT+'/videos',exist_ok=True)
-    subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',D+'/seg/liste.txt','-i',D+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',o],check=True); print(o)
+    subprocess.run(['ffmpeg','-y','-v','error','-f','concat','-safe','0','-i',D+'/seg/liste.txt','-i',D+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14.5:TP=-1.5:LRA=11','-ar','44100','-c:a','aac','-b:a','192k','-movflags','+faststart',o],check=True); print(o)

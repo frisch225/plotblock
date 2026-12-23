@@ -167,9 +167,11 @@ function caption(t) {
 }
 // start(pose): pose(t, T) sets the whole picture for scene time t (T = real time, for mouths).
 // blitz: scene times at which the picture flashes white for a moment.
-function start(pose, { blitz = [] } = {}) {
+// bild(t): draws the 3D picture itself (e.g. split screen) and returns true; otherwise the normal view is drawn.
+// nach(og, t): paints on the finished 2D picture, under the captions.
+function start(pose, { blitz = [], bild = null, nach = null } = {}) {
   window.frame = (T, q = .93) => {
-    const t = unwarp(T); pose(t, T); R.render(scene, cam); og.drawImage(R.domElement, 0, 0); caption(T);
+    const t = unwarp(T); pose(t, T); if (!(bild && bild(t))) R.render(scene, cam); og.drawImage(R.domElement, 0, 0); if (nach) nach(og, t); caption(T);
     if (blitz.some(b => t > b - 1e-3 && t < b + .06)) { og.fillStyle = 'rgba(255,255,255,.55)'; og.fillRect(0, 0, W, H); }
     return out.toDataURL('image/jpeg', q);
   };

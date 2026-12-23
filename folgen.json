@@ -19,6 +19,21 @@
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "oPqhgAr70oA (alte Stimmen) ist öffentlich und bleibt es, weil sie Aufrufe hat. GUXGFgRU1Sk (neue Stimmen) bleibt privat, nicht veröffentlichen."
+  },
+  {
+   "nr": 2,
+   "titel": "Mein Spiegelbild ist weg",
+   "datum": "2026-12-23",
+   "idee": "Kubi findet sein Spiegelbild nicht. Auf dem Glas steht „Du kommst zu spät“. Wendung: Er selbst ist das Spiegelbild und kommt beim Nachmachen immer zu spät. Licht aus, alles vergessen, Endlosschleife.",
+   "orte": [
+    "Bad",
+    "Bad im Spiegel"
+   ],
+   "laenge_s": 27.2,
+   "einstieg": "Panik vor leerem Spiegel, erster Satz nennt das Rätsel",
+   "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
+   "youtube_id": null,
+   "zahlen": {}
   }
  ],
  "ideen": [],

@@ -1,0 +1,133 @@
+{
+ "nr": 2,
+ "titel": "Mein Spiegelbild ist weg",
+ "beschreibung": "Kubi schaut in den Spiegel. Und da ist niemand.\n\n#shorts #plottwist #animation",
+ "szenen": [
+  0,
+  2.0,
+  4.6,
+  7.4,
+  10.1,
+  11.9,
+  13.2,
+  15.8,
+  17.5,
+  21.4,
+  23.2,
+  24.9,
+  26.1,
+  27.1,
+  28.1
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Mein Spiegelbild ist weg!",
+   "untertitel": [
+    "MEIN SPIEGELBILD",
+    "IST WEG!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Wofür denn zu spät?",
+   "untertitel": [
+    "WOFÜR DENN",
+    "ZU SPÄT?"
+   ],
+   "gefuehl": 0.7,
+   "start": 4.9
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Da kommt jemand!",
+   "untertitel": [
+    "DA KOMMT JEMAND!"
+   ],
+   "gefuehl": 0.8,
+   "start": 8.45
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Wer bist du denn?",
+   "untertitel": [
+    "WER BIST DU DENN?"
+   ],
+   "gefuehl": 0.8,
+   "start": 12.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Ich bin Kubi. Und du bist mein Spiegelbild!",
+   "untertitel": [
+    "ICH BIN KUBI.",
+    "UND DU BIST",
+    "MEIN SPIEGELBILD!"
+   ],
+   "gefuehl": 0.5,
+   "start": 13.3,
+   "stimme": "k",
+   "tonhoehe": 0.87
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Schon wieder zu spät!",
+   "untertitel": [
+    "SCHON WIEDER",
+    "ZU SPÄT!"
+   ],
+   "gefuehl": 0.7,
+   "start": 21.55,
+   "stimme": "k",
+   "tonhoehe": 0.87
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Morgen bitte pünktlich!",
+   "untertitel": [
+    "MORGEN BITTE",
+    "PÜNKTLICH!"
+   ],
+   "gefuehl": 0.5,
+   "start": 23.35,
+   "stimme": "k",
+   "tonhoehe": 0.87
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Nein, warte!",
+   "untertitel": [
+    "NEIN, WARTE!"
+   ],
+   "gefuehl": 0.95,
+   "start": 24.95
+  }
+ ],
+ "szenen_echt": [
+  0,
+  2.0,
+  4.6,
+  6.5,
+  9.2,
+  11.0,
+  12.3,
+  14.9,
+  16.6,
+  20.5,
+  22.3,
+  24.0,
+  25.2,
+  26.2,
+  27.2
+ ]
+}
