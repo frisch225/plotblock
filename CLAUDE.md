@@ -4,7 +4,8 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 
 ## Stand der Freigabe (23.12.2026)
 - **Produktionsläufe laden immer PRIVAT hoch.** Veröffentlichen ist nicht ihre Aufgabe.
-- Louis möchte, dass jeden Tag um 16:45 Uhr das älteste private Video automatisch öffentlich wird. Dafür gibt es den Zapier-Workflow „Plotblock: täglich ein Video aus dem Vorrat veröffentlichen“. Er ist noch AUS, bis Louis die Kinder-Angabe gemacht hat. Nur in seinem Chat ändern.
+- Louis möchte, dass jeden Tag um 16:45 Uhr das älteste private Video automatisch öffentlich wird. Dafür gibt es den Zapier-Workflow „Plotblock: täglich ein Video aus dem Vorrat veröffentlichen“. Er ist seit 23.12.2026 an. Nur Louis lässt ihn ändern, im Chat.
+- Kinder-Angabe von Louis: **nicht speziell für Kinder**. Deshalb Geschichten für Jugendliche und Erwachsene schreiben (Alltag, Ironie, Spannung), Kinder nicht gezielt ansprechen.
 - `louisfrische2.2@gmail.com` und das Oma-Video gehören Louis.
 - Vorrat: höchstens 10 private Videos. Will Louis eins zurückhalten, stellt er es auf „nicht gelistet“.
 
