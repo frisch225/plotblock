@@ -2,9 +2,11 @@
 
 YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). Deutsche Kurzgeschichten in Klötzchen-Optik. Hauptfigur **Kubi**: Sturkopf, türkise Haare, lila Hoodie, hört nie auf andere. Zweite Figur: **der alte Kubi**, genervt, Brille, weißer Bart.
 
-## Stand der Freigabe
-- **Alle Uploads bleiben PRIVAT.** Nur Louis stellt das um, und zwar im Chat. Den Zapier-Workflow dafür nie von allein ändern.
-- Offen: Kinder-Angabe bei YouTube und die Frage, wem das zweite Konto im Drive-Ordner gehört.
+## Stand der Freigabe (23.12.2026)
+- **Produktionsläufe laden immer PRIVAT hoch.** Veröffentlichen ist nicht ihre Aufgabe.
+- Louis möchte, dass jeden Tag um 16:45 Uhr das älteste private Video automatisch öffentlich wird. Dafür gibt es den Zapier-Workflow „Plotblock: täglich ein Video aus dem Vorrat veröffentlichen“. Er ist noch AUS, bis Louis die Kinder-Angabe gemacht hat. Nur in seinem Chat ändern.
+- `louisfrische2.2@gmail.com` und das Oma-Video gehören Louis.
+- Vorrat: höchstens 10 private Videos. Will Louis eins zurückhalten, stellt er es auf „nicht gelistet“.
 
 ## Ablauf für eine neue Folge
 1. `./setup.sh` (lädt Sprachmodelle, dauert ein paar Minuten).
