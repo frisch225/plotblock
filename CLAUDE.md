@@ -8,7 +8,7 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 
 ## Ablauf für eine neue Folge
 1. `./setup.sh` (lädt Sprachmodelle, dauert ein paar Minuten).
-2. **Auswerten:** Aufrufe und Verlauf der letzten Folgen über Zapier lesen (YouTube „Get Report“, `video_top` und `video_traffic_source_type`; Videodaten per GET `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=...`). Zahlen in `folgen.json` eintragen. Erkenntnisse erst ab etwa 5 veröffentlichten Folgen ableiten, vorher als Vermutung kennzeichnen. Private Videos haben keine aussagekräftigen Zahlen.
+2. **Auswerten:** Aufrufe und Verlauf der letzten Folgen über Zapier lesen (YouTube „Get Report“, `video_top` mit `averageViewDuration` und `averageViewPercentage` sowie `video_traffic_source_type`; Daten kommen 1 bis 2 Tage später, `sort_by` nur als `-views` oder weglassen; Videodaten per GET `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=...`). Zahlen in `folgen.json` eintragen. Erkenntnisse erst ab etwa 5 veröffentlichten Folgen ableiten, vorher als Vermutung kennzeichnen. Private Videos haben keine aussagekräftigen Zahlen.
 3. **Idee:** 5 Ideen notieren, die beste nehmen. Sie darf keiner früheren Folge ähneln (`folgen.json`): anderer Ort, anderes Problem, andere Art von Wendung. Nicht dieselbe Vorlage neu füllen, denn YouTube vergütet Massenware nicht.
 4. **Bauen:** Ordner `folgen/<nr>-<titel>/` mit `folge.json`, `szene.js`, `ton.py`. Vorbild ist `folgen/001-der-rote-knopf`.
    - Erst `folge.json` mit den Zeilen schreiben, dann `python3 werkzeuge/stimmen.py folgen/<nr>`. Zeilen unter Treffer 0.8 umformulieren.
@@ -26,7 +26,9 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 
 ## Regeln für die Geschichten
 - 20 bis 35 Sekunden, Hochformat 1080 x 1920, 30 Bilder pro Sekunde.
-- In den ersten 2 Sekunden Konflikt oder Rätsel im Bild. Alle 3 bis 5 Sekunden passiert etwas.
+- **Einstieg:** Die Handlung läuft im ersten Bild schon (Flucht, Sturz, Streit, etwas geht schief), niemand kommt erst herein. Starker Gesichtsausdruck, viel Bewegung. Der erste gesprochene Satz beginnt vor Sekunde 0,3 und nennt die ganze Lage so, dass man das Warum wissen will.
+- Alle 3 bis 5 Sekunden passiert etwas. Möglichst zwei Figuren, die gegeneinander arbeiten.
+- Titel macht neugierig und verrät die Wendung nicht. Keine Versionsnummern im Dateinamen, denn er wird zum Titel.
 - Am Ende eine Wendung, möglichst als Endlosschleife. Auch ohne Ton verständlich.
 - Kurze gesprochene Sätze, höchstens 3 Figuren und 2 Orte.
 - Keine Marken, bekannten Figuren, echten Personen, Gewalt, Politik oder gefährliches Nachmachen. „Roblox“ nirgends schreiben.
