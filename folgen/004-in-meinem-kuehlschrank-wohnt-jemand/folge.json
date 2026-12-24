@@ -1,0 +1,152 @@
+{
+ "nr": 4,
+ "titel": "In meinem Kühlschrank wohnt jemand",
+ "beschreibung": "Jede Nacht verschwindet Kubis Pudding. Heute stellt er eine Falle.\n\n#shorts #plottwist #animation",
+ "szenen": [
+  0,
+  2.35,
+  5.0,
+  7.3,
+  9.9,
+  11.7,
+  14.1,
+  16.2,
+  18.7,
+  21.6,
+  24.7,
+  26.1,
+  29.1,
+  32.3
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "In meinem Kühlschrank wohnt jemand!",
+   "untertitel": [
+    "IN MEINEM",
+    "KÜHLSCHRANK",
+    "WOHNT JEMAND!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Und er klaut jede Nacht meinen Pudding!",
+   "untertitel": [
+    "UND ER KLAUT",
+    "JEDE NACHT",
+    "MEINEN PUDDING!"
+   ],
+   "gefuehl": 0.8,
+   "start": 2.62
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Heute Nacht schnappe ich ihn mir!",
+   "untertitel": [
+    "HEUTE NACHT",
+    "SCHNAPPE ICH",
+    "IHN MIR!"
+   ],
+   "gefuehl": 0.7,
+   "start": 5.35
+  },
+  {
+   "id": "aah",
+   "wer": "k",
+   "text": "",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 0,
+   "start": 9.98,
+   "schrei": 1.08
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Da ist ja noch eine Tür!",
+   "untertitel": [
+    "DA IST JA",
+    "NOCH EINE TÜR!"
+   ],
+   "gefuehl": 0.8,
+   "start": 12.75
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Du Dieb! Jetzt hab ich dich!",
+   "untertitel": [
+    "DU DIEB!",
+    "JETZT HAB",
+    "ICH DICH!"
+   ],
+   "gefuehl": 0.9,
+   "start": 14.25
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Dieb? Das ist mein Kühlschrank!",
+   "untertitel": [
+    "DIEB?",
+    "DAS IST MEIN",
+    "KÜHLSCHRANK!"
+   ],
+   "gefuehl": 0.7,
+   "start": 16.4
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Wann warst du denn das letzte Mal einkaufen?",
+   "untertitel": [
+    "WANN WARST DU",
+    "DENN DAS LETZTE",
+    "MAL EINKAUFEN?"
+   ],
+   "gefuehl": 0.5,
+   "start": 18.95
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Einkaufen? Der wird doch von alleine voll!",
+   "untertitel": [
+    "EINKAUFEN?",
+    "DER WIRD DOCH",
+    "VON ALLEINE VOLL!"
+   ],
+   "gefuehl": 0.7,
+   "start": 21.75
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Und der Pudding gehört mir!",
+   "untertitel": [
+    "UND DER PUDDING",
+    "GEHÖRT MIR!"
+   ],
+   "gefuehl": 0.8,
+   "start": 26.2
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Das ist kein Pudding. Das ist Senf.",
+   "untertitel": [
+    "DAS IST",
+    "KEIN PUDDING.",
+    "DAS IST SENF."
+   ],
+   "gefuehl": 0.5,
+   "start": 29.35
+  }
+ ]
+}
