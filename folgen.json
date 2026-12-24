@@ -59,7 +59,8 @@
    "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "",
-   "zahlen": {}
+   "zahlen": {},
+   "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive, aber NICHT auf YouTube (Stand 24.12.2026 03:23). Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ scheiterte zweimal (03:03 und 03:16) beim Schritt upload-private-youtube-video: „This action has been throttled without retry“. Die Datei liegt deshalb zweimal in Drive (17UOmNgL5mn1pueaaZg396i52WNlaVw2t und 1pHRw77V0Po5NZlcxKcd7ebbQvp6b7WBb). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis sie schon hochgeladen hat. youtube_id nachtragen."
   }
  ],
  "ideen": [],
