@@ -76,7 +76,8 @@
    "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "",
-   "zahlen": {}
+   "zahlen": {},
+   "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive (17OO-lJju0jCh2UuEeOzeb26F7uwsK6LA), aber NICHT auf YouTube (Stand 24.12.2026 06:19). Der Workflow scheiterte um 06:06 wie bei Folge 3 mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt, damit nichts doppelt hochgeladen wird. Zapier-Hilfe: Im kostenlosen Tarif und in der Testphase sind höchstens 5 YouTube-Uploads in 24 Stunden erlaubt, danach 24 Stunden warten und den Lauf wiederholen. Ob das hier die Ursache ist, ist NICHT belegt (in den 24 Stunden davor gab es nur einen erfolgreichen Upload). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis Folge 3 und 4 schon hochgeladen hat. youtube_id nachtragen. Achtung: Drive macht aus „Kühlschrank“ beim Hochladen „Kuhlschrank“, der Name wurde sofort berichtigt."
   }
  ],
  "ideen": [],
