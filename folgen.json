@@ -13,12 +13,17 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-23 22:00",
-    "aufrufe": 1459,
+    "stand": "2026-12-24 ca. 03:45",
+    "aufrufe": 1547,
     "likes": 15
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
-   "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen."
+   "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
+   "zahlen_neue_stimmen": {
+    "stand": "2026-12-24 ca. 03:45",
+    "aufrufe": 4,
+    "likes": 0
+   }
   },
   {
    "nr": 2,
@@ -33,13 +38,34 @@
    "einstieg": "Panik vor leerem Spiegel, erster Satz nennt das Rätsel",
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
-   "zahlen": {},
+   "zahlen": {
+    "stand": "2026-12-24 ca. 03:45",
+    "aufrufe": 928,
+    "likes": 9
+   },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
+  },
+  {
+   "nr": 3,
+   "titel": "Mein Navi lügt",
+   "datum": "2026-12-24",
+   "idee": "Kubi will zum Strand und macht aus Trotz immer das Gegenteil von dem, was sein Navi sagt. Das Navi sagt aber die ganze Zeit die Wahrheit: Am Funkgerät sitzt der alte Kubi, sein Zahnarzt, und lotst ihn so in die Praxis. Im Stuhl klappt derselbe Trick noch einmal („Dann lass ihn zu.“ „Niemals!“).",
+   "orte": [
+    "Straße (Wiese, Schnee)",
+    "Zahnarztpraxis"
+   ],
+   "laenge_s": 31.0,
+   "einstieg": "Schleudernde Autofahrt, erster Satz nennt die ganze Lage",
+   "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
+   "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
+   "youtube_id": "",
+   "zahlen": {}
   }
  ],
  "ideen": [],
  "erkenntnisse": [
-  "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen."
+  "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
+  "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 5 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4)."
  ],
  "andere_videos": [
   {
@@ -48,8 +74,8 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-23 22:00",
-    "aufrufe": 2753,
+    "stand": "2026-12-24 ca. 03:45",
+    "aufrufe": 2987,
     "likes": 12
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
