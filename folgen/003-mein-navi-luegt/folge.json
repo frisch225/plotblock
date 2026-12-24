@@ -1,0 +1,171 @@
+{
+ "nr": 3,
+ "titel": "Mein Navi lügt",
+ "beschreibung": "Kubi will zum Strand. Sein Navi hat da einen eigenen Plan.\n\n#shorts #plottwist #animation",
+ "szenen": [
+  0,
+  2.9,
+  5.9,
+  7.9,
+  9.7,
+  12.1,
+  13.9,
+  15.6,
+  17.4,
+  19.4,
+  20.5,
+  21.8,
+  24.0,
+  25.8,
+  28.6,
+  31.0
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Mein Navi lügt mich seit drei Stunden an!",
+   "untertitel": [
+    "MEIN NAVI",
+    "LÜGT MICH",
+    "SEIT DREI",
+    "STUNDEN AN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Zum Strand bitte rechts abbiegen.",
+   "untertitel": [
+    "ZUM STRAND",
+    "BITTE RECHTS",
+    "ABBIEGEN."
+   ],
+   "gefuehl": 0.35,
+   "start": 3.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Rechts? Also fahr ich links!",
+   "untertitel": [
+    "RECHTS?",
+    "ALSO FAHR ICH",
+    "LINKS!"
+   ],
+   "gefuehl": 0.7,
+   "start": 6.0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Bitte sofort umdrehen.",
+   "untertitel": [
+    "BITTE SOFORT",
+    "UMDREHEN."
+   ],
+   "gefuehl": 0.35,
+   "start": 9.95
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Das hättest du wohl gern!",
+   "untertitel": [
+    "DAS HÄTTEST DU",
+    "WOHL GERN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 12.25
+  },
+  {
+   "id": "aah",
+   "wer": "k",
+   "text": "",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 0,
+   "start": 14.35,
+   "schrei": 1.08
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Das klappt jedes Mal.",
+   "untertitel": [
+    "DAS KLAPPT",
+    "JEDES MAL."
+   ],
+   "gefuehl": 0.5,
+   "start": 15.95
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Endlich! Der Strand!",
+   "untertitel": [
+    "ENDLICH!",
+    "DER STRAND!"
+   ],
+   "gefuehl": 0.9,
+   "start": 17.8
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Der Zahnarzt?",
+   "untertitel": [
+    "DER ZAHNARZT?!"
+   ],
+   "gefuehl": 0.9,
+   "start": 20.65
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Du machst doch immer das Gegenteil!",
+   "untertitel": [
+    "DU MACHST",
+    "DOCH IMMER",
+    "DAS GEGENTEIL!"
+   ],
+   "gefuehl": 0.7,
+   "start": 22.35
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Ich mach den Mund nicht auf!",
+   "untertitel": [
+    "ICH MACH DEN",
+    "MUND NICHT AUF!"
+   ],
+   "gefuehl": 0.8,
+   "start": 24.15
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Gut. Dann lass ihn zu.",
+   "untertitel": [
+    "GUT.",
+    "DANN LASS IHN ZU."
+   ],
+   "gefuehl": 0.5,
+   "start": 25.92
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Niemals!",
+   "untertitel": [
+    "NIEMALS!"
+   ],
+   "gefuehl": 0.95,
+   "start": 28.7
+  }
+ ]
+}
