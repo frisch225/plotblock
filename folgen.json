@@ -13,14 +13,14 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-24 02:45",
-    "aufrufe": 1547,
-    "likes": 15
+    "stand": "2026-12-24 05:45",
+    "aufrufe": 1561,
+    "likes": 16
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-24 02:45",
+    "stand": "2026-12-24 05:45",
     "aufrufe": 4,
     "likes": 0
    }
@@ -39,8 +39,8 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-24 02:45",
-    "aufrufe": 928,
+    "stand": "2026-12-24 05:45",
+    "aufrufe": 1047,
     "likes": 9
    },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
@@ -61,12 +61,29 @@
    "youtube_id": "",
    "zahlen": {},
    "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive, aber NICHT auf YouTube (Stand 24.12.2026 03:23). Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ scheiterte zweimal (03:03 und 03:16) beim Schritt upload-private-youtube-video: „This action has been throttled without retry“. Die Datei liegt deshalb zweimal in Drive (17UOmNgL5mn1pueaaZg396i52WNlaVw2t und 1pHRw77V0Po5NZlcxKcd7ebbQvp6b7WBb). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis sie schon hochgeladen hat. youtube_id nachtragen."
+  },
+  {
+   "nr": 4,
+   "titel": "In meinem Kühlschrank wohnt jemand",
+   "datum": "2026-12-24",
+   "idee": "Eine Hand klaut Kubi jede Nacht den Pudding aus dem Kühlschrank. Er stellt eine Falle und entdeckt hinten eine zweite Tür: Der Kühlschrank steckt in der Wand und gehört dem Nachbarn (alter Kubi), der auch alles einkauft. Kubi ist also selbst der Dieb. Er isst den Pudding trotzdem, aber es ist Senf.",
+   "orte": [
+    "Kubis Küche",
+    "Küche des Nachbarn"
+   ],
+   "laenge_s": 32.3,
+   "einstieg": "Tauziehen mit einer Hand im Kühlschrank ab Bild 1, erster Satz nennt das Rätsel",
+   "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
+   "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
+   "youtube_id": "",
+   "zahlen": {}
   }
  ],
  "ideen": [],
  "erkenntnisse": [
   "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
-  "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4)."
+  "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
+  "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer."
  ],
  "andere_videos": [
   {
@@ -75,8 +92,8 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-24 02:45",
-    "aufrufe": 2987,
+    "stand": "2026-12-24 05:45",
+    "aufrufe": 3010,
     "likes": 12
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
