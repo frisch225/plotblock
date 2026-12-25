@@ -1,0 +1,194 @@
+{
+ "nr": 6,
+ "titel": "An meiner Angel hängt etwas Riesiges",
+ "beschreibung": "Kubi will den Angelpokal. Unten im See hängt wirklich etwas Großes am Haken.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  2.2,
+  4.75,
+  6.5,
+  8.6,
+  10.8,
+  14.25,
+  15.75,
+  17.65,
+  22.53,
+  22.5,
+  24.0,
+  26.4,
+  31.3,
+  34.5
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "An meiner Angel hängt etwas Riesiges!",
+   "untertitel": [
+    "AN MEINER ANGEL",
+    "HÄNGT ETWAS",
+    "RIESIGES!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Pah. Den größten Fisch habe ich.",
+   "untertitel": [
+    "PAH.",
+    "DEN GRÖSSTEN",
+    "FISCH HABE ICH."
+   ],
+   "gefuehl": 0.5,
+   "start": 2.25
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Das ist doch nur dein Köder!",
+   "untertitel": [
+    "DAS IST DOCH",
+    "NUR DEIN KÖDER!"
+   ],
+   "gefuehl": 0.7,
+   "start": 4.8
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Hilf mir! Er zieht mich runter!",
+   "untertitel": [
+    "HILF MIR!",
+    "ER ZIEHT MICH",
+    "RUNTER!"
+   ],
+   "gefuehl": 0.9,
+   "start": 6.55
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Nur, wenn ich den Pokal bekomme.",
+   "untertitel": [
+    "NUR, WENN ICH",
+    "DEN POKAL",
+    "BEKOMME."
+   ],
+   "gefuehl": 0.5,
+   "start": 8.7
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Niemals! Niemals!",
+   "untertitel": [
+    "NIEMALS!",
+    "NIEMALS!"
+   ],
+   "gefuehl": 0.9,
+   "start": 10.85
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Na gut!",
+   "untertitel": [
+    "NA GUT!"
+   ],
+   "gefuehl": 0.8,
+   "start": 13.3
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Gleich haben wir ihn!",
+   "untertitel": [
+    "GLEICH HABEN",
+    "WIR IHN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 14.32
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Das ist kein Fisch. Das ist ein Stöpsel.",
+   "untertitel": [
+    "DAS IST KEIN FISCH.",
+    "DAS IST EIN",
+    "STÖPSEL."
+   ],
+   "gefuehl": 0.5,
+   "start": 18.5
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Warum dreht sich denn alles?",
+   "untertitel": [
+    "WARUM DREHT SICH",
+    "DENN ALLES?"
+   ],
+   "gefuehl": 0.8,
+   "start": 20.85
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Da ist er ja!",
+   "untertitel": [
+    "DA IST ER JA!"
+   ],
+   "gefuehl": 0.9,
+   "start": 22.55
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Und da geht mein Pokal.",
+   "untertitel": [
+    "UND DA GEHT",
+    "MEIN POKAL."
+   ],
+   "gefuehl": 0.5,
+   "start": 24.85
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Du hast den ganzen See ausgeleert.",
+   "untertitel": [
+    "DU HAST DEN",
+    "GANZEN SEE",
+    "AUSGELEERT."
+   ],
+   "gefuehl": 0.5,
+   "start": 26.5
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Mir egal. Ich gehe jetzt baden.",
+   "untertitel": [
+    "MIR EGAL.",
+    "ICH GEHE",
+    "JETZT BADEN."
+   ],
+   "gefuehl": 0.5,
+   "start": 28.37
+  },
+  {
+   "id": "f1",
+   "wer": "o",
+   "text": "Hier ist besetzt!",
+   "untertitel": [
+    "HIER IST BESETZT!"
+   ],
+   "gefuehl": 0.5,
+   "tonhoehe": 0.82,
+   "start": 32.4
+  }
+ ]
+}
