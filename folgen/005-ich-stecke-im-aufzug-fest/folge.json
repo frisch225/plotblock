@@ -1,0 +1,182 @@
+{
+ "nr": 5,
+ "titel": "Ich stecke im Aufzug fest",
+ "beschreibung": "Kubi steckt seit drei Stunden im Aufzug fest. Sagt er.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  2.65,
+  5.6,
+  8.35,
+  10.85,
+  12.4,
+  15.0,
+  16.85,
+  20.2,
+  22.35,
+  24.7,
+  27.2,
+  29.3,
+  32.6
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Ich stecke seit drei Stunden im Aufzug fest!",
+   "untertitel": [
+    "ICH STECKE SEIT",
+    "DREI STUNDEN",
+    "IM AUFZUG FEST!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Hilfe! Keiner hört mich!",
+   "untertitel": [
+    "HILFE!",
+    "KEINER HÖRT MICH!"
+   ],
+   "gefuehl": 0.9,
+   "start": 2.72
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Guten Morgen.",
+   "untertitel": [
+    "GUTEN MORGEN."
+   ],
+   "gefuehl": 0.4,
+   "start": 4.66
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Oh nein! Jetzt sitzt du auch hier fest!",
+   "untertitel": [
+    "OH NEIN!",
+    "JETZT SITZT DU",
+    "AUCH HIER FEST!"
+   ],
+   "gefuehl": 0.8,
+   "start": 5.65
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Nein. Die Tür ist hinter dir.",
+   "untertitel": [
+    "NEIN.",
+    "DIE TÜR IST",
+    "HINTER DIR."
+   ],
+   "gefuehl": 0.5,
+   "start": 8.38
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Ruhe! Ich rette uns!",
+   "untertitel": [
+    "RUHE!",
+    "ICH RETTE UNS!"
+   ],
+   "gefuehl": 0.8,
+   "start": 10.9
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Wir haben nur noch diesen einen Keks!",
+   "untertitel": [
+    "WIR HABEN NUR",
+    "NOCH DIESEN",
+    "EINEN KEKS!"
+   ],
+   "gefuehl": 0.7,
+   "start": 12.42
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Schau doch. Sie ist offen!",
+   "untertitel": [
+    "SCHAU DOCH.",
+    "SIE IST OFFEN!"
+   ],
+   "gefuehl": 0.6,
+   "start": 15.15
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Nicht hinsehen! Das ist eine Fata Morgana!",
+   "untertitel": [
+    "NICHT HINSEHEN!",
+    "DAS IST EINE",
+    "FATA MORGANA!"
+   ],
+   "gefuehl": 0.8,
+   "start": 16.88
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ich ziehe jetzt die Tür auf!",
+   "untertitel": [
+    "ICH ZIEHE JETZT",
+    "DIE TÜR AUF!"
+   ],
+   "gefuehl": 0.8,
+   "start": 20.28
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Das war die Wand.",
+   "untertitel": [
+    "DAS WAR",
+    "DIE WAND."
+   ],
+   "gefuehl": 0.4,
+   "start": 23.15
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Jetzt stecken wir wirklich fest.",
+   "untertitel": [
+    "JETZT STECKEN",
+    "WIR WIRKLICH FEST."
+   ],
+   "gefuehl": 0.5,
+   "start": 25.3
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Das sage ich doch seit drei Stunden!",
+   "untertitel": [
+    "DAS SAGE ICH DOCH",
+    "SEIT DREI STUNDEN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 27.25
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Dieser Keks war für die ganze Woche!",
+   "untertitel": [
+    "DIESER KEKS WAR",
+    "FÜR DIE",
+    "GANZE WOCHE!"
+   ],
+   "gefuehl": 0.9,
+   "start": 30.5
+  }
+ ]
+}
