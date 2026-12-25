@@ -21,5 +21,6 @@ for z in fo['zeilen']:
         acc+=len(c); g=acc/tot*L; lo,hi=int(max(.1,g-.2)*sr),int(min(L-.1,g+.25)*sr); b.append((lo+int(np.argmin(e[lo:hi])))/sr)
     b.append(min(L+.2,DUR-s)); print(z['id'],f'{s:.2f}-{s+L:.2f}')
     for c,p,q in zip(ch,b,b[1:]): caps.append(dict(t0=round(s+p,3),t1=round(s+q,3),text=c,who=w))
+for a,b in zip(caps,caps[1:]): a['t1']=min(a['t1'],b['t0'])   # kein Untertitel ragt in die naechste Zeile
 for w in 'ko': env.setdefault(w,[0]*n)
 json.dump(dict(dur=DUR,fps=FPS,S=S,R=R,env=env,caps=caps),open(d+'/tl.json','w')); print('Dauer',DUR)
