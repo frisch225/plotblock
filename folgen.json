@@ -113,7 +113,7 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1ON_TDxoqle77AIShWYS0iARmXOQjobIZ), aber NICHT auf YouTube (Stand 25.12.2026 06:25). Der Workflow lief erst rund 7 Minuten nach dem Ablegen an und scheiterte beim Schritt upload-private-youtube-video mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt. Folge 3, 4 und 5 fehlen auf dem Kanal ebenfalls, der Vorrat ist leer. Damit sind alle 5 nächtlichen Versuche (03:00 bis 06:30) gescheitert, die Ursache ist weiter nicht belegt. youtube_id nachtragen."
+   "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1ON_TDxoqle77AIShWYS0iARmXOQjobIZ), aber NICHT auf YouTube (Stand 25.12.2026 06:25). Der Workflow scheiterte zwischen 06:10 und 06:14 beim Schritt upload-private-youtube-video mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt. Folge 3, 4 und 5 fehlen auf dem Kanal ebenfalls, der Vorrat ist leer. Damit sind alle 5 nächtlichen Versuche (03:00 bis 06:30) gescheitert, die Ursache ist weiter nicht belegt. youtube_id nachtragen."
   }
  ],
  "ideen": [],
