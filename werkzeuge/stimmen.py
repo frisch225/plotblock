@@ -1,6 +1,6 @@
 """python3 werkzeuge/stimmen.py folgen/<nr> [id ...]  (startet selbst die Sprachumgebung .stimme)
 Spricht alle Zeilen aus folge.json, prueft jede mit Spracherkennung, wiederholt Fehlversuche, schneidet Stille ab.
-Optional je Zeile: "stimme": "k"/"o" (andere Referenzstimme als "wer"), "tonhoehe": 0.88 (tiefer und langsamer)."""
+Dialekt: "text" in Mundart schreiben, dazu "pruef" auf Hochdeutsch zum Vergleichen. Optional je Zeile: "stimme": "k"/"o" (andere Referenzstimme als "wer"), "tonhoehe": 0.88 (tiefer und langsamer)."""
 import sys,os,json,re,difflib,subprocess
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PY=ROOT+'/.stimme/bin/python'
 if os.path.abspath(sys.prefix)!=ROOT+'/.stimme': sys.exit(subprocess.call([PY,*sys.argv]))
@@ -27,10 +27,10 @@ for z in json.load(open(d+'/folge.json'))['zeilen']:
     best=None
     for seed,cfg in ((3,.35),(7,.35),(1,.5),(11,.5),(5,.5),(21,.6)):
         torch.manual_seed(seed); w=tts.generate(z['text'],language_id='de',audio_prompt_path=REF[z.get('stimme',z['wer'])],exaggeration=z.get('gefuehl',.7),cfg_weight=cfg).squeeze().numpy()
-        x=schneiden(w,tts.sr); h=hoeren(x,tts.sr); r=difflib.SequenceMatcher(None,norm(z['text']),norm(h)).ratio(); lang=len(x)/tts.sr>1.2+.13*len(z['text'])
+        x=schneiden(w,tts.sr); h=hoeren(x,tts.sr); r=max(difflib.SequenceMatcher(None,norm(q),norm(h)).ratio() for q in (z['text'],z.get('pruef',z['text']))); lang=len(x)/tts.sr>1.2+.13*len(z['text'])
         if lang: r-=.3
         if best is None or r>best[0]: best=(r,x,h,seed)
-        if r>=.88: break
+        if r>=(.82 if 'pruef' in z else .88): break
     r,x,h,seed=best; y=resample_poly(x,44100,int(tts.sr*z.get('tonhoehe',1))); sf.write(f"{d}/aufnahmen/{z['id']}.wav",y/np.abs(y).max()*.9,44100)
     print(f"{z['id']} {len(y)/44100:.2f}s Treffer {r:.2f} Versuch {seed}: {h}",flush=True)
     if r<.8: schlecht.append(z['id'])

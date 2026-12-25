@@ -1,0 +1,449 @@
+{
+ "nr": 7,
+ "titel": "Übermüdet zum Vorstellungsgespräch (Hessisch)",
+ "beschreibung": "Du hast seit drei Tagen nicht geschlafen. Und heute ist dein Vorstellungsgespräch.\n\n#shorts #comedy #animation",
+ "zeilen": [
+  {
+   "id": "a1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du hast seit drei Daach net geschlafe.",
+   "text": "Du hast seit drei Daach net geschlafe.",
+   "pruef": "Du hast seit drei Tagen nicht geschlafen.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "a2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Un heut is dei Vorstellungsgespräch.",
+   "text": "Un heut is dei Vorstellungsgespräch.",
+   "pruef": "Und heute ist dein Vorstellungsgespräch.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "b1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Da saacht en Mann: [f Hock disch hie!]",
+   "text": "Da saacht en Mann: Hock disch hie!",
+   "pruef": "Ein Mann sagt: Nehmen Sie Platz.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "b2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du hockst, un de Stuhl fährt nuff.",
+   "text": "Du hockst, un de Stuhl fährt nuff.",
+   "pruef": "Du sitzt, und der Stuhl fährt hoch.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "b3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Aa Minut da, un du steichst schon uff!",
+   "text": "Aa Minut da, un du steischst schon uff!",
+   "pruef": "Eine Minute da, und du steigst schon auf.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "c1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er bindt der en Umhang um. Aha, Dienstkleidung.",
+   "text": "Er bindt der en Umhang um. Aha, Dienstkleidung.",
+   "pruef": "Er bindet dir einen Umhang um. Aha, Dienstkleidung.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "d1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er frächt: [f Was mache mer heut?]",
+   "text": "Er fräscht: Was mache mer heut?",
+   "pruef": "Er fragt: Was machen wir heute?",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "d2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du saachst: [k Karriere.]",
+   "text": "Du saachst: Karriere.",
+   "pruef": "Du sagst: Karriere.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "d3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er guckt. [f Mit Stufe?]",
+   "text": "Er guckt. Mit Stufe?",
+   "pruef": "Er guckt. Mit Stufen?",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "d4",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Ei sischer, mit Stufe!",
+   "text": "Ei sischer, mit Stufe!",
+   "pruef": "Ja, natürlich mit Stufen!",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "e1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er frächt: [f Un was soll weg?]",
+   "text": "Er fräscht: Un was soll weg?",
+   "pruef": "Er fragt: Und was soll weg?",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "e2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du überleechst. [k De Mondaach.]",
+   "text": "Du überleschst. De Mondaach.",
+   "pruef": "Du überlegst. Der Montag.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "e3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er saacht: [f Nur de Mondaach?]",
+   "text": "Er saacht: Nur de Mondaach?",
+   "pruef": "Er sagt: Nur der Montag?",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "e4",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du werst mutisch. [k Alles!]",
+   "text": "Du werst mutisch. Alles!",
+   "pruef": "Du wirst mutig. Alles!",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "g1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dann brummt ebbes. Des is de Drucker mit deim Vertraach.",
+   "text": "Dann brummt ebbes. Des is de Drucker mit deim Vertraach.",
+   "pruef": "Dann brummt etwas. Das ist der Drucker mit deinem Vertrag.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "h1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Ebbes Türkises fällt der uff de Schoß.",
+   "text": "Ebbes Türkises fällt der uff de Schoß.",
+   "pruef": "Etwas Türkises fällt auf deinen Schoß.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "h2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du streichelst es. Wie goldisch, en Bürohund!",
+   "text": "Du streichelst es. Wie goldisch, en Bürohund!",
+   "pruef": "Du streichelst es. Wie süß, ein Bürohund.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "i1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dann zeicht er der e Foto von em Mann ohne Haar.",
+   "text": "Dann zeischt er der e Foto von em Mann ohne Haar.",
+   "pruef": "Dann zeigt er dir ein Foto von einem Mann ohne Haare.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "i2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Des muss de Chef sei.",
+   "text": "Des muss de Chef sei.",
+   "pruef": "Das muss der Chef sein.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "i3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du nickst. Er nickt aach. Ihr versteht eusch sofort.",
+   "text": "Du nickst. Er nickt aach. Ihr versteht eusch sofort.",
+   "pruef": "Du nickst. Er nickt auch. Ihr versteht euch sofort.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "j1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "De Mann saacht: [f Des macht achtunzwanzisch Euro.]",
+   "text": "De Mann saacht: Des macht achtunzwanzisch Euro.",
+   "pruef": "Der Mann sagt: Das macht achtundzwanzig Euro.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "j2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Pro Stund? Du saachst: [k Abgemacht!]",
+   "text": "Pro Stund? Du saachst: Abgemacht!",
+   "pruef": "Pro Stunde? Du sagst: Abgemacht!",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "j3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er hält die Hand uff, un du schüttelst se.",
+   "text": "Er hält die Hand uff, un du schüttelst se.",
+   "pruef": "Er hält die Hand auf, und du schüttelst sie.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "l1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dann stehst de drauße. Un iwwer de Tür steht: Friseur!",
+   "text": "Dann stehst de drauße. Un iwwer de Tür steht: Friseur!",
+   "pruef": "Dann stehst du draußen, und über der Tür steht: Friseur.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "l2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Des war en Haarschnitt! Des war die ganz Zeit en Haarschnitt!",
+   "text": "Des war en Haarschnitt! Des war die ganz Zeit en Haarschnitt!",
+   "pruef": "Das war ein Haarschnitt! Das war die ganze Zeit ein Haarschnitt!",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "m1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dei Termin is glei nebedran.",
+   "text": "Dei Termin is glei nebedran.",
+   "pruef": "Dein Termin ist gleich nebendran.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "m2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Du gehst nei, saachst kein Ton un schläfst im Stehn ei.",
+   "text": "Du gehst nei, saachst kein Ton un schläfst im Stehn ei.",
+   "pruef": "Du gehst rein, sagst keinen Ton und schläfst im Stehen ein.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "m3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Es is ganz still. Die Chefin hat Träne in de Aache.",
+   "text": "Es is ganz still. Die Chefin hat Träne in de Aache.",
+   "pruef": "Es ist ganz still. Die Chefin hat Tränen in den Augen.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "m4",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Sie flüstert: [c Eigestellt, gelle?]",
+   "text": "Sie flüstert: Eigestellt, gelle?",
+   "pruef": "Sie flüstert: Eingestellt.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "n1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Die Firma test Matratze.",
+   "text": "Die Firma test Matratze.",
+   "pruef": "Die Firma testet Matratzen.",
+   "gefuehl": 0.65
+  },
+  {
+   "id": "n2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Un de Bürohund, der derf aach mit!",
+   "text": "Un de Büro-Hund, der derf aach mit!",
+   "pruef": "Und der Bürohund, der darf auch mit!",
+   "gefuehl": 0.65
+  }
+ ],
+ "schnitte": [
+  [
+   "wach",
+   "a1"
+  ],
+  [
+   "wecker",
+   "a1:3"
+  ],
+  [
+   "weg",
+   "a2"
+  ],
+  [
+   "platz",
+   "b1"
+  ],
+  [
+   "sitz",
+   "b2"
+  ],
+  [
+   "oben",
+   "b3"
+  ],
+  [
+   "umhang",
+   "c1"
+  ],
+  [
+   "dienst",
+   "c1:6"
+  ],
+  [
+   "frage1",
+   "d1"
+  ],
+  [
+   "karriere",
+   "d2"
+  ],
+  [
+   "guckt",
+   "d3"
+  ],
+  [
+   "treppe",
+   "d4"
+  ],
+  [
+   "frage2",
+   "e1"
+  ],
+  [
+   "denkt",
+   "e2"
+  ],
+  [
+   "nur",
+   "e3"
+  ],
+  [
+   "alles",
+   "e4"
+  ],
+  [
+   "brumm",
+   "g1"
+  ],
+  [
+   "vertrag",
+   "g1:3"
+  ],
+  [
+   "faellt",
+   "h1"
+  ],
+  [
+   "streichelt",
+   "h2"
+  ],
+  [
+   "hund",
+   "h2:3"
+  ],
+  [
+   "foto",
+   "i1"
+  ],
+  [
+   "chef",
+   "i2"
+  ],
+  [
+   "nicken",
+   "i3"
+  ],
+  [
+   "freunde",
+   "i3:5"
+  ],
+  [
+   "euro",
+   "j1"
+  ],
+  [
+   "stunde",
+   "j2"
+  ],
+  [
+   "hand",
+   "j3"
+  ],
+  [
+   "draussen",
+   "l1"
+  ],
+  [
+   "schild",
+   "l1:4"
+  ],
+  [
+   "schock",
+   "l2"
+  ],
+  [
+   "haufen",
+   "l2:4"
+  ],
+  [
+   "nebenan",
+   "m1"
+  ],
+  [
+   "rein",
+   "m2"
+  ],
+  [
+   "schlaeft",
+   "m2:6"
+  ],
+  [
+   "still",
+   "m3"
+  ],
+  [
+   "traenen",
+   "m3:4"
+  ],
+  [
+   "fluestert",
+   "m4"
+  ],
+  [
+   "matratze",
+   "n1"
+  ],
+  [
+   "ende",
+   "n2"
+  ]
+ ],
+ "nachlauf": 1.4
+}
