@@ -13,15 +13,18 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-24 05:45",
-    "aufrufe": 1561,
-    "likes": 16
+    "stand": "2026-12-25 02:45",
+    "aufrufe": 1875,
+    "likes": 16,
+    "wiedergabedauer_s": 20,
+    "wiedergabe_prozent": 76.81,
+    "dauer_aus_aufrufen": 1017
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-24 05:45",
-    "aufrufe": 4,
+    "stand": "2026-12-25 02:45",
+    "aufrufe": 3,
     "likes": 0
    }
   },
@@ -39,8 +42,8 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-24 05:45",
-    "aufrufe": 1047,
+    "stand": "2026-12-25 02:45",
+    "aufrufe": 1056,
     "likes": 9
    },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
@@ -78,13 +81,29 @@
    "youtube_id": "",
    "zahlen": {},
    "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive (17OO-lJju0jCh2UuEeOzeb26F7uwsK6LA), aber NICHT auf YouTube (Stand 24.12.2026 06:19). Der Workflow scheiterte um 06:06 wie bei Folge 3 mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt, damit nichts doppelt hochgeladen wird. Zapier-Hilfe: Im kostenlosen Tarif und in der Testphase sind höchstens 5 YouTube-Uploads in 24 Stunden erlaubt, danach 24 Stunden warten und den Lauf wiederholen. Ob das hier die Ursache ist, ist NICHT belegt (in den 24 Stunden davor gab es nur einen erfolgreichen Upload). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis Folge 3 und 4 schon hochgeladen hat. youtube_id nachtragen. Achtung: Drive macht aus „Kühlschrank“ beim Hochladen „Kuhlschrank“, der Name wurde sofort berichtigt."
+  },
+  {
+   "nr": 5,
+   "titel": "Ich stecke im Aufzug fest",
+   "datum": "2026-12-25",
+   "idee": "Kubi hämmert seit drei Stunden gegen die Aufzugtür, während hinter ihm die echte Tür ständig aufgeht. Der alte Kubi sagt es ihm, Kubi hält die offene Tür für eine Fata Morgana. Mit dem Pömpel reißt er die falsche Tür ab: dahinter nur eine Wand und die Kabel. Jetzt stecken sie wirklich fest, und Kubi hat recht behalten. Der Alte isst den letzten Keks.",
+   "orte": [
+    "Aufzugkabine (Flur und Dachterrasse nur durch die Tür zu sehen)"
+   ],
+   "laenge_s": 32.6,
+   "einstieg": "Kubi hämmert gegen die Kamera, erster Satz nennt die ganze Lage",
+   "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
+   "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
+   "youtube_id": "",
+   "zahlen": {}
   }
  ],
  "ideen": [],
  "erkenntnisse": [
   "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
   "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
-  "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer."
+  "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
+  "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt."
  ],
  "andere_videos": [
   {
@@ -93,9 +112,12 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-24 05:45",
-    "aufrufe": 3010,
-    "likes": 12
+    "stand": "2026-12-25 02:45",
+    "aufrufe": 3551,
+    "likes": 13,
+    "wiedergabedauer_s": 21,
+    "wiedergabe_prozent": 70.76,
+    "dauer_aus_aufrufen": 1409
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
    "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
