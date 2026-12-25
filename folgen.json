@@ -95,7 +95,8 @@
    "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "",
-   "zahlen": {}
+   "zahlen": {},
+   "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1J0u7r6luChXQPgYORog5vho-1kBPVf0Y), aber NICHT auf YouTube (Stand 25.12.2026 03:20). Der Workflow scheiterte um 03:07 bis 03:10 beim Schritt upload-private-youtube-video, diesmal mit „The server returned 429 (Too Many Requests)“. Nicht erneut in Drive gelegt. Folge 3 und 4 fehlen auf dem Kanal ebenfalls weiter. VERMUTUNG: Alle 4 geglückten Uploads liefen zwischen 21:48 und 23:39 Uhr, alle 4 gescheiterten zwischen 03:03 und 06:10 Uhr. YouTube setzt Tageskontingente um Mitternacht pazifischer Zeit zurück (9 Uhr deutscher Zeit). Vielleicht ist das Kontingent nachts aufgebraucht. Prüfen: gescheiterte Läufe nach 9 Uhr wiederholen, nur mit Freigabe von Louis. Vor jedem neuen Versuch auf dem Kanal nachsehen. youtube_id nachtragen."
   }
  ],
  "ideen": [],
