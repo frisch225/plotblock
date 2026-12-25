@@ -114,6 +114,23 @@
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {},
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
+  },
+  {
+   "nr": 7,
+   "titel": "Übermüdet zum Vorstellungsgespräch",
+   "datum": "2026-12-25",
+   "idee": "Erzählervideo in Du-Form nach einem Stilvorbild von Louis: Kubi hat drei Tage nicht geschlafen und hält den Friseur für sein Vorstellungsgespräch (Umhang = Dienstkleidung, Stufen, „Was soll weg?“, Haare = Bürohund, Spiegel = Foto vom Chef). Danach schläft er im echten Gespräch im Stehen ein und wird Matratzentester.",
+   "orte": [
+    "Friseursalon",
+    "Büro der Traum GmbH"
+   ],
+   "laenge_s": 67.5,
+   "einstieg": "Übermüdetes Gesicht groß, erster Satz nennt die Lage",
+   "wendung": "Der ganze Ort war ein anderer, danach macht ausgerechnet die Müdigkeit den Job klar",
+   "technik": "Neuer Look engine/knete.js (weiche Knetfiguren, unscharfer Hintergrund), Wort-Untertitel und Schnitte aus werkzeuge/zeitplan_wort.py, 40 Schnitte. Aufnahmen: Pausen gekürzt, 9 % schneller",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 8 weitermachen."
   }
  ],
  "ideen": [],
