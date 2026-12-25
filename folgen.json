@@ -61,9 +61,9 @@
    "einstieg": "Schleudernde Autofahrt, erster Satz nennt die ganze Lage",
    "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
-   "youtube_id": "",
+   "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {},
-   "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive, aber NICHT auf YouTube (Stand 24.12.2026 03:23). Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ scheiterte zweimal (03:03 und 03:16) beim Schritt upload-private-youtube-video: „This action has been throttled without retry“. Die Datei liegt deshalb zweimal in Drive (17UOmNgL5mn1pueaaZg396i52WNlaVw2t und 1pHRw77V0Po5NZlcxKcd7ebbQvp6b7WBb). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis sie schon hochgeladen hat. youtube_id nachtragen."
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
   },
   {
    "nr": 4,
@@ -78,9 +78,9 @@
    "einstieg": "Tauziehen mit einer Hand im Kühlschrank ab Bild 1, erster Satz nennt das Rätsel",
    "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
-   "youtube_id": "",
+   "youtube_id": "USGWS1EoxAo",
    "zahlen": {},
-   "hinweis": "Folge ist fertig, Video liegt in videos/ und in Drive (17OO-lJju0jCh2UuEeOzeb26F7uwsK6LA), aber NICHT auf YouTube (Stand 24.12.2026 06:19). Der Workflow scheiterte um 06:06 wie bei Folge 3 mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt, damit nichts doppelt hochgeladen wird. Zapier-Hilfe: Im kostenlosen Tarif und in der Testphase sind höchstens 5 YouTube-Uploads in 24 Stunden erlaubt, danach 24 Stunden warten und den Lauf wiederholen. Ob das hier die Ursache ist, ist NICHT belegt (in den 24 Stunden davor gab es nur einen erfolgreichen Upload). Vor einem neuen Versuch auf dem Kanal nachsehen, ob Louis Folge 3 und 4 schon hochgeladen hat. youtube_id nachtragen. Achtung: Drive macht aus „Kühlschrank“ beim Hochladen „Kuhlschrank“, der Name wurde sofort berichtigt."
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
   },
   {
    "nr": 5,
@@ -94,9 +94,9 @@
    "einstieg": "Kubi hämmert gegen die Kamera, erster Satz nennt die ganze Lage",
    "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
-   "youtube_id": "",
+   "youtube_id": "bK-eVjzIHqc",
    "zahlen": {},
-   "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1J0u7r6luChXQPgYORog5vho-1kBPVf0Y), aber NICHT auf YouTube (Stand 25.12.2026 03:20). Der Workflow scheiterte um 03:07 bis 03:10 beim Schritt upload-private-youtube-video, diesmal mit „The server returned 429 (Too Many Requests)“. Nicht erneut in Drive gelegt. Folge 3 und 4 fehlen auf dem Kanal ebenfalls weiter. VERMUTUNG: Alle 4 geglückten Uploads liefen zwischen 21:48 und 23:39 Uhr, alle 4 gescheiterten zwischen 03:03 und 06:10 Uhr. YouTube setzt Tageskontingente um Mitternacht pazifischer Zeit zurück (9 Uhr deutscher Zeit). Vielleicht ist das Kontingent nachts aufgebraucht. Prüfen: gescheiterte Läufe nach 9 Uhr wiederholen, nur mit Freigabe von Louis. Vor jedem neuen Versuch auf dem Kanal nachsehen. youtube_id nachtragen."
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
   },
   {
    "nr": 6,
@@ -111,9 +111,9 @@
    "einstieg": "Gebogene Angel, kippendes Boot und Panik ab Bild 1, erster Satz wirft die Frage auf",
    "wendung": "Der Fang ist etwas ganz anderes (Größenwitz), danach kommt der Abfluss am anderen Ende wieder heraus. Keine Endlosschleife, kein Rollentausch",
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
-   "youtube_id": "",
+   "youtube_id": "8RbvYwE4ps4",
    "zahlen": {},
-   "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1ON_TDxoqle77AIShWYS0iARmXOQjobIZ), aber NICHT auf YouTube (Stand 25.12.2026 06:25). Der Workflow scheiterte zwischen 06:10 und 06:14 beim Schritt upload-private-youtube-video mit „This action has been throttled without retry“. Nicht erneut in Drive gelegt. Folge 3, 4 und 5 fehlen auf dem Kanal ebenfalls, der Vorrat ist leer. Damit sind alle 5 nächtlichen Versuche (03:00 bis 06:30) gescheitert, die Ursache ist weiter nicht belegt. youtube_id nachtragen."
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
   }
  ],
  "ideen": [],
@@ -121,7 +121,8 @@
   "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
   "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
   "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
-  "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt."
+  "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt.",
+  "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war."
  ],
  "andere_videos": [
   {
