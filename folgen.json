@@ -13,8 +13,8 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-25 02:45",
-    "aufrufe": 1875,
+    "stand": "2026-12-25 05:45",
+    "aufrufe": 1876,
     "likes": 16,
     "wiedergabedauer_s": 20,
     "wiedergabe_prozent": 76.81,
@@ -23,7 +23,7 @@
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-25 02:45",
+    "stand": "2026-12-25 05:45",
     "aufrufe": 3,
     "likes": 0
    }
@@ -42,7 +42,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-25 02:45",
+    "stand": "2026-12-25 05:45",
     "aufrufe": 1056,
     "likes": 9
    },
@@ -97,6 +97,23 @@
    "youtube_id": "",
    "zahlen": {},
    "hinweis": "Folge ist fertig, Video liegt in videos/ und einmal in Drive (1J0u7r6luChXQPgYORog5vho-1kBPVf0Y), aber NICHT auf YouTube (Stand 25.12.2026 03:20). Der Workflow scheiterte um 03:07 bis 03:10 beim Schritt upload-private-youtube-video, diesmal mit „The server returned 429 (Too Many Requests)“. Nicht erneut in Drive gelegt. Folge 3 und 4 fehlen auf dem Kanal ebenfalls weiter. VERMUTUNG: Alle 4 geglückten Uploads liefen zwischen 21:48 und 23:39 Uhr, alle 4 gescheiterten zwischen 03:03 und 06:10 Uhr. YouTube setzt Tageskontingente um Mitternacht pazifischer Zeit zurück (9 Uhr deutscher Zeit). Vielleicht ist das Kontingent nachts aufgebraucht. Prüfen: gescheiterte Läufe nach 9 Uhr wiederholen, nur mit Freigabe von Louis. Vor jedem neuen Versuch auf dem Kanal nachsehen. youtube_id nachtragen."
+  },
+  {
+   "nr": 6,
+   "titel": "An meiner Angel hängt etwas Riesiges",
+   "datum": "2026-12-25",
+   "idee": "Wettangeln: Kubi hat etwas Riesiges am Haken, der alte Kubi hilft nur gegen den Pokal. Gemeinsam ziehen sie, aber es ist der Stöpsel des Sees. Strudel, der See läuft leer, der echte Riesenfisch und der Pokal verschwinden im Abfluss. Kubi geht zu Hause baden: In seiner Wanne sitzt der Fisch („Hier ist besetzt!“), der Pokal steht auf dem Regal.",
+   "orte": [
+    "See (über Wasser, unter Wasser, leer)",
+    "Badezimmer"
+   ],
+   "laenge_s": 34.5,
+   "einstieg": "Gebogene Angel, kippendes Boot und Panik ab Bild 1, erster Satz wirft die Frage auf",
+   "wendung": "Der Fang ist etwas ganz anderes (Größenwitz), danach kommt der Abfluss am anderen Ende wieder heraus. Keine Endlosschleife, kein Rollentausch",
+   "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": ""
   }
  ],
  "ideen": [],
@@ -113,8 +130,8 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-25 02:45",
-    "aufrufe": 3551,
+    "stand": "2026-12-25 05:45",
+    "aufrufe": 3557,
     "likes": 13,
     "wiedergabedauer_s": 21,
     "wiedergabe_prozent": 70.76,
