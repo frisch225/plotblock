@@ -21,7 +21,7 @@ const holz = canvasTex(512, 256, g => { for (let i = 0; i < 8; i++) { g.fillStyl
 const zimmer = (y, a, b, leiste) => { haus.add(at(plan(6.4, 4, tapete(a, b)), 0, y + 2, -2.02)); const bo = at(plan(6.4, 4.3, holz), 0, y + .012, .1, 0, -PI / 2); bo.receiveShadow = true; haus.add(bo); haus.add(box(6.3, .28, .08, leiste, 0, y + .15, -1.97, .02)); };
 zimmer(0, '#f0b465', '#e9a552', 0xfff0d2); zimmer(Y2, '#7fb59a', '#73a98e', 0xf3ead0);
 haus.children.filter(m => m.isMesh).forEach(m => m.receiveShadow = true);
-haus.add(box(6.4, .5, .1, 0x6b4a42, 0, 4.15, -2.08, 0), box(.34, 9.0, 4.4, 0xa5503c, -3.32, 4.2, 0, .02), box(.34, 9.0, 4.4, 0xa5503c, 3.32, 4.2, 0, .02), box(7, .6, 4.4, 0x6b4a42, 0, -.31, 0, .02));
+haus.add(box(40, 3, 7, 0x2a2654, 0, -2.12, 0, 0), box(6.4, .5, .1, 0x6b4a42, 0, 4.15, -2.08, 0), box(.34, 9.0, 4.4, 0xa5503c, -3.32, 4.2, 0, .02), box(.34, 9.0, 4.4, 0xa5503c, 3.32, 4.2, 0, .02), box(7, .6, 4.4, 0x6b4a42, 0, -.31, 0, .02));
 const teil = (x0, x1, y, dach) => { const g = grp(box(x1 - x0, .3, 4.36, 0xf6e6c8, 0, 0, 0, .01)); if (dach) g.add(box(x1 - x0, .05, 4.36, 0x6d6f8f, 0, .16, 0, 0)); g.position.set((x0 + x1) / 2, y, 0); scene.add(g); return g; };
 const H0 = -1.1, H1 = 2.4, fest = [Y2 - .15, YD - .15].map((y, i) => [teil(-3.15, H0, y, i), teil(H1, 3.15, y, i)]), platte = [teil(H0, H1, Y2 - .15, 0), teil(H0, H1, YD - .15, 1)];
 const ziegel = canvasTex(1024, 640, (g, w, h) => { g.fillStyle = '#8e4433'; g.fillRect(0, 0, w, h); for (let r = 0; r < 16; r++) for (let c = -1; c < 12; c++) fl(g, ['#b0573f', '#a5503c', '#ba6148'][Math.floor(rnd(r * 13 + c) * 3)], c * 90 + (r % 2) * 45 + 3, r * 40 + 3, 84, 34, 4); });
@@ -102,14 +102,14 @@ const nach = t => { let l = null; for (const b of BUMM) if (t >= b[0] - 1e-3) l 
 const wackel = t => BUMM.reduce((s, [b, k]) => { const x = t - b; return s + (x > 0 && x < 2 ? k * Math.sin(x * 11) * Math.exp(-x * 2.2) : 0); }, 0);
 const huepf = t => { const b = nach(t); if (!b) return 0; const x = (t - b[0]) / .34; return x < 1 ? b[1] * Math.sin(PI * x) : 0; };
 const kruemel = (t, boden, cx = 0) => { const b = nach(t); if (!b) return; const x = t - b[0]; krume.forEach((c, i) => { const y = boden + 3.95 - 5.5 * x * x * (.55 + .7 * rnd(i + b[0] * 7)) - .3 * x; if (y < boden + .05 || x > 1.2) return; c.visible = true; c.position.set(cx + (rnd(i + 1 + b[0]) - .5) * 4.4, y, -1.2 + 2.6 * rnd(i + 4)); c.rotation.set(x * 9 * rnd(i), x * 7, 0); }); };
-const imBett = (c, x, y) => { at(c.root, x, y + .78, -.55); c.body.position.y = -.42; c.legs.forEach((l, i) => l.rotation.set(-1.5, 0, 0)); };
+const imBett = (c, x, y) => { at(c.root, x, y + .78, -.55); c.body.position.y = -.42; c.legs.forEach(l => l.visible = false); };
 const stab = (w, c, i, dx, dy) => { const h = welt(c.arms[i], 0, -.55, .15); at(w, h.x + dx, h.y + dy, h.z + .12); };
 const lose = [...krume, ...trumm, W1, W2, zaun, luke, deckel, klemm, EL.g, EZ.g, F1, F2, blatt, tuer, kissen];
 
 function pose(t, T) {
   let sh = 0; while (sh < S.length - 2 && t >= S[sh + 1] - 1e-4) sh++;
   const a0 = S[sh], d = S[sh + 1] - a0, s = t - a0, p = clamp(s / d), mk = mund('k', T), mo = mund('o', T), ms = mund('s', T), w = wackel(t);
-  lose.forEach(o => o.visible = false); dust.visible = false; [K, O].forEach(reset); [...SCH, CHEF].forEach(sreset); platte.forEach((q, i) => { q.visible = true; at(q, (H0 + H1) / 2, [Y2, YD][i] - .15, 0); });
+  lose.forEach(o => o.visible = false); dust.visible = false; [K, O].forEach(c => { reset(c); c.legs.forEach(l => l.visible = true); }); [...SCH, CHEF].forEach(sreset); platte.forEach((q, i) => { q.visible = true; at(q, (H0 + H1) / 2, [Y2, YD][i] - .15, 0); });
   tuer.visible = blatt.visible = kamin.visible = true; at(blatt, -2.05, Y2, -1.86); at(BK, -1.15, 0, 0); at(BO, 1.15, Y2, 0); BK.decke.position.set(0, 1.05, .82); BO.decke.position.set(0, 1.05, .82); BK.decke.visible = BO.decke.visible = true; at(mond, 1.6, 13.2, -8); at(luke, -.8, YD + .02, 1.1); at(deckel, -.8, YD + .16, .3, 0, -PI + .02);
   L1.rotation.set(.12 * w, 0, .34 * w); L2.rotation.set(.1 * w, 0, .3 * w); B1.rotation.z = .1 + .12 * w; B2.rotation.z = -.06 + .1 * w; L1.visible = L2.visible = true; nacht.visible = wecker.visible = true;
   O.root.visible = false; let fk = { smile: -.5, open: mk, brow: .6, blink: blinkAt(t, S.map(x => x + .9)) }, fo = { smile: -.2, open: mo, lid: .35, brow: .15, blink: blinkAt(t, S.map(x => x + 1.2)) };
@@ -131,7 +131,7 @@ function pose(t, T) {
     F1.visible = O.root.visible = W2.visible = true; licht(0, 6); const kl = s < .7 ? Math.max(0, Math.sin(s * 15)) : 0, ru = seg(s, .55, .8); at(O.root, 1.15, Y2 + .86, -.2, mix(.3, -.12, ru)); O.arms[1].rotation.set(-2.5 - .2 * kl, 0, .35); O.arms[0].rotation.set(mix(-2.0, -.3, ru), 0, mix(.5, -.25, ru)); O.neck.rotation.set(mix(-.3, 0, ru), mix(0, -.25, ru), .04); O.body.position.y = .08 * kl; stab(W2, O, 1, .1, 0); W2.position.y = Y2 + mix(2.33, 2.0, ru) + .2 * kl; BO.decke.position.set(-.1, .95, 1.0);
     const zeig = seg(s, d - 1.25, d - 1.0); O.arms[0].rotation.x = mix(O.arms[0].rotation.x, -2.9, zeig); O.neck.rotation.x -= .22 * zeig; fo = { ...fo, lid: .38, lx: ru ? -.6 : 0, ly: zeig ? -.9 : (ru ? .1 : -.8), brow: .5, browY: .1 }; look(.9, Y2 + 2.0, mix(7.7, 7.2, p), .95, Y2 + 2.4, -.3, 46);
   } else if (sh === 5) { // Ueber dir wohnt doch keiner
-    F1.visible = O.root.visible = W1.visible = W2.visible = true; licht(0, 6); const h = huepf(t), n = t > EEBEN; at(K.root, -.8, Y2 + .05 * h, .7, .45); at(O.root, 1.1, Y2 + .86 + .06 * h, -.1, -.35); K.arms[1].rotation.set(-1.0, 0, .3); K.arms[0].rotation.set(-.5, 0, -.35); stab(W1, K, 0, -.1, .25); W1.rotation.z = .12; breathe(K, t); breathe(O, t); O.arms[1].rotation.set(-.9, 0, .2); stab(W2, O, 1, .05, .2); BO.decke.position.set(.1, .95, 1.0);
+    F1.visible = O.root.visible = W2.visible = true; licht(0, 6); const h = huepf(t), n = t > EEBEN; at(K.root, -.8, Y2 + .05 * h, .7, .45); at(O.root, 1.1, Y2 + .86 + .06 * h, -.1, -.35); K.arms[1].rotation.set(-1.0, 0, .3); K.arms[0].rotation.set(-.5, 0, -.35); stab(W1, K, 0, -.1, .25); W1.rotation.z = .12; breathe(K, t); breathe(O, t); O.arms[1].rotation.set(-.9, 0, .2); stab(W2, O, 1, .05, .2); BO.decke.position.set(.1, .95, 1.0);
     const hoch = seg(t, EEBEN + .05, EEBEN + .25, E.out); K.neck.rotation.set(-.5 * hoch, mix(.35, 0, hoch), 0); O.neck.rotation.set(-.45 * hoch, mix(-.3, 0, hoch), 0); kruemel(t, Y2, .1); fk = { ...fk, open: n ? .35 : mk, brow: n ? -.8 : .4, wide: n ? 1 : .2, browY: n ? 1 : .2, lx: n ? .2 : .7, ly: n ? -.9 : -.4, blink: 0 }; fo = { ...fo, lid: n ? .1 : .42, lx: n ? 0 : -.7, ly: n ? -.9 : .4, browY: n ? .7 : 0, blink: 0 }; look(.1, Y2 + 2.3, mix(8.9, 8.4, p), .15, Y2 + 2.1, 0, 46); shake(t, EEBEN, .24, .4);
   } else if (sh >= 6 && sh <= 11) dach(sh, s, d, p, t, a0, mk, mo, ms, f => fk = { ...fk, ...f }, f => fo = { ...fo, ...f });
   else if (sh === 12) { // Ruhe im ganzen Haus

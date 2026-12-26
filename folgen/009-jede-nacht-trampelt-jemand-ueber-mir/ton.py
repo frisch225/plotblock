@@ -32,8 +32,8 @@ def stuecke(t0,t1,noten,klang,g,takt=.3):
 schl=[69,0,72,0,76,75,72,0,68,0,71,0,74,73,71,0]; schb=[45,0,0,52,45,0,52,0,44,0,0,52,44,0,40,0]
 groove(a(0,.05),a(1),[69,72,76,75,72,69,68,71],schb,.9)
 stuecke(a(1),a(2),[57,0,58,0,59,0,60,0],pizz,.32)
-groove(a(2),a(3,-.35),[76,76,75,75,76,76,79,78],[45,57,45,57,44,56,43,55],1.0)
-groove(a(3,.15),a(4),[81,80,79,78,77,76,75,74],[45,57,44,56,43,55,42,54],1.0)
+groove(a(2),a(3,-.35),[76,76,75,75,76,76,79,78],[45,57,45,57,44,56,43,55],.7)
+groove(a(3,.15),a(4),[81,80,79,78,77,76,75,74],[45,57,44,56,43,55,42,54],.7)
 stuecke(a(4),a(5),schl,pizz,.24); stuecke(a(4),a(5),schb,tuba,.2)
 stuecke(a(5),eeben-.1,schl[8:]+schl[:8],pizz,.24); stuecke(a(5),eeben-.1,schb,tuba,.2)
 stuecke(a(6),a(7),[64,67,70,73,76,79],pizz,.26,.18)
@@ -43,17 +43,17 @@ stuecke(a(9),a(10,-.1),marsch,pizz,.2); stuecke(a(9),a(10,-.1),mb,tuba,.2)
 groove(a(10,.05),a(11),[84,79,76,79,81,77,74,77],mb,.9)
 wiege=[76,0,79,76,0,79,76,79,84,83,81,81,79,0,0,0]
 stuecke(a(12),e1-.12,wiege,celesta,.15,.33)
-stuecke(e1+.55,a(14),[28,0,31,0,34,0],tuba,.4,.25)
+stuecke(e1+.55,a(14),[28,0,31,0,34,0],tuba,.26,.25)
 stuecke(a(15,.1),a(16,-.95),[60,0,59,0,58,0,57,0],tuba,.26); stuecke(a(15,.1),a(16,-.95),[0,72,0,71,0,70,0,69],pizz,.2)
 
 # Geraeusche
 for k,b in enumerate((0,.7,1.4,2.1)):
-    effekt(rumms(),b,.95); effekt(riesel(),b+.05,.6); effekt(klirr(),b+.03,.25); effekt(feder(),b+.14,.14)
+    g=(.8,.42,.42,.8)[k]; effekt(rumms(),b,g); effekt(riesel(),b+.05,.6*g); effekt(klirr(),b+.03,.25); effekt(feder(),b+.14,.14)
 for b in (e47,e48): effekt(rumms(1.1),b,1.0); effekt(riesel(),b+.05,.6); effekt(feder(),b+.12,.12)
 n=0
-while a(2)+.1+n*.4189<a(3)-.42: effekt(klopf(),a(2)+.1+n*.4189,.75); n+=1
+while a(2)+.1+n*.4189<a(3)-.42: effekt(klopf(),a(2)+.1+n*.4189,.4); n+=1
 effekt(rumms(1.3),a(3)-.3,1.1); effekt(riesel(.3),a(3)-.25,.6)
-effekt(krach(.35),a(3,.08),.45); effekt(thud(110,.3,.8),a(3,.14),.9); effekt(creak(.4),a(3,.2),.2)
+effekt(krach(.3),a(3,.04),.35); effekt(thud(110,.3,.8),a(3,.14),.9); effekt(creak(.4),a(3,.2),.2)
 for k in range(4): effekt(step(),a(3,.12+k*.11),.5)
 for k in range(2): effekt(klopf(),a(4,.1+k*.4189),.7)
 effekt(rumms(1.2),eeben,1.1); effekt(riesel(),eeben+.05,.7)

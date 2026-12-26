@@ -5,21 +5,21 @@
  "szenen": [
   0.0,
   2.1333,
-  5.0333,
-  6.8333,
-  8.6,
-  11.2667,
-  14.5333,
-  15.4667,
-  17.2,
-  20.7333,
-  21.6667,
-  24.3333,
-  25.1333,
-  27.6333,
-  31.2333,
-  33.2333,
-  35.4667
+  4.9667,
+  6.7667,
+  8.5333,
+  11.1333,
+  14.4,
+  15.3333,
+  17.0667,
+  20.6,
+  21.5333,
+  24.2,
+  25.0,
+  27.4,
+  30.8667,
+  32.8667,
+  35.0667
  ],
  "zeilen": [
   {
@@ -31,8 +31,8 @@
     "TRAMPELT JEMAND",
     "ÜBER MIR!"
    ],
-   "gefuehl": 0.9,
-   "start": 0.05
+   "gefuehl": 0.7,
+   "start": 0.08
   },
   {
    "id": "k2",
@@ -52,7 +52,7 @@
     "48!"
    ],
    "gefuehl": 0.8,
-   "start": 3.6
+   "start": 3.55
   },
   {
    "id": "k4",
@@ -62,7 +62,7 @@
     "RUHE DA OBEN!"
    ],
    "gefuehl": 0.95,
-   "start": 5.28
+   "start": 5.22
   },
   {
    "id": "k5",
@@ -73,7 +73,7 @@
     "DU TRAMPELTIER!"
    ],
    "gefuehl": 0.9,
-   "start": 7.11
+   "start": 7.05
   },
   {
    "id": "o1",
@@ -85,7 +85,7 @@
     "VON OBEN."
    ],
    "gefuehl": 0.5,
-   "start": 9.05
+   "start": 8.91
   },
   {
    "id": "k6",
@@ -96,7 +96,7 @@
     "DOCH KEINER!"
    ],
    "gefuehl": 0.8,
-   "start": 11.35
+   "start": 11.21
   },
   {
    "id": "o2",
@@ -106,7 +106,7 @@
     "EBEN."
    ],
    "gefuehl": 0.5,
-   "start": 13.23
+   "start": 13.09
   },
   {
    "id": "k7",
@@ -117,7 +117,7 @@
     "AUF DEM DACH?"
    ],
    "gefuehl": 0.9,
-   "start": 15.57
+   "start": 15.43
   },
   {
    "id": "s1",
@@ -130,7 +130,7 @@
     "WIR SPRINGEN!"
    ],
    "gefuehl": 0.6,
-   "start": 17.32,
+   "start": 17.19,
    "stimme": "k",
    "tonhoehe": 0.9
   },
@@ -144,7 +144,7 @@
     "JA KEINER SCHLAFEN!"
    ],
    "gefuehl": 0.8,
-   "start": 21.72
+   "start": 21.58
   },
   {
    "id": "k9",
@@ -155,7 +155,7 @@
     "KEINE SCHAFE MEHR."
    ],
    "gefuehl": 0.6,
-   "start": 25.53
+   "start": 25.3
   },
   {
    "id": "k10",
@@ -165,7 +165,7 @@
     "EIN ELEFANT."
    ],
    "gefuehl": 0.7,
-   "start": 27.83
+   "start": 27.6
   },
   {
    "id": "k11",
@@ -175,7 +175,7 @@
     "UND ZWEI ELEFANTEN."
    ],
    "gefuehl": 0.5,
-   "start": 29.68
+   "start": 29.3
   },
   {
    "id": "o4",
@@ -185,7 +185,7 @@
     "ICH ZIEHE AUS."
    ],
    "gefuehl": 0.5,
-   "start": 33.53
+   "start": 33.12
   }
  ]
 }
