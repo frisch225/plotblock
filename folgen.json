@@ -13,19 +13,21 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-25 05:45",
-    "aufrufe": 1876,
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 1902,
     "likes": 16,
-    "wiedergabedauer_s": 20,
-    "wiedergabe_prozent": 76.81,
-    "dauer_aus_aufrufen": 1017
+    "wiedergabedauer_s": 21,
+    "wiedergabe_prozent": 80.01,
+    "dauer_aus_aufrufen": 1665
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-25 05:45",
+    "stand": "2026-12-26 02:45",
     "aufrufe": 3,
-    "likes": 0
+    "likes": 0,
+    "wiedergabedauer_s": 9,
+    "wiedergabe_prozent": 32.91
    }
   },
   {
@@ -42,9 +44,12 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-25 05:45",
-    "aufrufe": 1056,
-    "likes": 9
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 1484,
+    "likes": 18,
+    "wiedergabedauer_s": 15,
+    "wiedergabe_prozent": 56.48,
+    "dauer_aus_aufrufen": 1056
    },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
   },
@@ -62,8 +67,12 @@
    "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
-   "zahlen": {},
-   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
+   "zahlen": {
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 1253,
+    "likes": 6
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
   {
    "nr": 4,
@@ -79,8 +88,12 @@
    "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
-   "zahlen": {},
-   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
+   "zahlen": {
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 1062,
+    "likes": 7
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
   {
    "nr": 5,
@@ -95,8 +108,12 @@
    "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
-   "zahlen": {},
-   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
+   "zahlen": {
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 1,
+    "likes": 0
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
   {
    "nr": 6,
@@ -112,8 +129,12 @@
    "wendung": "Der Fang ist etwas ganz anderes (Größenwitz), danach kommt der Abfluss am anderen Ende wieder heraus. Keine Endlosschleife, kein Rollentausch",
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
-   "zahlen": {},
-   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal."
+   "zahlen": {
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 540,
+    "likes": 6
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
   {
    "nr": 7,
@@ -137,6 +158,22 @@
     "laenge_s": 67.1,
     "hinweis": "Von Louis bestellt und als Datei geschickt, nicht hochgeladen. Nur EINE der beiden Fassungen veröffentlichen, eine zweite Fassung bekam bei Folge 1 kaum Aufrufe."
    }
+  },
+  {
+   "nr": 8,
+   "titel": "Ich habe im Museum etwas zerbrochen",
+   "datum": "2026-12-26",
+   "idee": "Kubi zerbricht die teuerste Statue der Welt, stäubt sich weiß ein und stellt sich selbst auf den Sockel. Der alte Kubi (Wärter) wedelt ihn ab, Kubi niest, „Gesundheit.“ „Danke!“ Nachts fragt die Nachbarstatue: „Und was hast du zerbrochen?“ Alle Statuen sind Besucher, die etwas kaputt gemacht haben. Kubi will gehen, der Wärter zeigt die Rechnung über drei Millionen, Kubi steht wieder auf dem Sockel. Schild: DER STURKOPF.",
+   "orte": [
+    "Museumssaal (Tag und Nacht)"
+   ],
+   "laenge_s": 32.9,
+   "einstieg": "Statue kippt ab Bild 1, erster Satz nennt die ganze Lage",
+   "wendung": "Enthüllung über den ganzen Ort: Keine Statue ist echt. Danach Rechnung als Schlusspointe, keine Endlosschleife",
+   "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Video fertig, Ablage in Drive in der Nacht zum 26.12.2026."
   }
  ],
  "ideen": [],
@@ -145,7 +182,8 @@
   "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
   "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
   "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt.",
-  "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war."
+  "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war.",
+  "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe."
  ],
  "andere_videos": [
   {
@@ -154,12 +192,12 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-25 05:45",
-    "aufrufe": 3557,
+    "stand": "2026-12-26 02:45",
+    "aufrufe": 3802,
     "likes": 13,
-    "wiedergabedauer_s": 21,
-    "wiedergabe_prozent": 70.76,
-    "dauer_aus_aufrufen": 1409
+    "wiedergabedauer_s": 25,
+    "wiedergabe_prozent": 82.59,
+    "dauer_aus_aufrufen": 3105
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
    "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
