@@ -173,7 +173,7 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Video fertig, Ablage in Drive in der Nacht zum 26.12.2026."
+   "hinweis": "Am 26.12.2026 um 03:03 in Drive abgelegt (Datei 1JVLfHwyN-8DWa4y6NseBDVbW2ZBRi3eD). Der Drive-Workflow scheiterte gegen 03:15 an „throttled“, das Video ist NICHT auf YouTube (Stand 03:20). Nicht neu bauen und nicht noch einmal in Drive legen. Louis entscheidet, ob es tagsüber (nach 9 Uhr) direkt privat hochgeladen wird."
   }
  ],
  "ideen": [],
@@ -183,7 +183,8 @@
   "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
   "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt.",
   "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war.",
-  "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe."
+  "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe.",
+  "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich."
  ],
  "andere_videos": [
   {
