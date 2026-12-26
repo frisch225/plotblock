@@ -3,21 +3,36 @@
  "titel": "Jede Nacht trampelt jemand über mir",
  "beschreibung": "Kubi kann nicht schlafen, weil jemand auf seiner Decke herumtrampelt. Also geht er nach oben.\n\n#shorts #comedy #animation",
  "szenen": [
-  0,
-  33
+  0.0,
+  2.1333,
+  5.0333,
+  6.8333,
+  8.6,
+  11.2667,
+  14.5333,
+  15.4667,
+  17.2,
+  20.7333,
+  21.6667,
+  24.3333,
+  25.1333,
+  27.6333,
+  31.2333,
+  33.2333,
+  35.4667
  ],
  "zeilen": [
   {
    "id": "k1",
    "wer": "k",
-   "text": "Jede Nacht trampelt jemand über mir herum!",
+   "text": "Jede Nacht trampelt jemand über mir!",
    "untertitel": [
     "JEDE NACHT",
     "TRAMPELT JEMAND",
-    "ÜBER MIR HERUM!"
+    "ÜBER MIR!"
    ],
    "gefuehl": 0.9,
-   "start": 0.0
+   "start": 0.05
   },
   {
    "id": "k2",
@@ -27,7 +42,7 @@
     "47!"
    ],
    "gefuehl": 0.8,
-   "start": 2.0
+   "start": 2.18
   },
   {
    "id": "k3",
@@ -37,7 +52,7 @@
     "48!"
    ],
    "gefuehl": 0.8,
-   "start": 4.0
+   "start": 3.6
   },
   {
    "id": "k4",
@@ -47,7 +62,7 @@
     "RUHE DA OBEN!"
    ],
    "gefuehl": 0.95,
-   "start": 6.0
+   "start": 5.28
   },
   {
    "id": "k5",
@@ -58,7 +73,7 @@
     "DU TRAMPELTIER!"
    ],
    "gefuehl": 0.9,
-   "start": 8.0
+   "start": 7.11
   },
   {
    "id": "o1",
@@ -70,7 +85,7 @@
     "VON OBEN."
    ],
    "gefuehl": 0.5,
-   "start": 10.0
+   "start": 9.05
   },
   {
    "id": "k6",
@@ -81,7 +96,7 @@
     "DOCH KEINER!"
    ],
    "gefuehl": 0.8,
-   "start": 12.0
+   "start": 11.35
   },
   {
    "id": "o2",
@@ -91,7 +106,7 @@
     "EBEN."
    ],
    "gefuehl": 0.5,
-   "start": 14.0
+   "start": 13.23
   },
   {
    "id": "k7",
@@ -102,32 +117,22 @@
     "AUF DEM DACH?"
    ],
    "gefuehl": 0.9,
-   "start": 16.0
+   "start": 15.57
   },
   {
    "id": "s1",
    "wer": "s",
-   "text": "Da unten zählt einer Schafe. Also springen wir.",
+   "text": "Unten zählt jemand Schafe. Da müssen wir springen!",
    "untertitel": [
-    "DA UNTEN ZÄHLT",
-    "EINER SCHAFE.",
-    "ALSO SPRINGEN WIR."
-   ],
-   "gefuehl": 0.5,
-   "start": 18.0,
-   "stimme": "k",
-   "tonhoehe": 0.84
-  },
-  {
-   "id": "o3",
-   "wer": "o",
-   "text": "Wer zählt denn hier Schafe?",
-   "untertitel": [
-    "WER ZÄHLT DENN",
-    "HIER SCHAFE?"
+    "UNTEN ZÄHLT",
+    "JEMAND SCHAFE.",
+    "DA MÜSSEN",
+    "WIR SPRINGEN!"
    ],
    "gefuehl": 0.6,
-   "start": 20.0
+   "start": 17.32,
+   "stimme": "k",
+   "tonhoehe": 0.9
   },
   {
    "id": "k8",
@@ -139,39 +144,38 @@
     "JA KEINER SCHLAFEN!"
    ],
    "gefuehl": 0.8,
-   "start": 22.0
+   "start": 21.72
   },
   {
    "id": "k9",
    "wer": "k",
-   "text": "Na gut. Dann eben keine Schafe mehr.",
+   "text": "Na gut. Keine Schafe mehr.",
    "untertitel": [
     "NA GUT.",
-    "DANN EBEN KEINE",
-    "SCHAFE MEHR."
+    "KEINE SCHAFE MEHR."
    ],
    "gefuehl": 0.6,
-   "start": 24.0
+   "start": 25.53
   },
   {
    "id": "k10",
    "wer": "k",
-   "text": "Ein Elefant.",
+   "text": "Ein Elefant!",
    "untertitel": [
     "EIN ELEFANT."
    ],
-   "gefuehl": 0.5,
-   "start": 26.0
+   "gefuehl": 0.7,
+   "start": 27.83
   },
   {
    "id": "k11",
    "wer": "k",
-   "text": "Zwei Elefanten.",
+   "text": "Und zwei Elefanten.",
    "untertitel": [
-    "ZWEI ELEFANTEN."
+    "UND ZWEI ELEFANTEN."
    ],
    "gefuehl": 0.5,
-   "start": 28.0
+   "start": 29.68
   },
   {
    "id": "o4",
@@ -181,7 +185,7 @@
     "ICH ZIEHE AUS."
    ],
    "gefuehl": 0.5,
-   "start": 30.0
+   "start": 33.53
   }
  ]
 }
