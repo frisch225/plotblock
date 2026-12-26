@@ -1,0 +1,200 @@
+{
+ "nr": 8,
+ "titel": "Ich habe im Museum etwas zerbrochen",
+ "beschreibung": "Kubi hat die teuerste Statue der Welt umgeworfen. Zum Glück hat er sofort eine Idee.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  2.8,
+  5.15,
+  7.1,
+  9.75,
+  11.95,
+  12.85,
+  14.45,
+  16.5,
+  18.3,
+  20.35,
+  22.6,
+  24.0,
+  26.5,
+  28.5,
+  30.75,
+  32.4
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Ich habe die teuerste Statue der Welt zerbrochen!",
+   "untertitel": [
+    "ICH HABE DIE",
+    "TEUERSTE STATUE",
+    "DER WELT",
+    "ZERBROCHEN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Der Wärter kommt! Was mache ich jetzt?",
+   "untertitel": [
+    "DER WÄRTER KOMMT!",
+    "WAS MACHE",
+    "ICH JETZT?"
+   ],
+   "gefuehl": 0.9,
+   "start": 2.83
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Dann bin ich eben die Statue!",
+   "untertitel": [
+    "DANN BIN ICH",
+    "EBEN DIE STATUE!"
+   ],
+   "gefuehl": 0.8,
+   "start": 5.3
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Komisch. Gestern sah die noch schlauer aus.",
+   "untertitel": [
+    "KOMISCH.",
+    "GESTERN SAH DIE",
+    "NOCH SCHLAUER AUS."
+   ],
+   "gefuehl": 0.5,
+   "start": 7.3
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Hatschi!",
+   "untertitel": [
+    "HATSCHI!"
+   ],
+   "gefuehl": 0.9,
+   "start": 11.2
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Gesundheit.",
+   "untertitel": [
+    "GESUNDHEIT."
+   ],
+   "gefuehl": 0.5,
+   "start": 12.02
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Danke!",
+   "untertitel": [
+    "DANKE!"
+   ],
+   "gefuehl": 0.7,
+   "start": 12.95
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "So. Feierabend für heute.",
+   "untertitel": [
+    "SO. FEIERABEND",
+    "FÜR HEUTE."
+   ],
+   "gefuehl": 0.5,
+   "start": 14.5
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Ha! Er hat nichts gemerkt!",
+   "untertitel": [
+    "HA! ER HAT",
+    "NICHTS GEMERKT!"
+   ],
+   "gefuehl": 0.8,
+   "start": 16.7
+  },
+  {
+   "id": "s1",
+   "wer": "s",
+   "text": "Und was hast du zerbrochen?",
+   "untertitel": [
+    "UND WAS HAST",
+    "DU ZERBROCHEN?"
+   ],
+   "gefuehl": 0.5,
+   "start": 18.4,
+   "stimme": "k",
+   "tonhoehe": 0.84
+  },
+  {
+   "id": "s2",
+   "wer": "s",
+   "text": "Wir haben hier alle etwas zerbrochen.",
+   "untertitel": [
+    "WIR HABEN HIER",
+    "ALLE ETWAS",
+    "ZERBROCHEN."
+   ],
+   "gefuehl": 0.5,
+   "start": 20.4,
+   "stimme": "k",
+   "tonhoehe": 0.84
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ihr seid alle gar nicht echt?",
+   "untertitel": [
+    "IHR SEID ALLE",
+    "GAR NICHT ECHT?"
+   ],
+   "gefuehl": 0.9,
+   "start": 22.65
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Morgen um neun geht es weiter, Leute.",
+   "untertitel": [
+    "MORGEN UM NEUN",
+    "GEHT ES WEITER,",
+    "LEUTE."
+   ],
+   "gefuehl": 0.5,
+   "start": 24.35
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Ohne mich! Ich gehe nach Hause!",
+   "untertitel": [
+    "OHNE MICH!",
+    "ICH GEHE",
+    "NACH HAUSE!"
+   ],
+   "gefuehl": 0.8,
+   "start": 26.55
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Gerne. Das macht dann drei Millionen Euro.",
+   "untertitel": [
+    "GERNE.",
+    "DAS MACHT DANN",
+    "DREI MILLIONEN EURO."
+   ],
+   "gefuehl": 0.5,
+   "start": 28.52
+  }
+ ]
+}
