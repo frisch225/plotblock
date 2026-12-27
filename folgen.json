@@ -241,7 +241,8 @@
    "youtube_id": "",
    "zahlen": {},
    "laenge_s": 31.6,
-   "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s"
+   "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
+   "hinweis": "Liegt seit 27.12.2026 06:07 (deutsche Zeit) in Drive (Datei 1urDiIpHYGctnKVG52lstjmQBJHW9YQZ8). Der Workflow-Upload zu YouTube scheiterte um 06:11 an „throttled“, noch NICHT auf dem Kanal. Nicht noch einmal in Drive legen. Vor jedem neuen Upload erst nachsehen, ob die Folge schon auf dem Kanal ist. Videodatei bleibt über den Commit 505a9bc erreichbar (raw.githubusercontent.com/frisch225/plotblock/505a9bc/videos/...)."
   }
  ],
  "ideen": [],
@@ -255,7 +256,8 @@
   "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich.",
   "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
   "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
-  "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive."
+  "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
+  "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive."
  ],
  "andere_videos": [
   {
