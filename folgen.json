@@ -206,7 +206,7 @@
    "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Video fertig, Ablage in Drive läuft.",
+   "hinweis": "Liegt seit 27.12.2026 03:03 (deutsche Zeit) in Drive (Datei 14KVLJOQMQsA6hIlRJJV0OGoHmyQlBWGg). Der Workflow-Upload zu YouTube scheiterte um 03:09 an „throttled“, noch NICHT auf dem Kanal. Nicht noch einmal in Drive legen. Vor jedem neuen Upload erst nachsehen, ob die Folge schon auf dem Kanal ist. Videodatei bleibt über den Commit 49cf1e9 erreichbar (raw.githubusercontent.com/frisch225/plotblock/49cf1e9/videos/...).",
    "laenge_s": 29.9,
    "technik": "Belagerung in drei Jahreszeiten (zeit() schaltet Himmel, Licht, Laub, Schnee), Autos, Zelt, Abschleppwagen, Sofa als Pendel am Haken (haengen()), Taube. Sprechpausen gekürzt, 5 % schneller. Zwischen Sekunde 3 und 9 nur kurze Pausen mit lautem Aufprall"
   }
@@ -221,7 +221,8 @@
   "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe.",
   "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich.",
   "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
-  "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow."
+  "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
+  "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive."
  ],
  "andere_videos": [
   {
