@@ -39,7 +39,7 @@ const hint = at(new THREE.Mesh(new THREE.PlaneGeometry(900, 420), glow(NF, { tra
 const wt = canvasTex(256, 256, g => { const v = g.createRadialGradient(128, 128, 8, 128, 128, 126); v.addColorStop(0, '#fff'); v.addColorStop(.5, '#999'); v.addColorStop(1, '#000'); g.fillStyle = v; g.fillRect(0, 0, 256, 256); });
 const wolk = [...Array(16)].map((_, i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.7), new THREE.MeshBasicMaterial({ color: NF, transparent: true, depthWrite: false, fog: false, alphaMap: wt })); m.renderOrder = 7; m.i = i; scene.add(m); return m; });
 // y = Hoehe der Nebeldecke, k = Deckkraft
-const dunst = (t, y, k) => { nebel.visible = k > .01; nebel.position.y = y; NV.material.opacity = k; flach.forEach(f => f.material.opacity = f.op * k); hint.material.opacity = .62 * k; wolk.forEach((m, i) => { m.visible = k > .01; m.material.opacity = .8 * k; m.position.set(((rnd(i) * 9 + t * (.25 + .3 * rnd(i + 2))) % 9) - 4.5, y - .15 + .35 * rnd(i + 5) + .08 * Math.sin(t + i), i % 4 ? 2.2 + .5 * rnd(i + 7) : .1); }); };
+const dunst = (t, y, k) => { nebel.visible = k > .01; nebel.position.y = y; NV.material.opacity = k; flach.forEach(f => f.material.opacity = f.op * k); hint.material.opacity = .62 * k; wolk.forEach((m, i) => { m.visible = k > .01; m.material.opacity = .8 * k; m.position.set(((rnd(i) * 9 + t * (.25 + .3 * rnd(i + 2))) % 9) - 4.5, y - .15 + .35 * rnd(i + 5) + .08 * Math.sin(t + i), 2.0 + .7 * rnd(i + 7)); }); };
 
 // ---------- Ziege (blickt nach +z) ----------
 const Z = (() => { const w = 0xfaf6ee, h = 0x6b5a4c, g = grp(box(.84, .78, 1.45, w, 0, 1.02, 0, .16), box(.5, .2, 1.0, 0xe9dfce, 0, 1.38, -.05, .08), at(box(.2, .34, .14, w, 0, 0, 0, .05), 0, 1.42, -.76, 0, -.5));
@@ -63,9 +63,10 @@ const hemi = new THREE.HemisphereLight(0xffffff, 0xb8b4c0, 1.75), sun = new THRE
 { const c = sun.shadow.camera; c.left = c.bottom = -10; c.right = c.top = 10; c.near = .5; c.far = 60; c.updateProjectionMatrix(); } sun.position.set(-6, 17, 15); sun.target.position.set(0, 3, 0);
 
 const S = TL.S, cap = x => TL.caps.find(c => c.text === x), N = S.length - 1, KZ = .95;
-const RISS = S[11], ENT = cap('ENTSCHULDIGUNG?').t0;
+const ZX = .78, RISS = S[11], ENT = cap('ENTSCHULDIGUNG?').t0;
 // Haende des Alten: h = 2, 1 oder 0 am Seil
 const halten = (h, zit = 0) => { at(O.root, -.12, OB, -.2, .06); O.arms[0].rotation.set(-1.12 + zit, 0, .62); O.arms[1].rotation.set(h > 1 ? -1.0 + zit : -.1, 0, h > 1 ? -.75 : .3); return welt(O.arms[0], 0, -.56, .12); };
+const halten2 = () => { at(O.root, -.78, OB, -.42, .06); O.arms[1].rotation.set(-1.25, 0, -.45); O.arms[0].rotation.set(-.15, 0, -.95); return welt(O.arms[1], 0, -.56, .12); };
 const seilGanz = (P, unten = 1) => legSeil(0, [V(P.x - .05, P.y - .5, P.z - .75), P, V(P.x + .06, OB + .1, .4), ...(unten ? [welt(K.neck, 0, 1.15, -.8), welt(K.tor, 0, .5, -.36)] : [])]);
 const haeng = (y, sw, t, za = 1) => { at(K.root, -(OB - y) * Math.sin(sw) * .8, y, KZ, .1 * Math.sin(t * 1.3), .06, -sw * .8); K.legs.forEach((l, i) => l.rotation.x = za * .75 * Math.sin(t * 15 + i * PI)); };
 const zappel = (t, a = 1) => K.arms.forEach((m, i) => m.rotation.set(-.3 + .5 * Math.sin(t * 17 + i * 2), 0, (i ? 1 : -1) * (1.9 + .55 * a * Math.sin(t * 14 + i * 1.5))));
@@ -75,13 +76,13 @@ function pose(t, T) {
   let sh = 0; while (sh < N - 1 && t >= S[sh + 1] - 1e-4) sh++;
   const a0 = S[sh], d = S[sh + 1] - a0, s = t - a0, p = clamp(s / d), mk = mund('k', T), mo = mund('o', T), pan = Math.sin(t * 13), sw = .05 * Math.sin(t * 2.6);
   [K, O].forEach(reset); dust.visible = false; [...seile, ...fasern, ...stein].forEach(o => o.visible = false); Z.legs.forEach(l => l.rotation.set(0, 0, 0)); Z.k.rotation.set(0, 0, 0); Z.kf.rotation.x = 0; Z.kf.position.x = 0; Z.g.scale.set(1, 1, 1); Z.au.flat().forEach(e => e.scale.y = 1); Z.lid.forEach((l, i) => l.rotation.z = (i ? -1 : 1) * .12);
-  Z.brot.visible = sh < 6; Z.brot.scale.setScalar(1); at(Z.g, 1.75, OB, -1.25, -.75); kauen(t); dunst(t, .95, 1); breathe(O, t);
+  Z.brot.visible = sh < 6; Z.brot.scale.setScalar(1); at(Z.g, 1.75, OB, -1.25, -.75); kauen(t); dunst(t, .95, 1); breathe(O, t); sims.visible = sh >= 12;
   let fk = { open: mk, smile: -.7, brow: .6, blink: blinkAt(t, S.map(x => x + 1.0)) }, fo = { open: mo, smile: -.5, brow: .8, lid: .25, ly: .5, blink: blinkAt(t, S.map(x => x + .8)) };
   const angst = { wide: 1, brow: -.9, browY: 1, blink: 0 };
 
   if (sh === 0) { // Hilfe!
-    haeng(2.75 - .12 * seg(s, 0, .25, E.out), .11 * Math.sin(t * 5.5), t); zappel(t); K.neck.rotation.set(-.24, 0, .1 * pan); seilGanz(halten(2, .04 * pan)); O.neck.rotation.x = .28; O.body.rotation.x = -.05;
-    fk = { ...fk, ...angst, open: Math.max(mk, .4), ly: -.6, sweat: .3 + .6 * p }; fo = { ...fo, open: 0, ly: .8 }; look(mix(1.5, 1.2, p), 2.9, mix(9.5, 9.0, p), 0, 4.95, .2, 47); shake(t, 0, .14, .45);
+    haeng(2.75 - .12 * seg(s, 0, .25, E.out), .11 * Math.sin(t * 5.5), t); zappel(t); K.neck.rotation.set(-.6, 0, .1 * pan); seilGanz(halten(2, .04 * pan)); O.neck.rotation.x = .28; O.body.rotation.x = -.05;
+    fk = { ...fk, ...angst, open: Math.max(mk, .4), ly: -.6, sweat: .3 + .6 * p }; fo = { ...fo, open: 0, ly: .8 }; dunst(t, -5, 1); K.root.rotation.y = .62; look(mix(3.9, 4.6, p), mix(6.3, 6.9, p), mix(5.0, 5.9, p), -.1, mix(3.95, 3.7, p), .8, 47); shake(t, 0, .14, .45);
   } else if (sh === 1) { // Erst entschuldigst du dich
     halten(2, .02 * pan); haeng(2.6, sw, t); seilGanz(welt(O.arms[0], 0, -.56, .12)); O.neck.rotation.set(.24 + .06 * Math.sin(s * 9) * (mo > .1 ? 1 : 0), .05, 0); O.body.rotation.x = .06;
     fo = { ...fo, brow: 1, lid: .12 }; look(.35, 6.75, mix(6.6, 6.1, p), .28, 7.75, 0, 46);
@@ -89,7 +90,7 @@ function pose(t, T) {
     haeng(2.6, .1 * Math.sin(t * 3.4), t, .25); arme(.03 * pan); seilGanz(halten(2)); const w = t > cap('ICH WAR DAS NICHT!').t0; K.neck.rotation.set(-.08, w ? .5 * Math.sin((t - cap('ICH WAR DAS NICHT!').t0) * 11) * .6 : -.3, .05);
     fk = { ...fk, brow: 1, lid: .1, lx: w ? 0 : -.4, smile: -1, ly: -.3, wide: .2 }; look(.5, 3.6, mix(6.5, 5.9, p), .05, 4.05, .9, 46);
   } else if (sh === 3) { // Eine Hand los
-    const lt = cap('EINE HAND LOS!').t0, l = seg(t, lt, lt + .22, E.back), P = halten(2, .02 * pan); O.arms[1].rotation.set(mix(-1.0, -.35, l), 0, mix(-.75, 2.35 + .25 * Math.sin(s * 14) * l, l)); haeng(2.6, sw, t); seilGanz(welt(O.arms[0], 0, -.56, .12)); O.neck.rotation.set(.18, .05, -.07 * l);
+    const lt = cap('EINE HAND LOS!').t0, l = seg(t, lt, lt + .22, E.back), P = halten(2, .02 * pan); O.arms[1].rotation.set(mix(-1.0, -.35, l), 0, mix(-.75, 2.35 + .25 * Math.sin(s * 14) * l, l)); haeng(2.6, sw, t); seilGanz(welt(O.arms[0], 0, -.56, .12)); O.neck.rotation.set(.18, .05, -.07 * l); at(Z.g, 2.05, OB, -1.9, -.75);
     fo = { ...fo, brow: .5, browY: l, smile: .4, smirk: 1, lid: .3 }; look(.4, 6.9, mix(6.7, 6.3, p), .3, 7.75, 0, 46); shake(t, lt + .1, .08, .3);
   } else if (sh === 4) { // Kubi sackt ab, Blick von oben
     const f = seg(s, 0, .24, E.in), b = s > .24 ? .3 * Math.exp(-(s - .24) * 6) * Math.sin((s - .24) * 19) : 0; haeng(mix(2.6, .42, f) + b, .06 * Math.sin(t * 5), t); zappel(t, 1.2); K.neck.rotation.set(-.62, 0, .08 * pan); K.root.rotation.x = -.12; seilGanz(halten(1)); O.root.visible = true;
@@ -101,14 +102,14 @@ function pose(t, T) {
     haeng(.42, .05 * Math.sin(t * 6), t, .7); seilGanz(halten(1)); K.neck.rotation.set(-.4, .15, .05 * pan); K.arms[1].rotation.set(-.35, 0, 2.75 + .2 * Math.sin(t * 16)); K.arms[0].rotation.set(-.3, 0, -1.3 + .2 * pan);
     fk = { ...fk, wide: .8, brow: -.2, browY: .8, ly: -.8, lx: .3, sweat: .7 }; look(-.6, 2.9, mix(6.6, 6.0, p), .05, 2.1, .9, 46);
   } else if (sh === 7) { // Ja, ja: Augen zu, Ziege geht ans Seil
-    haeng(.42, sw, t); const g = seg(s, 0, d * .55, E.lin), b = seg(s, d * .5, d * .72, E.io); seilGanz(halten(1)); O.arms[1].rotation.set(-.25, 0, .95 + .25 * Math.sin(s * 8)); O.neck.rotation.set(-.14, -.42, .05); at(Z.g, mix(2.7, 1.72, g), OB, mix(-.6, .02, g), -PI / 2 - .05); Z.legs.forEach((l, i) => l.rotation.x = .5 * Math.sin(s * 16 + (i % 3 ? PI : 0)) * (g < 1 ? 1 : 0)); Z.k.rotation.set(1.0 * b, .16 * b, 0); if (s > d * .72) kauen(t, 1.4); else kauen(t, .4);
-    fo = { ...fo, blink: 1, brow: -.5, browY: .7, smile: .3, lx: -.5 }; look(.5, 7.5, mix(8.3, 7.7, p), .42, 7.45, 0, 46);
+    haeng(.42, sw, t); const g = seg(s, 0, d * .55, E.lin), b = seg(s, d * .5, d * .72, E.io); seilGanz(halten2()); O.arms[0].rotation.set(-.25, 0, -.95 - .25 * Math.sin(s * 8)); O.neck.rotation.set(-.14, -.42, .05); at(Z.g, mix(2.4, ZX, g), OB, mix(-.6, .16, g), -PI / 2 - .05); Z.legs.forEach((l, i) => l.rotation.x = .5 * Math.sin(s * 16 + (i % 3 ? PI : 0)) * (g < 1 ? 1 : 0)); Z.k.rotation.set(1.0 * b, .16 * b, 0); if (s > d * .72) kauen(t, 1.4); else kauen(t, .4);
+    fo = { ...fo, blink: 1, brow: -.5, browY: .7, smile: .3, lx: -.5 }; look(.25, 7.5, mix(8.3, 7.7, p), .1, 7.45, 0, 46);
   } else if (sh === 8) { // Ziege am Seil, gross
-    const P = halten(1); haeng(.42, .03 * pan, t); seilGanz(P); O.neck.rotation.set(-.14, -.42, .05); at(Z.g, 1.7, OB, .04, -PI / 2 - .05); Z.k.rotation.set(1.0 + .09 * Math.sin(t * 22), .16, .06 * Math.sin(t * 11)); kauen(t, 1.7); fasern.forEach((f, i) => { const k = seg(s, .12 + i * .22, .2 + i * .22); f.visible = k > 0; at(f, P.x + .06 + .12 * (i - 2) * k, OB + .42 + .06 * (i % 2), .5, 0, .3, -(i - 2) * .5 * k); });
-    fo = { ...fo, blink: 1, brow: -.5, browY: .7, open: 0 }; look(-.75, 7.15, mix(4.6, 3.9, p), .5, 6.72, .2, 46); [.12, .34, .56, .78].forEach(q => shake(t, a0 + q, .06, .18));
+    const P = halten2(); haeng(.42, .03 * pan, t); seilGanz(P); O.neck.rotation.set(-.14, -.42, .05); at(Z.g, ZX, OB, .16, -PI / 2 - .05); Z.k.rotation.set(1.0 + .09 * Math.sin(t * 22), .16, .06 * Math.sin(t * 11)); kauen(t, 1.7); fasern.forEach((f, i) => { const k = seg(s, .12 + i * .22, .2 + i * .22); f.visible = k > 0; at(f, P.x + .06 + .12 * (i - 2) * k, OB + .42 + .06 * (i % 2), .5, 0, .3, -(i - 2) * .5 * k); });
+    fo = { ...fo, blink: 1, brow: -.5, browY: .7, open: 0 }; look(-1.1, 7.3, mix(4.7, 4.0, p), -.05, 6.95, .2, 46); [.12, .34, .56, .78].forEach(q => shake(t, a0 + q, .06, .18));
   } else if (sh === 9) { // Sag einfach Entschuldigung
-    haeng(.42 + .03 * pan, .07 * Math.sin(t * 7), t); zappel(t, .8); K.neck.rotation.set(-.35, 0, .06 * pan); seilGanz(halten(1)); O.neck.rotation.set(.1, -.2, .05 * Math.sin(s * 8)); O.arms[1].rotation.set(-.5, 0, 1.5 + .25 * Math.sin(s * 9)); at(Z.g, 1.7, OB, .04, -PI / 2 - .05); Z.k.rotation.set(1.0 + .09 * Math.sin(t * 22), .16, 0); kauen(t, 1.7);
-    fk = { ...fk, ...angst, open: .35, ly: -.8, sweat: .8 }; fo = { ...fo, blink: 0, lid: .4, brow: .3 }; look(.75, 4.9, mix(11.4, 10.6, p), .22, 4.55, 0, 47);
+    haeng(.42 + .03 * pan, .07 * Math.sin(t * 7), t); zappel(t, .8); K.neck.rotation.set(-.35, 0, .06 * pan); seilGanz(halten2()); O.neck.rotation.set(.1, -.2, .05 * Math.sin(s * 8)); O.arms[0].rotation.set(-.5, 0, -1.5 - .25 * Math.sin(s * 9)); at(Z.g, ZX, OB, .16, -PI / 2 - .05); Z.k.rotation.set(1.0 + .09 * Math.sin(t * 22), .16, 0); kauen(t, 1.7);
+    fk = { ...fk, ...angst, open: .35, ly: -.8, sweat: .8 }; fo = { ...fo, blink: 0, lid: .4, brow: .3 }; look(.75, 4.4, mix(12.3, 11.5, p), .22, 3.95, 0, 47);
   } else if (sh === 10) { // Lieber falle ich runter
     haeng(.42, .05 * Math.sin(t * 5), t, .2); arme(.02 * pan); seilGanz(halten(1)); K.neck.rotation.set(-.1, -.35 + .2 * Math.sin(s * 6), .05);
     fk = { ...fk, brow: 1, lid: .12, lx: -.5, ly: -.2, smile: -1 }; look(.4, 2.2, mix(5.8, 4.9, p), .02, 2.0, .9, 46);
