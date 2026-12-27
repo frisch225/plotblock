@@ -2,7 +2,26 @@
  "nr": 12,
  "titel": "Ich entschuldige mich niemals",
  "beschreibung": "Ein Wort, und er wäre gerettet. Aber Kubi ist ein Sturkopf.\n\n#shorts #comedy #animation",
- "szenen": [],
+ "szenen": [
+  0.0,
+  1.2333,
+  2.6333,
+  4.2667,
+  5.8333,
+  7.6667,
+  9.6667,
+  11.4,
+  13.4,
+  14.7333,
+  16.3,
+  17.8,
+  19.1333,
+  22.5,
+  25.0,
+  27.4667,
+  28.8,
+  33.4667
+ ],
  "zeilen": [
   {
    "id": "k1",
@@ -13,7 +32,7 @@
     "ZIEH MICH HOCH!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 0.08
   },
   {
    "id": "o1",
@@ -24,7 +43,7 @@
     "DU DICH!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 1.293
   },
   {
    "id": "k2",
@@ -35,7 +54,7 @@
     "ICH WAR DAS NICHT!"
    ],
    "gefuehl": 0.85,
-   "start": 0
+   "start": 2.693
   },
   {
    "id": "o2",
@@ -46,7 +65,7 @@
     "EINE HAND LOS!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 4.327
   },
   {
    "id": "k3",
@@ -57,7 +76,7 @@
     "DAS IST TIEF!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 6.113
   },
   {
    "id": "o3",
@@ -68,7 +87,7 @@
     "KÄSEBROT GEGESSEN?"
    ],
    "gefuehl": 0.65,
-   "start": 0
+   "start": 7.747
   },
   {
    "id": "k4",
@@ -79,7 +98,7 @@
     "HINTER DIR!"
    ],
    "gefuehl": 0.85,
-   "start": 0
+   "start": 9.727
   },
   {
    "id": "o4",
@@ -91,7 +110,7 @@
     "DIE ZIEGE."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 11.46
   },
   {
    "id": "k5",
@@ -102,7 +121,7 @@
     "DAS SEIL!"
    ],
    "gefuehl": 0.95,
-   "start": 0
+   "start": 13.5
   },
   {
    "id": "o5",
@@ -113,7 +132,7 @@
     "ENTSCHULDIGUNG!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 14.793
   },
   {
    "id": "k6",
@@ -124,7 +143,17 @@
     "ICH RUNTER!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 16.38
+  },
+  {
+   "id": "s1",
+   "wer": "k",
+   "text": "Aaah!",
+   "untertitel": [
+    "AAAAH!"
+   ],
+   "schrei": 1.08,
+   "start": 17.88
   },
   {
    "id": "k7",
@@ -135,7 +164,7 @@
     "DA IST JA DER BODEN."
    ],
    "gefuehl": 0.55,
-   "start": 0
+   "start": 19.433
   },
   {
    "id": "k8",
@@ -147,7 +176,7 @@
     "NICHT ENTSCHULDIGT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 22.56
   },
   {
    "id": "k9",
@@ -157,7 +186,7 @@
     "ENTSCHULDIGUNG?"
    ],
    "gefuehl": 0.4,
-   "start": 0
+   "start": 27.717
   },
   {
    "id": "o6",
@@ -168,7 +197,7 @@
     "GEHT DOCH."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 28.92
   },
   {
    "id": "o7",
@@ -179,7 +208,7 @@
     "DAS SEIL?"
    ],
    "gefuehl": 0.55,
-   "start": 0
+   "start": 30.636
   }
  ]
 }
