@@ -13,17 +13,18 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 1902,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
-    "wiedergabe_prozent": 80.01,
-    "dauer_aus_aufrufen": 1665
+    "wiedergabe_prozent": 79.33,
+    "dauer_aus_aufrufen": 1665,
+    "nicht_weggewischt": 0.495
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-26 05:45",
+    "stand": "2026-12-27 01:23",
     "aufrufe": 4,
     "likes": 0,
     "wiedergabedauer_s": 9,
@@ -44,12 +45,13 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 1484,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 15,
-    "wiedergabe_prozent": 56.48,
-    "dauer_aus_aufrufen": 1056
+    "wiedergabe_prozent": 56.86,
+    "dauer_aus_aufrufen": 1056,
+    "nicht_weggewischt": 0.576
    },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
   },
@@ -68,8 +70,8 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 1261,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 1263,
     "likes": 6
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -89,8 +91,8 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 1062,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 1071,
     "likes": 7
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -109,8 +111,8 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 3,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 6,
     "likes": 0
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -130,9 +132,9 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 718,
-    "likes": 5
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 1124,
+    "likes": 11
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
@@ -157,7 +159,8 @@
     "titel": "Übermüdet zum Vorstellungsgespräch (Hessisch)",
     "laenge_s": 67.1,
     "hinweis": "Von Louis bestellt und als Datei geschickt, nicht hochgeladen. Nur EINE der beiden Fassungen veröffentlichen, eine zweite Fassung bekam bei Folge 1 kaum Aufrufe."
-   }
+   },
+   "upload": "wartet auf Louis"
   },
   {
    "nr": 8,
@@ -173,7 +176,8 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Am 26.12.2026 um 03:03 in Drive abgelegt (Datei 1JVLfHwyN-8DWa4y6NseBDVbW2ZBRi3eD). Der Drive-Workflow scheiterte gegen 03:15 an „throttled“, das Video ist NICHT auf YouTube (Stand 03:20). Nicht neu bauen und nicht noch einmal in Drive legen. Louis entscheidet, ob es tagsüber (nach 9 Uhr) direkt privat hochgeladen wird."
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Workflow-Lauf nicht wiederholen.",
+   "upload": "bereit"
   },
   {
    "nr": 9,
@@ -188,9 +192,10 @@
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Am 26.12.2026 um 06:08 in Drive abgelegt (Datei 1HYgdkuFX1EO64y2IxYpf3XEZS4jkS6rO). Der Drive-Workflow scheiterte wieder an „throttled“, das Video ist NICHT auf YouTube (Stand 06:20). Nicht neu bauen und nicht noch einmal in Drive legen. Louis entscheidet, ob es tagsüber (nach 9 Uhr) direkt privat hochgeladen wird.",
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Workflow-Lauf nicht wiederholen.",
    "laenge_s": 35.1,
-   "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
+   "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt",
+   "upload": "bereit"
   }
  ],
  "ideen": [],
@@ -202,7 +207,8 @@
   "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war.",
   "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe.",
   "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich.",
-  "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel."
+  "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
+  "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow."
  ],
  "andere_videos": [
   {
@@ -211,12 +217,13 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-26 05:45",
-    "aufrufe": 3805,
+    "stand": "2026-12-27 01:23",
+    "aufrufe": 3852,
     "likes": 13,
     "wiedergabedauer_s": 25,
-    "wiedergabe_prozent": 82.59,
-    "dauer_aus_aufrufen": 3105
+    "wiedergabe_prozent": 82.74,
+    "dauer_aus_aufrufen": 3105,
+    "nicht_weggewischt": 0.515
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
    "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
