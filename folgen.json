@@ -175,7 +175,7 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...)."
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie direkt hoch. Um 9:13 und 9:23 scheiterte das an „throttled“, nächster Versuch am 27.12. um 15:36. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...)."
   },
   {
    "nr": 9,
@@ -190,7 +190,7 @@
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...).",
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie direkt hoch. Um 9:13 und 9:23 scheiterte das an „throttled“, nächster Versuch am 27.12. um 15:36. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...).",
    "laenge_s": 35.1,
    "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
   },
@@ -257,7 +257,8 @@
   "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
   "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
   "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
-  "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive."
+  "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
+  "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis."
  ],
  "andere_videos": [
   {
