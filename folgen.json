@@ -209,6 +209,24 @@
    "hinweis": "Liegt seit 27.12.2026 gegen 03:05 (deutsche Zeit) in Drive (Datei 14KVLJOQMQsA6hIlRJJV0OGoHmyQlBWGg). Der Workflow-Upload zu YouTube scheiterte um 03:09 an „throttled“, noch NICHT auf dem Kanal. Nicht noch einmal in Drive legen. Vor jedem neuen Upload erst nachsehen, ob die Folge schon auf dem Kanal ist. Videodatei bleibt über den Commit 49cf1e9 erreichbar (raw.githubusercontent.com/frisch225/plotblock/49cf1e9/videos/...).",
    "laenge_s": 29.9,
    "technik": "Belagerung in drei Jahreszeiten (zeit() schaltet Himmel, Licht, Laub, Schnee), Autos, Zelt, Abschleppwagen, Sofa als Pendel am Haken (haengen()), Taube. Sprechpausen gekürzt, 5 % schneller. Zwischen Sekunde 3 und 9 nur kurze Pausen mit lautem Aufprall"
+  },
+  {
+   "nr": 11,
+   "titel": "Der Mähroboter von nebenan",
+   "datum": "2026-12-27",
+   "idee": "Erzählervideo in Ich-Form nach einem Stilvorbild von Louis (Bildschirmaufnahme): Der alte Kubi will Mittagsruhe, trägt den Pullover, an dem Hilde drei Winter gestrickt hat. Kubis Mähroboter Günther kann nicht wenden, bricht durch die Hecke, frisst Zeitung und Pantoffel, erwischt einen Faden und ribbelt den Pullover auf. Eine Runde um den Baum, zwei um den Zwerg, sieben um den Alten. Hilde: „Der sitzt ja besser als vorher!“ Anfang und Schluss sind dasselbe Bild.",
+   "orte": [
+    "Garten des Alten",
+    "Kubis Garten",
+    "Hildes Stube"
+   ],
+   "laenge_s": 49.9,
+   "einstieg": "Vorgriff auf das Schlussbild (eingewickelt, Blätter im Bart), Dauerspruch „Schon wieder der Junge von nebenan!“",
+   "wendung": "Kettenreaktion, danach Lob von Hilde für den Kokon. Endlosschleife über das gleiche Anfangs- und Schlussbild",
+   "technik": "engine/knete.js, Rasen und Laub als InstancedMesh, Günther mit Augen, Faden als Kurve, Ärmel ribbelt sich auf (arm(...,rest)), kleid('pulli'|'hemd'|'wolle'), Einblendungen als 2D (wort, plakette, zahl, kreispfeil), eigene Polka in F mit 123 bpm in ton.py. Rendern dauert rund 30 Minuten",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 12 weitermachen."
   }
  ],
  "ideen": [],

@@ -1,0 +1,346 @@
+{
+ "nr": 11,
+ "titel": "Der Mähroboter von nebenan",
+ "beschreibung": "Sonntag, 14 Uhr, Mittagsruhe. Dann kommt Günther.\n\n#shorts #comedy #animation",
+ "zeilen": [
+  {
+   "id": "a1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "[o Grrr! Schon wieder der Junge von nebenan!]",
+   "text": "Grrrr! Schon wieder der Junge von nebenan!",
+   "gefuehl": 0.6,
+   "pause": 0.22
+  },
+  {
+   "id": "b1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Sonntag, 14 Uhr. Mittagsruhe.",
+   "text": "Sonntag, vierzehn Uhr. Mittagsruhe.",
+   "gefuehl": 0.4,
+   "pause": 0.12
+  },
+  {
+   "id": "b2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Kissen, Kaffee, Stille. Mehr brauche ich nicht.",
+   "text": "Kissen, Kaffee, Stille. Mehr brauche ich nicht.",
+   "gefuehl": 0.4,
+   "pause": 0.16
+  },
+  {
+   "id": "c1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dazu der Pullover von meiner Hilde.",
+   "text": "Dazu der Pullover von meiner Hilde.",
+   "gefuehl": 0.4,
+   "pause": 0.06
+  },
+  {
+   "id": "c2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Drei Winter hat sie daran gestrickt.",
+   "text": "Drei Winter hat sie daran gestrickt.",
+   "gefuehl": 0.4,
+   "pause": 0.2
+  },
+  {
+   "id": "d1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Nebenan hat Kubi einen neuen Mähroboter.",
+   "text": "Nebenan hat Kubi einen neuen Mähroboter.",
+   "gefuehl": 0.4,
+   "pause": 0.06
+  },
+  {
+   "id": "d2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er nennt ihn Günther.",
+   "text": "Er nennt ihn Günther.",
+   "gefuehl": 0.4,
+   "pause": 0.2
+  },
+  {
+   "id": "e1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Günther kann alles. Nur nicht umdrehen.",
+   "text": "Günther kann alles. Nur nicht umdrehen.",
+   "gefuehl": 0.4,
+   "pause": 0.22
+  },
+  {
+   "id": "e2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Er kommt durch die Hecke.",
+   "text": "Er kommt durch die Hecke.",
+   "gefuehl": 0.4,
+   "pause": 0.25
+  },
+  {
+   "id": "f1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Erst frisst er meine Zeitung.",
+   "text": "Erst frisst er meine Zeitung.",
+   "gefuehl": 0.4,
+   "pause": 0.08
+  },
+  {
+   "id": "f2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dann meinen linken Pantoffel.",
+   "text": "Dann meinen linken Pantoffel.",
+   "gefuehl": 0.4,
+   "pause": 0.2
+  },
+  {
+   "id": "g1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Dann findet er einen Faden.",
+   "text": "Dann findet er einen Faden.",
+   "gefuehl": 0.4,
+   "pause": 0.3
+  },
+  {
+   "id": "g2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "An meinem Pullover.",
+   "text": "An meinem Pullover.",
+   "gefuehl": 0.4,
+   "pause": 0.35
+  },
+  {
+   "id": "h1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Günther fährt los. Mein Ärmel fährt mit.",
+   "text": "Günther fährt los. Mein Ärmel fährt mit.",
+   "gefuehl": 0.45,
+   "pause": 0.15
+  },
+  {
+   "id": "i1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Eine Runde um den Apfelbaum.",
+   "text": "Eine Runde um den Apfelbaum.",
+   "gefuehl": 0.45,
+   "pause": 0.06
+  },
+  {
+   "id": "i2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Zwei Runden um den Gartenzwerg.",
+   "text": "Zwei Runden um den Gartenzwerg.",
+   "gefuehl": 0.45,
+   "pause": 0.06
+  },
+  {
+   "id": "i3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Sieben um mich.",
+   "text": "Sieben um mich.",
+   "gefuehl": 0.45,
+   "pause": 1.05
+  },
+  {
+   "id": "j1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Drei Winter Arbeit. Weg in vierzig Sekunden.",
+   "text": "Drei Winter Arbeit. Weg in vierzig Sekunden.",
+   "gefuehl": 0.4,
+   "pause": 0.25
+  },
+  {
+   "id": "k1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Günther piept. Er ist fertig. Ich auch.",
+   "text": "Günther piept. Er ist fertig. Ich auch.",
+   "gefuehl": 0.4,
+   "pause": 0.5
+  },
+  {
+   "id": "l1",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "[k Haben Sie Günther gesehen?]",
+   "text": "Haben Sie Günther gesehen?",
+   "gefuehl": 0.8,
+   "pause": 0.25
+  },
+  {
+   "id": "l2",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "Ich zeige nicht auf ihn. Ich kann die Arme nicht bewegen.",
+   "text": "Ich zeige nicht auf ihn. Ich kann die Arme nicht bewegen.",
+   "gefuehl": 0.4,
+   "pause": 0.3
+  },
+  {
+   "id": "m1",
+   "wer": "h",
+   "stimme": "k",
+   "markup": "[h Oh, der sitzt ja besser als vorher!]",
+   "text": "Oh, der sitzt ja besser als vorher!",
+   "gefuehl": 0.7,
+   "pause": 0.35,
+   "tonhoehe": 1.2
+  },
+  {
+   "id": "n1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "[o Grrr! Schon wieder der Junge von nebenan!]",
+   "text": "Grrrr! Schon wieder der Junge von nebenan!",
+   "gefuehl": 0.6,
+   "pause": 0
+  }
+ ],
+ "schnitte": [
+  [
+   "augen",
+   "a1"
+  ],
+  [
+   "grr",
+   "a1:3"
+  ],
+  [
+   "luft",
+   "b1"
+  ],
+  [
+   "ruhe",
+   "b1:3"
+  ],
+  [
+   "liste",
+   "b2"
+  ],
+  [
+   "mehr",
+   "b2:3"
+  ],
+  [
+   "pulli",
+   "c1"
+  ],
+  [
+   "strickt",
+   "c2"
+  ],
+  [
+   "kubi",
+   "d1"
+  ],
+  [
+   "name",
+   "d2"
+  ],
+  [
+   "kann",
+   "e1"
+  ],
+  [
+   "stur",
+   "e1:3"
+  ],
+  [
+   "hecke",
+   "e2"
+  ],
+  [
+   "zeitung",
+   "f1"
+  ],
+  [
+   "schuh",
+   "f2"
+  ],
+  [
+   "faden",
+   "g1"
+  ],
+  [
+   "hoch",
+   "g2"
+  ],
+  [
+   "los",
+   "h1"
+  ],
+  [
+   "aermel",
+   "h1:3"
+  ],
+  [
+   "baum",
+   "i1"
+  ],
+  [
+   "zwerg",
+   "i2"
+  ],
+  [
+   "ich",
+   "i3"
+  ],
+  [
+   "arbeit",
+   "j1"
+  ],
+  [
+   "weg",
+   "j1:3"
+  ],
+  [
+   "piept",
+   "k1"
+  ],
+  [
+   "auch",
+   "k1:5"
+  ],
+  [
+   "zaun",
+   "l1"
+  ],
+  [
+   "zeige",
+   "l2"
+  ],
+  [
+   "arme",
+   "l2:5"
+  ],
+  [
+   "hilde",
+   "m1"
+  ],
+  [
+   "augen2",
+   "n1"
+  ],
+  [
+   "grr2",
+   "n1:3"
+  ]
+ ],
+ "nachlauf": 0.35
+}
