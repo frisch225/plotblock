@@ -2,8 +2,8 @@
 
 YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). Deutsche Kurzgeschichten in Klötzchen-Optik. Hauptfigur **Kubi**: Sturkopf, türkise Haare, lila Hoodie, hört nie auf andere. Zweite Figur: **der alte Kubi**, genervt, Brille, weißer Bart.
 
-## Stand der Freigabe (27.12.2026)
-- **Nächtliche Produktionsläufe bauen nur und pushen.** Hochladen (immer privat) macht die Tagesaufgabe, Veröffentlichen der Workflow um 16:45 Uhr.
+## Stand der Freigabe (23.12.2026)
+- **Produktionsläufe laden immer PRIVAT hoch.** Veröffentlichen ist nicht ihre Aufgabe.
 - Louis möchte, dass jeden Tag um 16:45 Uhr das älteste private Video automatisch öffentlich wird. Dafür gibt es den Zapier-Workflow „Plotblock: täglich ein Video aus dem Vorrat veröffentlichen“. Er ist seit 23.12.2026 an. Nur Louis lässt ihn ändern, im Chat.
 - Kinder-Angabe von Louis: **nicht speziell für Kinder**. Deshalb Geschichten für Jugendliche und Erwachsene schreiben (Alltag, Ironie, Spannung), Kinder nicht gezielt ansprechen.
 - `louisfrische2.2@gmail.com` und das Oma-Video gehören Louis.
@@ -21,12 +21,11 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
    - `ton.py`: Musik und Geräusche aus `werkzeuge/tonlib.py`.
 5. **Prüfen vor dem Rendern:** `python3 werkzeuge/rendern.py folgen/<nr> bilder <Zeiten>` mit mindestens 2 Bildern pro Szene, Bild ansehen. Köpfe und Schilder nicht abgeschnitten, Untertitel lesbar, letztes Bild passt zum ersten.
 6. `python3 folgen/<nr>/ton.py`, dann `python3 werkzeuge/rendern.py folgen/<nr> video`. Fertiges Video auf Länge, Ton und ein paar Bilder prüfen.
-7. **Ablegen:** committen und auf `main` pushen. **Nicht in Drive legen und nachts nicht hochladen:** YouTube-Uploads über Zapier scheitern zwischen Mitternacht und 9 Uhr deutscher Zeit immer an „429/throttled“, auch direkt (Test 27.12., 01:25). Louis hat am 27.12. gebeten, dass Claude selbst hochlädt. Das macht jeden Tag um 9:47 Uhr die geplante Aufgabe „Plotblock: fertige Folgen hochladen“.
-   - Dafür müssen in `folgen.json` stehen: `titel` (genau wie der Dateiname in `videos/`), `youtube_id` leer und `"upload": "bereit"`. Die Beschreibung kommt aus `folge.json`.
-   - `"upload": "wartet auf Louis"` heißt: nicht hochladen.
-8. In `videos/` alle Folgen behalten, die noch keine `youtube_id` haben, dazu die letzten 3 hochgeladenen.
-
-**Hochladen (nur 9 bis 24 Uhr):** Zapier „YouTube: Upload Video“ mit der Adresse `https://raw.githubusercontent.com/frisch225/plotblock/main/videos/<Titel, URL-kodiert>.mp4`, `private`, Kategorie 24, nicht für Kinder, ohne Benachrichtigung, Sprache `de`. Vorher auf dem Kanal nachsehen, ob der Titel schon da ist. Älteste Folge zuerst, höchstens 4 am Tag. Veröffentlichen übernimmt der Workflow um 16:45 Uhr: jeden Tag das älteste private Video, das mindestens 6 Stunden alt ist.
+7. **Ablegen:** committen und auf `main` pushen, dann in Zapier „Google Drive: Upload File“ mit
+   - Datei: `https://raw.githubusercontent.com/frisch225/plotblock/main/videos/<Titel, URL-kodiert>.mp4`
+   - Ordner: `1Y976fnPqBvjA1Azaoy9w7pGnUPMwTp5B` („Plotblock Shorts fertig“)
+   - Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ lädt es dann hoch. Nie zusätzlich direkt hochladen, sonst gibt es die Folge doppelt.
+8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
 ## Was bei den Zuschauern ankommt (Auswertung vom 27.12.2026)
 Verlaufskurven gibt es für 3 Folgen, Aufrufe für 7. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.

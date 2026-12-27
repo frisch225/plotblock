@@ -159,8 +159,7 @@
     "titel": "Übermüdet zum Vorstellungsgespräch (Hessisch)",
     "laenge_s": 67.1,
     "hinweis": "Von Louis bestellt und als Datei geschickt, nicht hochgeladen. Nur EINE der beiden Fassungen veröffentlichen, eine zweite Fassung bekam bei Folge 1 kaum Aufrufe."
-   },
-   "upload": "wartet auf Louis"
+   }
   },
   {
    "nr": 8,
@@ -176,8 +175,7 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Workflow-Lauf nicht wiederholen.",
-   "upload": "bereit"
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...)."
   },
   {
    "nr": 9,
@@ -192,10 +190,9 @@
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Workflow-Lauf nicht wiederholen.",
+   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...).",
    "laenge_s": 35.1,
-   "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt",
-   "upload": "bereit"
+   "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
   }
  ],
  "ideen": [],
