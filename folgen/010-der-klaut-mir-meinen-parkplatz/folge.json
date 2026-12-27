@@ -3,8 +3,22 @@
  "titel": "Der klaut mir meinen Parkplatz",
  "beschreibung": "Zwei Sturköpfe, ein Parkplatz. Keiner gibt nach.\n\n#shorts #comedy #animation",
  "szenen": [
-  0,
-  32
+  0.0,
+  1.6333,
+  3.8,
+  5.9,
+  8.3,
+  10.4,
+  12.2667,
+  13.7667,
+  16.3667,
+  19.0,
+  21.1333,
+  22.7667,
+  23.8,
+  25.8667,
+  28.2333,
+  29.9
  ],
  "zeilen": [
   {
@@ -16,7 +30,7 @@
     "MEINEN PARKPLATZ!"
    ],
    "gefuehl": 0.85,
-   "start": 0
+   "start": 0.08
   },
   {
    "id": "o1",
@@ -27,7 +41,7 @@
     "ICH WAR ZUERST DA!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 1.72
   },
   {
    "id": "k2",
@@ -38,18 +52,18 @@
     "BIS DU AUFGIBST!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 3.92
   },
   {
    "id": "o2",
    "wer": "o",
-   "text": "Ich bin Rentner. Ich hab Zeit.",
+   "text": "Ich bin in Rente. Ich hab Zeit!",
    "untertitel": [
-    "ICH BIN RENTNER.",
+    "ICH BIN IN RENTE.",
     "ICH HAB ZEIT."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 6.3
   },
   {
    "id": "k3",
@@ -60,7 +74,7 @@
     "GIB ENDLICH AUF!"
    ],
    "gefuehl": 0.85,
-   "start": 0
+   "start": 8.4
   },
   {
    "id": "o3",
@@ -71,7 +85,7 @@
     "MÖCHTEST DU EIN EI?"
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 10.45
   },
   {
    "id": "k4",
@@ -82,7 +96,7 @@
     "JA, BITTE."
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 12.33
   },
   {
    "id": "k5",
@@ -92,7 +106,7 @@
     "HIER IST BESETZT!"
    ],
    "gefuehl": 0.95,
-   "start": 0
+   "start": 14.3
   },
   {
    "id": "o4",
@@ -102,7 +116,7 @@
     "BESETZT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 15.15
   },
   {
    "id": "o5",
@@ -114,7 +128,7 @@
     "DEIN AUTO?"
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 16.75
   },
   {
    "id": "k6",
@@ -126,17 +140,17 @@
     "UND DU?"
    ],
    "gefuehl": 0.6,
-   "start": 0
+   "start": 19.1
   },
   {
    "id": "o6",
    "wer": "o",
-   "text": "Ich auch nicht.",
+   "text": "Nö. Ich auch nicht.",
    "untertitel": [
-    "ICH AUCH NICHT."
+    "NÖ. ICH AUCH NICHT."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 21.2
   },
   {
    "id": "k7",
@@ -147,7 +161,7 @@
     "WIR PARKEN HIER!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 24.15
   },
   {
    "id": "o7",
@@ -158,7 +172,7 @@
     "ABER FALSCH."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 26.35
   },
   {
    "id": "t1",
@@ -168,7 +182,7 @@
     "BESETZT!"
    ],
    "gefuehl": 0.7,
-   "start": 0,
+   "start": 28.68,
    "stimme": "k",
    "tonhoehe": 1.35
   }
