@@ -173,9 +173,9 @@
    "einstieg": "Statue kippt ab Bild 1, erster Satz nennt die ganze Lage",
    "wendung": "Enthüllung über den ganzen Ort: Keine Statue ist echt. Danach Rechnung als Schlusspointe, keine Endlosschleife",
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
-   "youtube_id": "",
+   "youtube_id": "UbIHTofWALU",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie direkt hoch. Um 9:13 und 9:23 scheiterte das an „throttled“, nächster Versuch am 27.12. um 15:36. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...)."
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
   },
   {
    "nr": 9,
@@ -188,9 +188,9 @@
    ],
    "einstieg": "Kubi wird im Bett durchgeschüttelt, erster Satz nennt die ganze Lage",
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
-   "youtube_id": "",
+   "youtube_id": "N9Ftk79XP_U",
    "zahlen": {},
-   "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie direkt hoch. Um 9:13 und 9:23 scheiterte das an „throttled“, nächster Versuch am 27.12. um 15:36. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...).",
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal.",
    "laenge_s": 35.1,
    "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
   },
@@ -204,9 +204,9 @@
    ],
    "einstieg": "Kubi hängt waagerecht am Schild, der Alte zieht an seinen Beinen, erster Satz nennt den Konflikt",
    "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
-   "youtube_id": "",
+   "youtube_id": "ivVgWCGIGis",
    "zahlen": {},
-   "hinweis": "Liegt seit 27.12.2026 gegen 03:05 (deutsche Zeit) in Drive (Datei 14KVLJOQMQsA6hIlRJJV0OGoHmyQlBWGg). Der Workflow-Upload zu YouTube scheiterte um 03:09 an „throttled“, noch NICHT auf dem Kanal. Nicht noch einmal in Drive legen. Vor jedem neuen Upload erst nachsehen, ob die Folge schon auf dem Kanal ist. Videodatei bleibt über den Commit 49cf1e9 erreichbar (raw.githubusercontent.com/frisch225/plotblock/49cf1e9/videos/...).",
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal.",
    "laenge_s": 29.9,
    "technik": "Belagerung in drei Jahreszeiten (zeit() schaltet Himmel, Licht, Laub, Schnee), Autos, Zelt, Abschleppwagen, Sofa als Pendel am Haken (haengen()), Taube. Sprechpausen gekürzt, 5 % schneller. Zwischen Sekunde 3 und 9 nur kurze Pausen mit lautem Aufprall"
   },
@@ -238,11 +238,11 @@
    ],
    "einstieg": "Kubi zappelt am Seil über dem Abgrund, erster Satz „Hilfe! Zieh mich hoch!“, zweiter Satz nennt die Bedingung",
    "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
-   "youtube_id": "",
+   "youtube_id": "qZZSCO5i4Eo",
    "zahlen": {},
    "laenge_s": 31.6,
    "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
-   "hinweis": "Liegt seit 27.12.2026 06:07 (deutsche Zeit) in Drive (Datei 1urDiIpHYGctnKVG52lstjmQBJHW9YQZ8). Der Workflow-Upload zu YouTube scheiterte um 06:11 an „throttled“, noch NICHT auf dem Kanal. Nicht noch einmal in Drive legen. Vor jedem neuen Upload erst nachsehen, ob die Folge schon auf dem Kanal ist. Videodatei bleibt über den Commit 505a9bc erreichbar (raw.githubusercontent.com/frisch225/plotblock/505a9bc/videos/...)."
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
   }
  ],
  "ideen": [],
@@ -258,7 +258,8 @@
   "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
   "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
   "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
-  "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis."
+  "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis.",
+  "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt."
  ],
  "andere_videos": [
   {
