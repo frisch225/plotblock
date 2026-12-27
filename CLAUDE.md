@@ -37,10 +37,10 @@ Verlaufskurven gibt es für 3 Folgen, Aufrufe für 7. Das sind Hinweise, keine B
 | Mein Spiegelbild ist weg | 1487 | 57 % | 57 % / 41 % / 20 % |
 
 - **Ein klarer Konflikt schlägt ein Rätsel.** Oma (jemand verfolgt mich) und Knopf (nicht drücken) versteht man sofort. Beim Spiegelbild muss man mitdenken und lesen, dort springen die meisten ab. Regel: Wer will was, und was steht im Weg, muss nach 3 Sekunden ohne Nachdenken klar sein.
-- **Sekunde 4 bis 7 ist die Klippe.** Dort verlieren alle drei Folgen am meisten (Spiegelbild 35 %, Knopf 20 %, Oma 15 %). Bei Spiegelbild (2,0 bis 4,8 s) und Knopf (5,2 bis 6,8 s) spricht um diese Stelle niemand. Regel: Zwischen Sekunde 3 und 8 keine Sprechpause über 0,5 s, und genau dort kommt die erste große Verschärfung.
+- **Sekunde 4 bis 9 ist die Klippe.** Nach dem Einstieg verlieren hier alle drei Folgen am steilsten: Spiegelbild 35 % (4,4 bis 6,8 s), Knopf 20 % (4,4 bis 6,3 s), Oma 18 % (6,9 bis 9 s). Bei Spiegelbild (2,0 bis 4,8 s) und Knopf (5,2 bis 6,8 s) spricht um diese Stelle niemand. Regel: Zwischen Sekunde 3 und 9 keine Sprechpause über 0,5 s, und genau dort kommt die erste große Verschärfung.
 - **Nichts Wichtiges nur als Schrift im Bild zeigen.** Was man für die Geschichte braucht, wird auch gesagt oder gespielt.
 - **Der Einstieg entscheidet über die Hälfte.** Rund die Hälfte wischt sofort weiter. Am besten hielt der Panik-Einstieg vom Spiegelbild (58 % blieben, Oma 52 %, Knopf 49 %). Ideal: Panik-Einstieg plus einfacher Konflikt.
-- **Wer die Hälfte schafft, bleibt meist bis zum Schluss.** Kürzer hilft also weniger als ein stärkerer Anfang. 25 bis 33 Sekunden bleiben richtig.
+- **Bei verständlichen Folgen bleibt, wer die Hälfte schafft.** Oma verliert danach nur noch wenig (47 auf 39 %), Knopf etwas mehr (49 auf 34 %), das Spiegelbild halbiert sich (41 auf 20 %). Bloßes Kürzen hilft also weniger als ein stärkerer Anfang. 25 bis 33 Sekunden vorerst beibehalten.
 - **Dieselbe Folge nie zweimal veröffentlichen** (zweite Fassung vom Knopf: 4 Aufrufe).
 - **Abstand halten:** Aufzug und Angel gingen am 25.12. gleichzeitig online. Angel kam auf 1124 Aufrufe, Aufzug auf 6. Einmal passiert, deshalb nur Vermutung, aber lieber eine Folge pro Tag. Über den Inhalt vom Aufzug sagt die 6 nichts.
 
