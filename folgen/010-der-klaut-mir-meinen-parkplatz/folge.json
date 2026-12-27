@@ -1,0 +1,176 @@
+{
+ "nr": 10,
+ "titel": "Der klaut mir meinen Parkplatz",
+ "beschreibung": "Zwei Sturköpfe, ein Parkplatz. Keiner gibt nach.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  32
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Der klaut mir meinen Parkplatz!",
+   "untertitel": [
+    "DER KLAUT MIR",
+    "MEINEN PARKPLATZ!"
+   ],
+   "gefuehl": 0.85,
+   "start": 0
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Deinen? Ich war zuerst da!",
+   "untertitel": [
+    "DEINEN?",
+    "ICH WAR ZUERST DA!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Ich bleib hier, bis du aufgibst!",
+   "untertitel": [
+    "ICH BLEIB HIER,",
+    "BIS DU AUFGIBST!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Ich bin Rentner. Ich hab Zeit.",
+   "untertitel": [
+    "ICH BIN RENTNER.",
+    "ICH HAB ZEIT."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Tag drei! Gib endlich auf!",
+   "untertitel": [
+    "TAG DREI!",
+    "GIB ENDLICH AUF!"
+   ],
+   "gefuehl": 0.85,
+   "start": 0
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Niemals. Möchtest du ein Ei?",
+   "untertitel": [
+    "NIEMALS.",
+    "MÖCHTEST DU EIN EI?"
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Nein! Ja, bitte.",
+   "untertitel": [
+    "NEIN!",
+    "JA, BITTE."
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Hier ist besetzt!",
+   "untertitel": [
+    "HIER IST BESETZT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Besetzt!",
+   "untertitel": [
+    "BESETZT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Sag mal, wo steht eigentlich dein Auto?",
+   "untertitel": [
+    "SAG MAL,",
+    "WO STEHT EIGENTLICH",
+    "DEIN AUTO?"
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Ich hab gar kein Auto. Und du?",
+   "untertitel": [
+    "ICH HAB GAR",
+    "KEIN AUTO.",
+    "UND DU?"
+   ],
+   "gefuehl": 0.6,
+   "start": 0
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Ich auch nicht.",
+   "untertitel": [
+    "ICH AUCH NICHT."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Hey! Wir parken hier!",
+   "untertitel": [
+    "HEY!",
+    "WIR PARKEN HIER!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Ja. Aber falsch.",
+   "untertitel": [
+    "JA.",
+    "ABER FALSCH."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "t1",
+   "wer": "t",
+   "text": "Hier ist besetzt!",
+   "untertitel": [
+    "BESETZT!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.35
+  }
+ ]
+}

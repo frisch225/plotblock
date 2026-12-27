@@ -13,7 +13,7 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
@@ -24,7 +24,7 @@
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 4,
     "likes": 0,
     "wiedergabedauer_s": 9,
@@ -45,7 +45,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 15,
@@ -70,7 +70,7 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 1263,
     "likes": 6
    },
@@ -91,7 +91,7 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 1071,
     "likes": 7
    },
@@ -111,8 +111,8 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
-    "aufrufe": 6,
+    "stand": "2026-12-27 02:45",
+    "aufrufe": 7,
     "likes": 0
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -132,7 +132,7 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 1124,
     "likes": 11
    },
@@ -193,6 +193,20 @@
    "hinweis": "Liegt in Drive (nachts am Upload gescheitert). Auf Wunsch von Louis (27.12.) lädt Claude sie am 27.12. gegen 9:15 direkt hoch. Nicht noch einmal in Drive legen, Workflow-Lauf nicht wiederholen. Videodatei bleibt über den Commit 0106824 erreichbar (raw.githubusercontent.com/frisch225/plotblock/0106824/videos/...).",
    "laenge_s": 35.1,
    "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
+  },
+  {
+   "nr": 10,
+   "titel": "Der klaut mir meinen Parkplatz",
+   "datum": "2026-12-27",
+   "idee": "Kubi und der alte Kubi streiten um einen Parkplatz und belagern ihn mit Klappstuhl, Sofa und Zelt, tagelang bis in den Winter. Dann fragt der Alte, wo Kubis Auto steht: Beide haben gar keins. Danach werden sie samt Sofa abgeschleppt („Wir parken hier!“ „Ja. Aber falsch.“), und eine Taube besetzt den Platz.",
+   "orte": [
+    "Parkplatz am Straßenrand (Sommer, Herbst, Winter)"
+   ],
+   "einstieg": "Kubi hängt waagerecht am Schild, der Alte zieht an seinen Beinen, erster Satz nennt den Konflikt",
+   "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "In Arbeit (Entwurf)."
   }
  ],
  "ideen": [],
@@ -214,7 +228,7 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-27 01:23",
+    "stand": "2026-12-27 02:45",
     "aufrufe": 3852,
     "likes": 13,
     "wiedergabedauer_s": 25,
