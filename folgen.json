@@ -239,7 +239,9 @@
    "einstieg": "Kubi zappelt am Seil über dem Abgrund, erster Satz „Hilfe! Zieh mich hoch!“, zweiter Satz nennt die Bedingung",
    "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
    "youtube_id": "",
-   "zahlen": {}
+   "zahlen": {},
+   "laenge_s": 31.6,
+   "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s"
   }
  ],
  "ideen": [],
