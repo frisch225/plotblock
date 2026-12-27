@@ -1,0 +1,185 @@
+{
+ "nr": 12,
+ "titel": "Ich entschuldige mich niemals",
+ "beschreibung": "Ein Wort, und er wäre gerettet. Aber Kubi ist ein Sturkopf.\n\n#shorts #comedy #animation",
+ "szenen": [],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Hilfe! Zieh mich hoch!",
+   "untertitel": [
+    "HILFE!",
+    "ZIEH MICH HOCH!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Erst entschuldigst du dich!",
+   "untertitel": [
+    "ERST ENTSCHULDIGST",
+    "DU DICH!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Niemals! Ich war das nicht!",
+   "untertitel": [
+    "NIEMALS!",
+    "ICH WAR DAS NICHT!"
+   ],
+   "gefuehl": 0.85,
+   "start": 0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Dann lasse ich eine Hand los!",
+   "untertitel": [
+    "DANN LASSE ICH",
+    "EINE HAND LOS!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Spinnst du? Das ist tief!",
+   "untertitel": [
+    "SPINNST DU?",
+    "DAS IST TIEF!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Und wer hat mein Käsebrot gegessen?",
+   "untertitel": [
+    "UND WER HAT MEIN",
+    "KÄSEBROT GEGESSEN?"
+   ],
+   "gefuehl": 0.65,
+   "start": 0
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Die Ziege! Hinter dir!",
+   "untertitel": [
+    "DIE ZIEGE!",
+    "HINTER DIR!"
+   ],
+   "gefuehl": 0.85,
+   "start": 0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Ja, ja. Immer ist es die Ziege.",
+   "untertitel": [
+    "JA, JA.",
+    "IMMER IST ES",
+    "DIE ZIEGE."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Sie frisst das Seil!",
+   "untertitel": [
+    "SIE FRISST",
+    "DAS SEIL!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Sag einfach Entschuldigung!",
+   "untertitel": [
+    "SAG EINFACH",
+    "ENTSCHULDIGUNG!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Lieber falle ich runter!",
+   "untertitel": [
+    "LIEBER FALLE",
+    "ICH RUNTER!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Oh. Da ist ja der Boden.",
+   "untertitel": [
+    "OH.",
+    "DA IST JA DER BODEN."
+   ],
+   "gefuehl": 0.55,
+   "start": 0
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Ha! Ich hab mich nicht entschuldigt!",
+   "untertitel": [
+    "HA!",
+    "ICH HAB MICH",
+    "NICHT ENTSCHULDIGT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Entschuldigung?",
+   "untertitel": [
+    "ENTSCHULDIGUNG?"
+   ],
+   "gefuehl": 0.4,
+   "start": 0
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Na also. Geht doch.",
+   "untertitel": [
+    "NA ALSO.",
+    "GEHT DOCH."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Wo ist eigentlich das Seil?",
+   "untertitel": [
+    "WO IST EIGENTLICH",
+    "DAS SEIL?"
+   ],
+   "gefuehl": 0.55,
+   "start": 0
+  }
+ ]
+}

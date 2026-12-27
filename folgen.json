@@ -13,7 +13,7 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
@@ -24,7 +24,7 @@
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
    "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
    "zahlen_neue_stimmen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 4,
     "likes": 0,
     "wiedergabedauer_s": 9,
@@ -45,7 +45,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 15,
@@ -70,8 +70,8 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
-    "aufrufe": 1263,
+    "stand": "2026-12-27 05:45",
+    "aufrufe": 1265,
     "likes": 6
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -91,7 +91,7 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 1071,
     "likes": 7
    },
@@ -111,8 +111,8 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
-    "aufrufe": 7,
+    "stand": "2026-12-27 05:45",
+    "aufrufe": 9,
     "likes": 0
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
@@ -132,7 +132,7 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 1124,
     "likes": 11
    },
@@ -227,6 +227,19 @@
    "youtube_id": "",
    "zahlen": {},
    "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 12 weitermachen."
+  },
+  {
+   "nr": 12,
+   "titel": "Ich entschuldige mich niemals",
+   "datum": "2026-12-27",
+   "idee": "Kubi hängt am Seil über dem Abgrund. Der alte Kubi zieht ihn nur hoch, wenn er sich für das gegessene Käsebrot entschuldigt. Kubi war es nicht, es war die Ziege, und die frisst jetzt auch noch das Seil. Es reißt, doch der Boden ist direkt unter ihm. Kubi jubelt, der Nebel verzieht sich: Er steht auf einem winzigen Vorsprung. „Entschuldigung?“ „Geht doch. Wo ist eigentlich das Seil?“",
+   "orte": [
+    "Felswand im Nebel"
+   ],
+   "einstieg": "Kubi zappelt am Seil über dem Abgrund, erster Satz „Hilfe! Zieh mich hoch!“, zweiter Satz nennt die Bedingung",
+   "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {}
   }
  ],
  "ideen": [],
@@ -249,7 +262,7 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-27 02:45",
+    "stand": "2026-12-27 05:45",
     "aufrufe": 3852,
     "likes": 13,
     "wiedergabedauer_s": 25,
