@@ -111,7 +111,7 @@ function makeKubi(old) {
         if (old) { g.strokeStyle = '#3a3f55'; g.lineWidth = 11; g.beginPath(); g.roundRect(cx - 70, cy - 76, 140, 152, 24); g.stroke(); }
       }
       g.save(); g.translate(cx, 118 - browY * 26 - wide * 14); g.rotate(s * brow * -.42 + 0);
-      g.fillStyle = old ? '#c9ccd8' : '#0d7d71'; rr(g, -58, -13, 116, 27, 10); g.restore();
+      g.fillStyle = f.brauen || (old ? '#c9ccd8' : '#0d7d71'); rr(g, -58, -13, 116, 27, 10); g.restore();
     }
     if (old) { g.fillStyle = '#3a3f55'; g.fillRect(256 - 36, 205, 72, 11); }
     const mw = 128 - open * 18, my = 372, mh = 14 + open * 108;
