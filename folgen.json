@@ -290,12 +290,17 @@
    "wendung": "Die eigene Waffe trifft den Geist selbst, danach antwortet er mit Kubis Satz. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "Fertig, wird am 28.12.2026 in Drive abgelegt. Nächtliche Läufe: nicht neu bauen.",
+   "hinweis": "Fertig, liegt seit 28.12.2026 früh in Drive (Datei-ID 1E0lzjALgEtHc1M6CRBCOmQl1HHUoliGz). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:20). Nächtliche Läufe: nicht neu bauen, mit Nr. 15 weitermachen.",
    "laenge_s": 34.9,
    "technik": "Geist = alter Kubi umgefaerbt (farben()) mit Schweif statt Beinen, Lichtschein und Punktlicht; Kopf abnehmbar (neck.position); schwebende Moebel (flug()); Umriss-Loecher in der Wand als Canvas (loch()); abrollende Rechnung (papier()); Hut, Schlips, Koffer; neue Option brauen in face(). Zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
   }
  ],
- "ideen": [],
+ "ideen": [
+  "Supermarktkasse: Kubi will mit einer einzigen Zitrone vor dem alten Kubi mit vollem Wagen drankommen",
+  "Waschsalon: Kubis Lieblingssocke steckt in der Maschine des Alten, keiner öffnet die Tür",
+  "Campingplatz: Kubi baut sein Zelt stur ohne Anleitung auf",
+  "Fundbüro: Kubi soll beweisen, dass der Regenschirm ihm gehört"
+ ],
  "erkenntnisse": [
   "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
   "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
@@ -310,7 +315,8 @@
   "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
   "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis.",
   "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt.",
-  "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive."
+  "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive.",
+  "UPLOAD (28.12., 06:20): Auch der elfte nächtliche Workflow-Upload (Folge 14) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folgen 13 und 14 liegen nur in Drive."
  ],
  "andere_videos": [
   {
