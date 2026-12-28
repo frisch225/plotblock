@@ -1,0 +1,206 @@
+{
+ "nr": 13,
+ "titel": "Das Flugzeug fliegt ohne mich",
+ "beschreibung": "Kein Ticket, kein Platz. Aber warum will Kubi so dringend mit?\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  30
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Halt! Das Flugzeug fliegt ohne mich!",
+   "untertitel": [
+    "HALT!",
+    "DAS FLUGZEUG",
+    "FLIEGT OHNE MICH!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Ohne Ticket kommst du hier nicht rein!",
+   "untertitel": [
+    "OHNE TICKET",
+    "KOMMST DU HIER",
+    "NICHT REIN!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Ich muss aber mit!",
+   "untertitel": [
+    "ICH MUSS ABER MIT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Sogar das Huhn hat ein Ticket!",
+   "untertitel": [
+    "SOGAR DAS HUHN",
+    "HAT EIN TICKET!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Dann fliege ich eben draußen mit!",
+   "untertitel": [
+    "DANN FLIEGE ICH",
+    "EBEN DRAUSSEN MIT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Mach sofort auf!",
+   "untertitel": [
+    "MACH SOFORT AUF!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Besetzt!",
+   "untertitel": [
+    "BESETZT!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Ich muss wirklich da rein!",
+   "untertitel": [
+    "ICH MUSS WIRKLICH",
+    "DA REIN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Warum denn, um Himmels willen?",
+   "untertitel": [
+    "WARUM DENN,",
+    "UM HIMMELS WILLEN?"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Weil ich der Pilot bin!",
+   "untertitel": [
+    "WEIL ICH",
+    "DER PILOT BIN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Und wer fliegt dann gerade?",
+   "untertitel": [
+    "UND WER FLIEGT",
+    "DANN GERADE?"
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Komm rein! Schnell!",
+   "untertitel": [
+    "KOMM REIN!",
+    "SCHNELL!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ohne Ticket?",
+   "untertitel": [
+    "OHNE TICKET?"
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Hier! Erste Klasse!",
+   "untertitel": [
+    "HIER!",
+    "ERSTE KLASSE!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Mit Fensterplatz?",
+   "untertitel": [
+    "MIT FENSTERPLATZ?"
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "o8",
+   "wer": "o",
+   "text": "Ja, ja, ja!",
+   "untertitel": [
+    "JA! JA! JA!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o9",
+   "wer": "o",
+   "text": "Und wer fliegt jetzt?",
+   "untertitel": [
+    "UND WER",
+    "FLIEGT JETZT?"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Keine Ahnung. Ich habe Fensterplatz.",
+   "untertitel": [
+    "KEINE AHNUNG.",
+    "ICH HAB",
+    "FENSTERPLATZ."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  }
+ ]
+}

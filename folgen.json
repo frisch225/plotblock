@@ -13,12 +13,12 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
+    "stand": "2026-12-28 02:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
-    "wiedergabe_prozent": 79.33,
-    "dauer_aus_aufrufen": 1665,
+    "wiedergabe_prozent": 79.21,
+    "dauer_aus_aufrufen": 1904,
     "nicht_weggewischt": 0.495
    },
    "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
@@ -45,13 +45,13 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
+    "stand": "2026-12-28 02:45",
     "aufrufe": 1487,
     "likes": 18,
-    "wiedergabedauer_s": 15,
-    "wiedergabe_prozent": 56.86,
-    "dauer_aus_aufrufen": 1056,
-    "nicht_weggewischt": 0.576
+    "wiedergabedauer_s": 17,
+    "wiedergabe_prozent": 61.77,
+    "dauer_aus_aufrufen": 1486,
+    "nicht_weggewischt": 0.58
    },
    "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
   },
@@ -70,9 +70,13 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
-    "aufrufe": 1265,
-    "likes": 6
+    "stand": "2026-12-28 02:45",
+    "aufrufe": 1282,
+    "likes": 6,
+    "wiedergabedauer_s": 28,
+    "wiedergabe_prozent": 88.64,
+    "dauer_aus_aufrufen": 1261,
+    "nicht_weggewischt": 0.44
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
@@ -91,9 +95,13 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
-    "aufrufe": 1071,
-    "likes": 7
+    "stand": "2026-12-28 02:45",
+    "aufrufe": 1199,
+    "likes": 10,
+    "wiedergabedauer_s": 23,
+    "wiedergabe_prozent": 70.86,
+    "dauer_aus_aufrufen": 1069,
+    "nicht_weggewischt": 0.461
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
@@ -111,7 +119,7 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
+    "stand": "2026-12-28 02:45",
     "aufrufe": 9,
     "likes": 0
    },
@@ -132,9 +140,13 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
-    "aufrufe": 1124,
-    "likes": 11
+    "stand": "2026-12-28 02:45",
+    "aufrufe": 1166,
+    "likes": 11,
+    "wiedergabedauer_s": 23,
+    "wiedergabe_prozent": 68.34,
+    "dauer_aus_aufrufen": 840,
+    "nicht_weggewischt": 0.375
    },
    "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
   },
@@ -174,7 +186,11 @@
    "wendung": "Enthüllung über den ganzen Ort: Keine Statue ist echt. Danach Rechnung als Schlusspointe, keine Endlosschleife",
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "UbIHTofWALU",
-   "zahlen": {},
+   "zahlen": {
+    "stand": "2026-12-28 02:45",
+    "aufrufe": 1444,
+    "likes": 14
+   },
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
   },
   {
@@ -243,6 +259,21 @@
    "laenge_s": 31.6,
    "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
+  },
+  {
+   "nr": 13,
+   "titel": "Das Flugzeug fliegt ohne mich",
+   "datum": "2026-12-28",
+   "idee": "Kubi rennt einem startenden Flugzeug hinterher. Der alte Kubi (Steward) lässt ihn ohne Ticket nicht hinein, sogar das Huhn hat eins. Kubi fliegt auf der Tragfläche mit und klopft ans Fenster. Warum er unbedingt mit muss? Er ist der Pilot. Jetzt fliegt keiner. Der Alte wirft ihm Tickets hinterher, Kubi verlangt einen Fensterplatz und bleibt dann stur darauf sitzen. Am Steuer sitzt das Huhn.",
+   "orte": [
+    "Startbahn",
+    "Flugzeug (Tragfläche, Kabine, Cockpit)"
+   ],
+   "einstieg": "Kubi rennt neben dem rollenden Flugzeug, erster Satz nennt die ganze Lage",
+   "wendung": "Der Grund kommt spät und macht alles schlimmer (der Ausgesperrte ist der Pilot). Danach Sturheit mit den eigenen Regeln des Alten, das früh gezeigte Huhn als Schlussbild. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "IN ARBEIT"
   }
  ],
  "ideen": [],
@@ -268,13 +299,13 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-27 05:45",
+    "stand": "2026-12-28 02:45",
     "aufrufe": 3852,
     "likes": 13,
     "wiedergabedauer_s": 25,
-    "wiedergabe_prozent": 82.74,
-    "dauer_aus_aufrufen": 3105,
-    "nicht_weggewischt": 0.515
+    "wiedergabe_prozent": 82.68,
+    "dauer_aus_aufrufen": 3809,
+    "nicht_weggewischt": 0.517
    },
    "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
    "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
