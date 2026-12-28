@@ -38,7 +38,7 @@ groove(0,a(4),spuk,sb,.95); stuecke(0,a(4),[57,64,60,64],zupf,.10,.15)
 musik(theremin(76,88,1.9),0,.045); musik(theremin(81,69,1.5),a(1),.04); musik(theremin(69,86,1.3),a(3),.045)
 froh=[72,76,79,76,81,79,76,0,77,81,84,81,79,76,74,0]; fb=[48,0,55,0,48,0,55,0,41,0,48,0,43,0,50,0]
 groove(a(4),a(5),froh,fb,.95); groove(a(5),a(6),spuk,sb,.85); musik(theremin(74,86,1.2),a(5),.04); groove(a(6),a(7),froh,fb,.95)
-stuecke(a(7),a(8),[57,0,60,0,56,0,59,0],zupf,.2,.2); groove(a(8),a(9),spuk[8:],sb[8:],.8)
+stuecke(a(7),a(8),[57,0,60,0,56,0,59,0],zupf,.2,.2); groove(a(8),a(9),spuk[8:],sb[8:],.4)
 for i,m in enumerate((69,70,71,72,73,74)): musik(zupf(m),a(9,.05)+i*.1,.2)
 musik(orgel(38,a(11)-a(10)),a(10,.05),.10)
 jagd=[81,80,81,84,81,80,77,76]; stuecke(a(11,.4),a(12,.42),jagd,zupf,.25,.1)

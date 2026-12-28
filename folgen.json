@@ -290,7 +290,9 @@
    "wendung": "Die eigene Waffe trifft den Geist selbst, danach antwortet er mit Kubis Satz. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "In Arbeit (Stand 28.12.2026 05:55): Entwurf"
+   "hinweis": "Fertig, wird am 28.12.2026 in Drive abgelegt. Nächtliche Läufe: nicht neu bauen.",
+   "laenge_s": 34.9,
+   "technik": "Geist = alter Kubi umgefaerbt (farben()) mit Schweif statt Beinen, Lichtschein und Punktlicht; Kopf abnehmbar (neck.position); schwebende Moebel (flug()); Umriss-Loecher in der Wand als Canvas (loch()); abrollende Rechnung (papier()); Hut, Schlips, Koffer; neue Option brauen in face(). Zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
   }
  ],
  "ideen": [],

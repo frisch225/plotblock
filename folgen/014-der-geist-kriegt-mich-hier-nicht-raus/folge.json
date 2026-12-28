@@ -119,13 +119,13 @@
   {
    "id": "k5",
    "wer": "k",
-   "text": "Nein! Vor gar nichts!",
+   "text": "Nein, vor gar nichts.",
    "untertitel": [
     "NEIN!",
     "VOR GAR NICHTS!"
    ],
-   "gefuehl": 0.8,
-   "start": 14.917
+   "gefuehl": 0.55,
+   "start": 14.897
   },
   {
    "id": "o5",
