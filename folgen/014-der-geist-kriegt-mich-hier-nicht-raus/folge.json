@@ -4,7 +4,26 @@
  "beschreibung": "Fliegende Möbel, Kopf ab, Kettenrasseln. Kubi hat vor gar nichts Angst. Oder doch?\n\n#shorts #comedy #animation",
  "szenen": [
   0,
-  1
+  2.0,
+  4.0333,
+  5.8,
+  7.2667,
+  9.3,
+  11.0333,
+  13.0667,
+  14.8667,
+  16.2667,
+  16.9334,
+  18.7,
+  20.2,
+  21.2,
+  23.3333,
+  25.3667,
+  26.3333,
+  29.6333,
+  31.2,
+  32.4,
+  34.9
  ],
  "zeilen": [
   {
@@ -16,7 +35,7 @@
     "AUS MEINEM HAUS!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 0.06
   },
   {
    "id": "o1",
@@ -27,7 +46,7 @@
     "DAS IST MEIN HAUS!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 2.05
   },
   {
    "id": "k2",
@@ -38,7 +57,7 @@
     "ICH HAB ES GEKAUFT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 4.103
   },
   {
    "id": "o2",
@@ -49,7 +68,7 @@
     "ALLES FLIEGT?"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 5.9
   },
   {
    "id": "k3",
@@ -61,7 +80,7 @@
     "DRUNTER SAUGEN!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 7.327
   },
   {
    "id": "o3",
@@ -72,7 +91,7 @@
     "KOPF ABGEHT?"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 9.38
   },
   {
    "id": "k4",
@@ -84,7 +103,7 @@
     "EINE LAMPE!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 11.083
   },
   {
    "id": "o4",
@@ -95,7 +114,7 @@
     "GAR NICHTS ANGST?"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 13.117
   },
   {
    "id": "k5",
@@ -106,7 +125,7 @@
     "VOR GAR NICHTS!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 14.917
   },
   {
    "id": "o5",
@@ -117,7 +136,7 @@
     "FINANZAMT."
    ],
    "gefuehl": 0.4,
-   "start": 0
+   "start": 17.053
   },
   {
    "id": "k6",
@@ -127,7 +146,7 @@
     "AAAAAH!"
    ],
    "gefuehl": 1,
-   "start": 0,
+   "start": 19.12,
    "schrei": 1.08
   },
   {
@@ -139,7 +158,7 @@
     "MEINE RUHE."
    ],
    "gefuehl": 0.4,
-   "start": 0
+   "start": 21.25
   },
   {
    "id": "f1",
@@ -150,7 +169,7 @@
     "FINANZAMT."
    ],
    "gefuehl": 0.4,
-   "start": 0,
+   "start": 23.633,
    "stimme": "k",
    "tonhoehe": 0.88
   },
@@ -162,7 +181,7 @@
     "NETTER VERSUCH!"
    ],
    "gefuehl": 0.6,
-   "start": 0
+   "start": 25.427
   },
   {
    "id": "f2",
@@ -174,7 +193,7 @@
     "KEINE STEUERN BEZAHLT."
    ],
    "gefuehl": 0.4,
-   "start": 0,
+   "start": 26.383,
    "stimme": "k",
    "tonhoehe": 0.88
   },
@@ -186,7 +205,7 @@
     "AAAAAH!"
    ],
    "gefuehl": 1,
-   "start": 0,
+   "start": 29.673,
    "schrei": 1.08
   },
   {
@@ -198,7 +217,7 @@
     "ETWA ANGST?"
    ],
    "gefuehl": 0.6,
-   "start": 0
+   "start": 31.38
   },
   {
    "id": "o9",
@@ -209,7 +228,7 @@
     "VOR GAR NICHTS!"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 32.45
   }
  ]
 }
