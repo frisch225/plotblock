@@ -27,19 +27,23 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
    - Der Workflow „Plotblock Shorts aus Drive privat zu YouTube“ lädt es dann hoch. Nie zusätzlich direkt hochladen, sonst gibt es die Folge doppelt.
 8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
-## Was bei den Zuschauern ankommt (Auswertung vom 27.12.2026)
-Verlaufskurven gibt es für 3 Folgen, Aufrufe für 7. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
+## Was bei den Zuschauern ankommt (Auswertung vom 28.12.2026)
+Verlaufskurven gibt es für 6 Folgen, Aufrufe für 8. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
 
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
 | Oma | 3852 | 83 % | 63 % / 47 % / 39 % |
+| Mein Navi lügt | 1282 | 89 % | 68 % / 55 % / 38 % |
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
-| Mein Spiegelbild ist weg | 1487 | 57 % | 57 % / 41 % / 20 % |
+| In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |
+| An meiner Angel hängt etwas Riesiges | 1166 | 68 % | 61 % / 45 % / 31 % |
+| Mein Spiegelbild ist weg | 1487 | 62 % | 57 % / 41 % / 20 % |
 
 - **Ein klarer Konflikt schlägt ein Rätsel.** Oma (jemand verfolgt mich) und Knopf (nicht drücken) versteht man sofort. Beim Spiegelbild muss man mitdenken und lesen, dort springen die meisten ab. Regel: Wer will was, und was steht im Weg, muss nach 3 Sekunden ohne Nachdenken klar sein.
-- **Sekunde 4 bis 9 ist die Klippe.** Nach dem Einstieg verlieren hier alle drei Folgen am steilsten: Spiegelbild 35 % (4,4 bis 6,8 s), Knopf 20 % (4,4 bis 6,3 s), Oma 18 % (6,9 bis 9 s). Bei Spiegelbild (2,0 bis 4,8 s) und Knopf (5,2 bis 6,8 s) spricht um diese Stelle niemand. Regel: Zwischen Sekunde 3 und 9 keine Sprechpause über 0,5 s, und genau dort kommt die erste große Verschärfung.
+- **Sekunde 4 bis 9 ist die Klippe.** Nach dem Einstieg verlieren hier fast alle Folgen am steilsten: Spiegelbild 35 % (4,4 bis 6,8 s), Knopf 20 % (4,4 bis 6,3 s), Oma 18 % (6,9 bis 9 s). Bei Spiegelbild (2,0 bis 4,8 s) und Knopf (5,2 bis 6,8 s) spricht um diese Stelle niemand. Regel: Zwischen Sekunde 3 und 9 keine Sprechpause über 0,5 s, und genau dort kommt die erste große Verschärfung.
+- **Schlagabtausch hält besser als eine Ankündigung (28.12., Hinweis).** Das Navi hält zwischen 4 und 9 Sekunden am besten (nur rund 14 % springen ab): Dort kommt Befehl, sofort Widerspruch. Der Kühlschrank verliert zwischen 4,2 und 7,8 s rund 36 %: Dort kündigt Kubi nur seinen Plan an („Heute Nacht schnappe ich ihn mir“) und danach spricht bis Sekunde 10 niemand. Regel: In dieser Zeit keine Pläne ankündigen, sondern Gegenwehr zeigen.
 - **Nichts Wichtiges nur als Schrift im Bild zeigen.** Was man für die Geschichte braucht, wird auch gesagt oder gespielt.
-- **Der Einstieg entscheidet über die Hälfte.** Rund die Hälfte wischt sofort weiter. Am besten hielt der Panik-Einstieg vom Spiegelbild (58 % blieben, Oma 52 %, Knopf 49 %). Ideal: Panik-Einstieg plus einfacher Konflikt.
+- **Der Einstieg entscheidet über die Hälfte.** Rund die Hälfte wischt sofort weiter. Am besten hielt der Panik-Einstieg vom Spiegelbild (58 % blieben, Oma 52 %, Knopf 49 %, Kühlschrank 46 %, Navi 44 %, Angel 38 %). Ideal: Panik-Einstieg plus einfacher Konflikt.
 - **Bei verständlichen Folgen bleibt, wer die Hälfte schafft.** Oma verliert danach nur noch wenig (47 auf 39 %), Knopf etwas mehr (49 auf 34 %), das Spiegelbild halbiert sich (41 auf 20 %). Bloßes Kürzen hilft also weniger als ein stärkerer Anfang. 25 bis 33 Sekunden vorerst beibehalten.
 - **Dieselbe Folge nie zweimal veröffentlichen** (zweite Fassung vom Knopf: 4 Aufrufe).
 - **Abstand halten:** Aufzug und Angel gingen am 25.12. gleichzeitig online. Angel kam auf 1124 Aufrufe, Aufzug auf 6. Einmal passiert, deshalb nur Vermutung, aber lieber eine Folge pro Tag. Über den Inhalt vom Aufzug sagt die 6 nichts.
