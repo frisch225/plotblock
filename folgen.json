@@ -273,7 +273,7 @@
    "wendung": "Der Grund kommt spät und macht alles schlimmer (der Ausgesperrte ist der Pilot). Danach Sturheit mit den eigenen Regeln des Alten, das früh gezeigte Huhn als Schlussbild. Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "IN ARBEIT",
+   "hinweis": "Fertig, liegt seit 28.12.2026 03:08 in Drive (Datei-ID 1lhHtlWoz9GXXDSFS6bdgfZQbcAAB2tI_). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 03:25). Nächtliche Läufe: nicht neu bauen, mit Nr. 14 weitermachen.",
    "laenge_s": 32.6,
    "technik": "Flugzeug Q mit begehbarer Tuer und Tragflaeche (neigt sich als Ganzes), Boden/Wolken ziehen vorbei (welt()), Kabine C mit Fenster und Rollo, Cockpit D, Huhn H mit Ticket und Pilotenmuetze, wehender Schal, fliegende Tickets. Sprechpausen gekuerzt, 5 % schneller, zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
   }
@@ -292,7 +292,8 @@
   "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
   "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
   "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis.",
-  "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt."
+  "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt.",
+  "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive."
  ],
  "andere_videos": [
   {
