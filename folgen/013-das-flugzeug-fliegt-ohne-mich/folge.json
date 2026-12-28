@@ -4,7 +4,25 @@
  "beschreibung": "Kein Ticket, kein Platz. Aber warum will Kubi so dringend mit?\n\n#shorts #comedy #animation",
  "szenen": [
   0,
-  30
+  2.0,
+  3.9333,
+  4.9,
+  6.7,
+  8.6667,
+  10.7333,
+  12.2333,
+  14.2333,
+  15.5667,
+  17.8333,
+  19.0667,
+  20.8,
+  22.1667,
+  23.6,
+  25.0,
+  26.3333,
+  27.8667,
+  30.5,
+  32.6
  ],
  "zeilen": [
   {
@@ -17,7 +35,7 @@
     "FLIEGT OHNE MICH!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 0.06
   },
   {
    "id": "o1",
@@ -29,7 +47,7 @@
     "NICHT REIN!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 2.04
   },
   {
    "id": "k2",
@@ -39,7 +57,7 @@
     "ICH MUSS ABER MIT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 3.973
   },
   {
    "id": "o2",
@@ -50,7 +68,7 @@
     "HAT EIN TICKET!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 4.94
   },
   {
    "id": "k3",
@@ -61,7 +79,7 @@
     "EBEN DRAUSSEN MIT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 6.82
   },
   {
    "id": "k4",
@@ -71,7 +89,7 @@
     "MACH SOFORT AUF!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 8.727
   },
   {
    "id": "o3",
@@ -81,7 +99,7 @@
     "BESETZT!"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 9.822
   },
   {
    "id": "k5",
@@ -92,7 +110,7 @@
     "DA REIN!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 10.813
   },
   {
    "id": "o4",
@@ -103,18 +121,18 @@
     "UM HIMMELS WILLEN?"
    ],
    "gefuehl": 0.7,
-   "start": 0
+   "start": 12.393
   },
   {
    "id": "k6",
    "wer": "k",
-   "text": "Weil ich der Pilot bin!",
+   "text": "Ich bin der Pilot!",
    "untertitel": [
-    "WEIL ICH",
-    "DER PILOT BIN!"
+    "ICH BIN",
+    "DER PILOT!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 14.333
   },
   {
    "id": "o5",
@@ -125,7 +143,7 @@
     "DANN GERADE?"
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 16.317
   },
   {
    "id": "o6",
@@ -136,7 +154,7 @@
     "SCHNELL!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 19.147
   },
   {
    "id": "k7",
@@ -146,7 +164,7 @@
     "OHNE TICKET?"
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 20.9
   },
   {
    "id": "o7",
@@ -157,7 +175,7 @@
     "ERSTE KLASSE!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 22.227
   },
   {
    "id": "k8",
@@ -167,7 +185,7 @@
     "MIT FENSTERPLATZ?"
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 23.95
   },
   {
    "id": "o8",
@@ -177,7 +195,7 @@
     "JA! JA! JA!"
    ],
    "gefuehl": 0.9,
-   "start": 0
+   "start": 25.05
   },
   {
    "id": "o9",
@@ -188,7 +206,7 @@
     "FLIEGT JETZT?"
    ],
    "gefuehl": 0.8,
-   "start": 0
+   "start": 26.633
   },
   {
    "id": "k9",
@@ -200,7 +218,7 @@
     "FENSTERPLATZ."
    ],
    "gefuehl": 0.5,
-   "start": 0
+   "start": 28.017
   }
  ]
 }
