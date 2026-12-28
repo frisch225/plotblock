@@ -1,0 +1,215 @@
+{
+ "nr": 14,
+ "titel": "Der Geist kriegt mich hier nicht raus",
+ "beschreibung": "Fliegende Möbel, Kopf ab, Kettenrasseln. Kubi hat vor gar nichts Angst. Oder doch?\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  1
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Der Geist wirft mich aus meinem Haus!",
+   "untertitel": [
+    "DER GEIST WIRFT MICH",
+    "AUS MEINEM HAUS!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Raus hier! Das ist mein Haus!",
+   "untertitel": [
+    "RAUS HIER!",
+    "DAS IST MEIN HAUS!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Niemals! Ich habe es gekauft!",
+   "untertitel": [
+    "NIEMALS!",
+    "ICH HAB ES GEKAUFT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Und wenn alles fliegt?",
+   "untertitel": [
+    "UND WENN",
+    "ALLES FLIEGT?"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Super! Dann kann ich drunter saugen!",
+   "untertitel": [
+    "SUPER!",
+    "DANN KANN ICH",
+    "DRUNTER SAUGEN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Und wenn mein Kopf abgeht?",
+   "untertitel": [
+    "UND WENN MEIN",
+    "KOPF ABGEHT?"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Toll! Ich brauche noch eine Lampe!",
+   "untertitel": [
+    "TOLL!",
+    "ICH BRAUCHE NOCH",
+    "EINE LAMPE!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Hast du denn vor gar nichts Angst?",
+   "untertitel": [
+    "HAST DU DENN VOR",
+    "GAR NICHTS ANGST?"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Nein! Vor gar nichts!",
+   "untertitel": [
+    "NEIN!",
+    "VOR GAR NICHTS!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Guten Abend. Finanzamt.",
+   "untertitel": [
+    "GUTEN ABEND.",
+    "FINANZAMT."
+   ],
+   "gefuehl": 0.4,
+   "start": 0
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Aaaah!",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 1,
+   "start": 0,
+   "schrei": 1.08
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Endlich habe ich meine Ruhe.",
+   "untertitel": [
+    "ENDLICH HAB ICH",
+    "MEINE RUHE."
+   ],
+   "gefuehl": 0.4,
+   "start": 0
+  },
+  {
+   "id": "f1",
+   "wer": "f",
+   "text": "Guten Abend. Finanzamt.",
+   "untertitel": [
+    "GUTEN ABEND.",
+    "FINANZAMT."
+   ],
+   "gefuehl": 0.4,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 0.88
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Netter Versuch!",
+   "untertitel": [
+    "NETTER VERSUCH!"
+   ],
+   "gefuehl": 0.6,
+   "start": 0
+  },
+  {
+   "id": "f2",
+   "wer": "f",
+   "text": "Sie haben dreihundert Jahre lang keine Steuern bezahlt.",
+   "untertitel": [
+    "SIE HABEN",
+    "DREIHUNDERT JAHRE LANG",
+    "KEINE STEUERN BEZAHLT."
+   ],
+   "gefuehl": 0.4,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 0.88
+  },
+  {
+   "id": "o8",
+   "wer": "o",
+   "text": "Aaaah!",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 1,
+   "start": 0,
+   "schrei": 1.08
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Hast du etwa Angst?",
+   "untertitel": [
+    "HAST DU",
+    "ETWA ANGST?"
+   ],
+   "gefuehl": 0.6,
+   "start": 0
+  },
+  {
+   "id": "o9",
+   "wer": "o",
+   "text": "Nein! Vor gar nichts!",
+   "untertitel": [
+    "NEIN!",
+    "VOR GAR NICHTS!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  }
+ ]
+}

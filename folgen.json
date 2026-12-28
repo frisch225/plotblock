@@ -13,7 +13,7 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
+    "stand": "2026-12-28 05:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
@@ -45,7 +45,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
+    "stand": "2026-12-28 05:45",
     "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 17,
@@ -70,8 +70,8 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
-    "aufrufe": 1282,
+    "stand": "2026-12-28 05:45",
+    "aufrufe": 1283,
     "likes": 6,
     "wiedergabedauer_s": 28,
     "wiedergabe_prozent": 88.64,
@@ -95,7 +95,7 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
+    "stand": "2026-12-28 05:45",
     "aufrufe": 1199,
     "likes": 10,
     "wiedergabedauer_s": 23,
@@ -119,7 +119,7 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
+    "stand": "2026-12-28 05:45",
     "aufrufe": 9,
     "likes": 0
    },
@@ -140,8 +140,8 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
-    "aufrufe": 1166,
+    "stand": "2026-12-28 05:45",
+    "aufrufe": 1170,
     "likes": 11,
     "wiedergabedauer_s": 23,
     "wiedergabe_prozent": 68.34,
@@ -187,8 +187,8 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "UbIHTofWALU",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
-    "aufrufe": 1444,
+    "stand": "2026-12-28 05:45",
+    "aufrufe": 1594,
     "likes": 14
    },
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
@@ -276,6 +276,21 @@
    "hinweis": "Fertig, liegt seit 28.12.2026 03:08 in Drive (Datei-ID 1lhHtlWoz9GXXDSFS6bdgfZQbcAAB2tI_). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 03:25). Nächtliche Läufe: nicht neu bauen, mit Nr. 14 weitermachen.",
    "laenge_s": 32.6,
    "technik": "Flugzeug Q mit begehbarer Tuer und Tragflaeche (neigt sich als Ganzes), Boden/Wolken ziehen vorbei (welt()), Kabine C mit Fenster und Rollo, Cockpit D, Huhn H mit Ticket und Pilotenmuetze, wehender Schal, fliegende Tickets. Sprechpausen gekuerzt, 5 % schneller, zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
+  },
+  {
+   "nr": 14,
+   "titel": "Der Geist kriegt mich hier nicht raus",
+   "datum": "2026-12-28",
+   "idee": "Ein Geist (alter Kubi) will Kubi aus dem Haus ekeln. Kubi findet alles praktisch: Unter schwebenden Möbeln kann man saugen, ohne Kopf taugt der Geist als Lampe. Erst als der Geist sich eine Krawatte umbindet („Guten Abend. Finanzamt.“), flieht Kubi durch die Wand. Dann klingelt das echte Finanzamt: dreihundert Jahre keine Steuern. Der Geist flieht auch. Draußen im Busch: „Hast du etwa Angst?“ „Nein! Vor gar nichts!“",
+   "orte": [
+    "Wohnzimmer im alten Haus",
+    "Garten bei Nacht"
+   ],
+   "einstieg": "Kubi klammert sich an ein fliegendes Sofa, erster Satz nennt den ganzen Konflikt",
+   "wendung": "Die eigene Waffe trifft den Geist selbst, danach antwortet er mit Kubis Satz. Keine Endlosschleife, kein Rollentausch",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "In Arbeit (Stand 28.12.2026 05:55): Entwurf"
   }
  ],
  "ideen": [],
@@ -302,7 +317,7 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-28 02:45",
+    "stand": "2026-12-28 05:45",
     "aufrufe": 3852,
     "likes": 13,
     "wiedergabedauer_s": 25,
