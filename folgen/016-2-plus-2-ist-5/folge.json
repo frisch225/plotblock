@@ -4,7 +4,24 @@
  "beschreibung": "Drei Tage Streit im Fernsehstudio. Wer hat recht?\n\n#shorts #comedy #animation",
  "szenen": [
   0,
-  60
+  2.3333,
+  4.2667,
+  5.7667,
+  8.0333,
+  9.2,
+  10.7333,
+  12.3667,
+  15.3,
+  16.3,
+  17.8333,
+  20.6,
+  22.1667,
+  24.3,
+  27.2333,
+  29.2667,
+  30.8333,
+  33.2333,
+  35.0
  ],
  "zeilen": [
   {
@@ -17,7 +34,7 @@
     "HER MIT DEM GELD!"
    ],
    "gefuehl": 0.95,
-   "start": 0.0,
+   "start": 0.05,
    "pruef": "2 plus 2 ist 5! Her mit dem Geld!"
   },
   {
@@ -30,7 +47,7 @@
     "MEINER SENDUNG!"
    ],
    "gefuehl": 0.85,
-   "start": 3.0
+   "start": 2.383
   },
   {
    "id": "k2",
@@ -41,7 +58,7 @@
     "ES IST FÜNF!"
    ],
    "gefuehl": 0.95,
-   "start": 6.0,
+   "start": 4.317,
    "pruef": "Niemals! Es ist 5!"
   },
   {
@@ -55,7 +72,7 @@
     "VIER!"
    ],
    "gefuehl": 0.8,
-   "start": 9.0,
+   "start": 5.817,
    "pruef": "1, 2, 3, 4"
   },
   {
@@ -67,7 +84,7 @@
     "MACHT FÜNF!"
    ],
    "gefuehl": 0.9,
-   "start": 12.0,
+   "start": 8.083,
    "pruef": "Und der hier macht 5!"
   },
   {
@@ -79,7 +96,7 @@
     "DEINER KAPUZE!"
    ],
    "gefuehl": 0.8,
-   "start": 15.0
+   "start": 9.25
   },
   {
    "id": "k4",
@@ -90,7 +107,7 @@
     "MEINEN JOKER AN!"
    ],
    "gefuehl": 0.9,
-   "start": 18.0
+   "start": 10.783
   },
   {
    "id": "o4",
@@ -100,7 +117,7 @@
     "JA, HALLO?"
    ],
    "gefuehl": 0.5,
-   "start": 21.0
+   "start": 12.867
   },
   {
    "id": "k5",
@@ -111,7 +128,7 @@
     "ZWEI PLUS ZWEI?"
    ],
    "gefuehl": 0.7,
-   "start": 24.0,
+   "start": 13.721,
    "pruef": "Was ist 2 plus 2?"
   },
   {
@@ -122,7 +139,7 @@
     "ES IST VIER!"
    ],
    "gefuehl": 0.9,
-   "start": 27.0,
+   "start": 15.35,
    "pruef": "Es ist 4!"
   },
   {
@@ -134,7 +151,7 @@
     "FALSCH VERBUNDEN."
    ],
    "gefuehl": 0.4,
-   "start": 30.0
+   "start": 16.35
   },
   {
    "id": "o6",
@@ -147,7 +164,7 @@
     "ES IST FÜNF!"
    ],
    "gefuehl": 0.8,
-   "start": 33.0,
+   "start": 17.983,
    "pruef": "3 Tage geht das schon! Na gut! Es ist 5!"
   },
   {
@@ -159,7 +176,7 @@
     "GEWONNEN!"
    ],
    "gefuehl": 1.0,
-   "start": 36.0
+   "start": 20.65
   },
   {
    "id": "o7",
@@ -171,7 +188,7 @@
     "UND NOCH ZWEI."
    ],
    "gefuehl": 0.6,
-   "start": 39.0,
+   "start": 22.267,
    "pruef": "Hier sind 2 Koffer. Und noch 2."
   },
   {
@@ -185,7 +202,7 @@
     "DOCH EINER!"
    ],
    "gefuehl": 0.8,
-   "start": 42.0,
+   "start": 24.35,
    "pruef": "1, 2, 3, 4. Da fehlt doch einer!"
   },
   {
@@ -198,7 +215,7 @@
     "IST FÜNF."
    ],
    "gefuehl": 0.5,
-   "start": 45.0,
+   "start": 27.283,
    "pruef": "Nein. 2 plus 2 ist 5."
   },
   {
@@ -210,7 +227,7 @@
     "DAS SIND NUR VIER!"
    ],
    "gefuehl": 0.95,
-   "start": 48.0,
+   "start": 29.317,
    "pruef": "Quatsch! Das sind nur 4!"
   },
   {
@@ -222,7 +239,7 @@
     "UND TSCHÜSS!"
    ],
    "gefuehl": 0.9,
-   "start": 51.0
+   "start": 30.883
   },
   {
    "id": "o10",
@@ -233,7 +250,7 @@
     "GEHÖRT MIR."
    ],
    "gefuehl": 0.5,
-   "start": 54.0,
+   "start": 33.353,
    "pruef": "Der 5. gehört mir."
   }
  ]
