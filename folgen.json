@@ -318,7 +318,7 @@
    "wendung": "Kubi verkauft aus Sturheit genau das, wofür er anstand. „Zitronen sind aus“ kehrt als Pointe zurück. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "IN ARBEIT seit 29.12.2026 02:43",
+   "hinweis": "Fertig, liegt seit 29.12.2026 03:10 in Drive (Datei-ID 1SokU2KSCHXXC4LsTZP6xiSJo2Nf2uHNE). Der YouTube-Upload durch den Workflow scheiterte an „throttled“ (429), sie ist also NOCH NICHT auf YouTube (Stand 03:16). Nächtliche Läufe: nicht neu bauen, mit Nr. 16 weitermachen.",
    "laenge_s": 35.0,
    "technik": "Laden L mit Regalen als InstancedMesh, laufendes Band (band0, erbsen), Waren-Baukasten ware(i) und stapel(), Zitrone wandert mit halten()/frei() von Hand zu Hand, Kassenanzeige und Kassenschild als Canvas, Preisschild und Bart an Kubi, Licht aus am Ende. Dritte Stimme „c“ (Kubi-Stimme, Tonhöhe 1.12), Durchsage durch Lautsprecherfilter. Sprachmodell wurde bei 8 GB nach rund 8 Zeilen wegen Speicher beendet: Zeilen in Gruppen zu 3 sprechen"
   }
@@ -345,7 +345,8 @@
   "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt.",
   "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive.",
   "UPLOAD (28.12., 06:20): Auch der elfte nächtliche Workflow-Upload (Folge 14) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folgen 13 und 14 liegen nur in Drive.",
-  "VERMUTUNG (29.12., 02:43): Das Museum ist mit 2451 Aufrufen nach anderthalb Tagen die stärkste eigene Folge (nur Oma liegt höher): sofort verständliche Lage („Ich habe etwas zerbrochen“) und Verstecken als Ziel. Verlaufskurve lag noch nicht vor. Parkplatz (266) und Käsebrot-Felswand (421) gingen am 28.12. um 23:52 gleichzeitig online, erst nach zwei Tagen vergleichen. Vorrat an privaten Videos: 0, Folgen 13 und 14 liegen nur in Drive."
+  "VERMUTUNG (29.12., 02:43): Das Museum ist mit 2451 Aufrufen nach anderthalb Tagen die stärkste eigene Folge (nur Oma liegt höher): sofort verständliche Lage („Ich habe etwas zerbrochen“) und Verstecken als Ziel. Verlaufskurve lag noch nicht vor. Parkplatz (266) und Käsebrot-Felswand (421) gingen am 28.12. um 23:52 gleichzeitig online, erst nach zwei Tagen vergleichen. Vorrat an privaten Videos: 0, Folgen 13 und 14 liegen nur in Drive.",
+  "UPLOAD (29.12., 03:16): Auch der zwölfte nächtliche Workflow-Upload (Folge 15) scheiterte an „throttled“/429. Vorrat an privaten Videos: 0. Folgen 13, 14 und 15 liegen nur in Drive."
  ],
  "andere_videos": [
   {
