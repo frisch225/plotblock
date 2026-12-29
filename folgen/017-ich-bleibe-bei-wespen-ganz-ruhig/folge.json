@@ -1,0 +1,230 @@
+{
+ "nr": 17,
+ "titel": "Ich bleibe bei Wespen ganz ruhig",
+ "beschreibung": "Kubi erzählt, wie es wirklich war. Die Küchenkamera sieht das anders.\n\n#shorts #comedy #animation",
+ "zeilen": [
+  {
+   "id": "a1",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Eine Wespe in der Küche? Ich bleibe da ganz ruhig.",
+   "text": "Eine Wespe in der Küche? Ich bleibe da ganz ruhig.",
+   "untertitel": [
+    "Eine Wespe in der Küche? Ich bleibe da ganz ruhig."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.12
+  },
+  {
+   "id": "a2",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Ich habe sie höflich gebeten, zu gehen.",
+   "text": "Ich habe sie höflich gebeten, zu gehen.",
+   "untertitel": [
+    "Ich habe sie höflich gebeten, zu gehen."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.15
+  },
+  {
+   "id": "a3",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Sie war aber auch riesig.",
+   "text": "Sie war aber auch riesig.",
+   "untertitel": [
+    "Sie war aber auch riesig."
+   ],
+   "start": 0,
+   "gefuehl": 0.4,
+   "pause": 0.2
+  },
+  {
+   "id": "a4",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Dann habe ich vorsichtig ein Fenster geöffnet.",
+   "text": "Dann habe ich vorsichtig ein Fenster geöffnet.",
+   "untertitel": [
+    "Dann habe ich vorsichtig ein Fenster geöffnet."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.45
+  },
+  {
+   "id": "a5",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Dabei ging leider ein Glas kaputt.",
+   "text": "Dabei ging leider ein Glas kaputt.",
+   "untertitel": [
+    "Dabei ging leider ein Glas kaputt."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.75
+  },
+  {
+   "id": "a6",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Die Wespe hatte große Angst vor mir.",
+   "text": "Die Wespe hatte große Angst vor mir.",
+   "untertitel": [
+    "Die Wespe hatte große Angst vor mir."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.3
+  },
+  {
+   "id": "a7",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "Also bin ich gemütlich nach draußen gegangen.",
+   "text": "Also bin ich gemütlich nach draußen gegangen.",
+   "untertitel": [
+    "Also bin ich gemütlich nach draußen gegangen."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 0.6
+  },
+  {
+   "id": "b1",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "[o Aha. Und wer ist das auf dem Video?]",
+   "text": "Aha. Und wer ist das auf dem Video?",
+   "untertitel": [
+    "Aha. Und wer ist das auf dem Video?"
+   ],
+   "start": 0,
+   "gefuehl": 0.5,
+   "pause": 0.15
+  },
+  {
+   "id": "b2",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "[k Das ist mein Zwillingsbruder.]",
+   "text": "Das ist mein Zwillingsbruder.",
+   "untertitel": [
+    "Das ist mein Zwillingsbruder."
+   ],
+   "start": 0,
+   "gefuehl": 0.4,
+   "pause": 0.75
+  },
+  {
+   "id": "b3",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "[o Oh nein. Nicht bewegen!]",
+   "text": "Oh nein. Nicht bewegen!",
+   "untertitel": [
+    "Oh nein. Nicht bewegen!"
+   ],
+   "start": 0,
+   "gefuehl": 0.5,
+   "pause": 0.12
+  },
+  {
+   "id": "b4",
+   "wer": "k",
+   "stimme": "k",
+   "markup": "[k Keine Sorge. Ich bleibe ganz ruhig.]",
+   "text": "Keine Sorge. Ich bleibe ganz ruhig.",
+   "untertitel": [
+    "Keine Sorge. Ich bleibe ganz ruhig."
+   ],
+   "start": 0,
+   "gefuehl": 0.35,
+   "pause": 1.15
+  },
+  {
+   "id": "b5",
+   "wer": "o",
+   "stimme": "o",
+   "markup": "[o Das zahlt die Versicherung nicht.]",
+   "text": "Das zahlt die Versicherung nicht.",
+   "untertitel": [
+    "Das zahlt die Versicherung nicht."
+   ],
+   "start": 0,
+   "gefuehl": 0.5,
+   "pause": 0.0
+  }
+ ],
+ "schnitte": [
+  [
+   "renn",
+   "a1:0"
+  ],
+  [
+   "schrei",
+   "a1:5"
+  ],
+  [
+   "bitte",
+   "a2:0"
+  ],
+  [
+   "gross",
+   "a3:0"
+  ],
+  [
+   "nase",
+   "a3:4"
+  ],
+  [
+   "fenster",
+   "a4:0"
+  ],
+  [
+   "glas",
+   "a5:0"
+  ],
+  [
+   "regal",
+   "a5:ende-0.15"
+  ],
+  [
+   "angst",
+   "a6:0"
+  ],
+  [
+   "haus",
+   "a7:0"
+  ],
+  [
+   "buero",
+   "b1:0"
+  ],
+  [
+   "zwilling",
+   "b2:0"
+  ],
+  [
+   "landung",
+   "b2:ende+0.1"
+  ],
+  [
+   "pfanne",
+   "b4:0"
+  ],
+  [
+   "tuer",
+   "b4:ende+0.05"
+  ],
+  [
+   "truemmer",
+   "b5:0"
+  ]
+ ],
+ "nachlauf": 0.6
+}
