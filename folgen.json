@@ -318,7 +318,9 @@
    "wendung": "Kubi verkauft aus Sturheit genau das, wofür er anstand. „Zitronen sind aus“ kehrt als Pointe zurück. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "IN ARBEIT seit 29.12.2026 02:43"
+   "hinweis": "IN ARBEIT seit 29.12.2026 02:43",
+   "laenge_s": 35.0,
+   "technik": "Laden L mit Regalen als InstancedMesh, laufendes Band (band0, erbsen), Waren-Baukasten ware(i) und stapel(), Zitrone wandert mit halten()/frei() von Hand zu Hand, Kassenanzeige und Kassenschild als Canvas, Preisschild und Bart an Kubi, Licht aus am Ende. Dritte Stimme „c“ (Kubi-Stimme, Tonhöhe 1.12), Durchsage durch Lautsprecherfilter. Sprachmodell wurde bei 8 GB nach rund 8 Zeilen wegen Speicher beendet: Zeilen in Gruppen zu 3 sprechen"
   }
  ],
  "ideen": [
