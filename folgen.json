@@ -334,7 +334,9 @@
    "wendung": "Mit der eigenen Behauptung geschlagen: Er bekommt recht und zahlt dafür. Danach versteckter fünfter Koffer. Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "IN ARBEIT (29.12.2026, zweiter Nachtlauf)"
+   "hinweis": "IN ARBEIT (29.12.2026, zweiter Nachtlauf)",
+   "laenge_s": 35.0,
+   "technik": "Quizstudio mit Leinwand als Canvas (wand(), folgt der Kamera ueber LW.position.x), Publikum als Instanzen mit Stimmungen (publikum(t,'jubel'|'schreck'|'schlaf')), Falltuer mit echtem Loch im Boden (klappe()), Spagat (spagat()), Aepfel, Telefone, Koffer. Ton: Buzzer, Raunen, Klatschen. Zwischen Sekunde 3 und 9 Schlagabtausch, Pausen unter 0,2 s, 9 % schneller"
   }
  ],
  "ideen": [
