@@ -12,7 +12,7 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 ## Ablauf für eine neue Folge
 1. `./setup.sh` (lädt Sprachmodelle, dauert ein paar Minuten).
 2. **Auswerten:** Aufrufe und Verlauf der letzten Folgen über Zapier lesen (YouTube „Get Report“, `video_top` mit `averageViewDuration` und `averageViewPercentage` sowie `video_traffic_source_type`; Daten kommen 1 bis 2 Tage später, `sort_by` nur als `-views` oder weglassen; Videodaten per GET `https://www.googleapis.com/youtube/v3/videos?part=statistics,status&id=...`). Zahlen in `folgen.json` eintragen. Erkenntnisse erst ab etwa 5 veröffentlichten Folgen ableiten, vorher als Vermutung kennzeichnen. Private Videos haben keine aussagekräftigen Zahlen.
-3. **Idee:** 5 Ideen notieren, die beste nehmen. Sie darf keiner früheren Folge ähneln (`folgen.json`): anderer Ort, anderes Problem, andere Art von Wendung. Nicht dieselbe Vorlage neu füllen, denn YouTube vergütet Massenware nicht.
+3. **Idee:** Zuerst Erzählform, Kamera und Look wählen („Wechselnde Formen“), dann 5 Ideen dazu notieren, die beste nehmen. Sie darf keiner früheren Folge ähneln (`folgen.json`): anderer Ort, anderes Problem, andere Art von Wendung. Nicht dieselbe Vorlage neu füllen, denn YouTube vergütet Massenware nicht.
 4. **Bauen:** Ordner `folgen/<nr>-<titel>/` mit `folge.json`, `szene.js`, `ton.py`. Vorbild ist `folgen/001-der-rote-knopf`.
    - Erst `folge.json` mit den Zeilen schreiben, dann `python3 werkzeuge/stimmen.py folgen/<nr>`. Zeilen unter Treffer 0.8 umformulieren.
    - Danach Szenenschnitte (`szenen`) und `start` an die echten Längen anpassen. `szenen_echt` weglassen, das gibt es nur bei Folge 1.
@@ -50,11 +50,40 @@ Verlaufskurven gibt es für 6 Folgen, Aufrufe für 8. Das sind Hinweise, keine B
 
 **Kurven abrufen:** Zapier „YouTube API GET“ mit `https://youtubeanalytics.googleapis.com/v2/reports`, `ids=channel==MINE`, `metrics=audienceWatchRatio`, `dimensions=elapsedVideoTimeRatio`, `filters=video==<ID>`, dazu `startDate` und `endDate`. Für den Anteil, der nicht sofort wischt: `metrics=views,engagedViews,averageViewPercentage`, `dimensions=video`, `sort=-views`. Daten kommen 2 bis 3 Tage später. Die Kurve durch ihren ersten Wert teilen, dann mit den Zeiten in `tl.json` vergleichen.
 
+## Wechselnde Formen (Auftrag von Louis, 29.12.2026)
+Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb wechselt die Form von Folge zu Folge. **Erkennungszeichen bleiben:** Kubi mit türkisen Haaren und lila Hoodie, seine Sturheit, die Untertitel. **Alles andere darf sich ändern.**
+
+**Pflicht bei jeder neuen Folge:** In `folgen.json` je Folge `"form"` (Erzählform), `"kamera"` und `"look"` eintragen. Vorher die letzten 3 Folgen ansehen. Die Erzählform darf in den letzten 3 Folgen nicht vorgekommen sein, Kamera und Look müssen sich von der letzten Folge unterscheiden. „Streit zu zweit“ höchstens jede vierte Folge.
+
+| Erzählform | Kurz |
+|---|---|
+| Streit zu zweit | zwei Figuren, Schlagabtausch (Folgen 1 bis 16, bis auf 7 und 11) |
+| Erzähler lügt | Kubi erzählt ruhig, die Bilder zeigen das Gegenteil (Folge 17) |
+| Fast ohne Worte | höchstens 3 gesprochene Sätze, alles über Bewegung, Geräusche, Musik |
+| Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief |
+| Sprachnachrichten | Kubi spricht Nachrichten auf, die Lage wird von Mal zu Mal schlimmer |
+| Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
+| Verhör | Aussagen und Rückblenden widersprechen sich |
+
+| Kamera | Look |
+|---|---|
+| Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
+| durch Kubis Augen | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
+| von oben, Miniatur | Schwarz-Weiß oder Farbstich, Nacht |
+| Handy- oder Überwachungskamera | Papier-Optik (flache Figuren) |
+| eine Einstellung ohne Schnitt | |
+
+- Figuren nicht nur nebeneinander von vorn zeigen: höchstens 2 solche Einstellungen pro Folge. Sonst Bewegung, Seitenansicht, Nahaufnahme, Blick von oben oder unten.
+- Auch die Wendung wechselt: nicht jedes Mal wird Kubi mit den eigenen Worten geschlagen oder fällt irgendwo hinein.
+- Neue Figuren sind erwünscht (Nachbarin, schlaues Kind, Tier). Neue echte Stimmen nur mit Aufnahmen, die Louis liefert und für die die Leute zugestimmt haben. Bis dahin `stimme` und `tonhoehe` nutzen.
+- Der Einstieg bleibt: Handlung läuft ab Bild 1, Konflikt nach 3 Sekunden klar. Der Satz „Schlagabtausch hält besser“ gilt für Dialogfolgen. In anderen Formen übernimmt ein Widerspruch oder ein Unfall in Sekunde 3 bis 9 diese Aufgabe.
+- Ob das mehr Aufrufe bringt, ist offen. Nach je 3 Folgen einer Form vergleichen, vorher nichts daraus schließen.
+
 ## Regeln für die Geschichten
 - Zuerst „Was bei den Zuschauern ankommt“ lesen und einhalten.
 - 20 bis 35 Sekunden, Hochformat 1080 x 1920, 30 Bilder pro Sekunde.
 - **Einstieg:** Die Handlung läuft im ersten Bild schon (Flucht, Sturz, Streit, etwas geht schief), niemand kommt erst herein. Starker Gesichtsausdruck, viel Bewegung. Der erste gesprochene Satz beginnt vor Sekunde 0,3 und nennt die ganze Lage so, dass man das Warum wissen will.
-- Alle 3 bis 5 Sekunden passiert etwas. Möglichst zwei Figuren, die gegeneinander arbeiten.
+- Alle 3 bis 5 Sekunden passiert etwas. Kubi hat immer einen Gegner, das kann auch ein Tier, ein Ding oder die Wahrheit sein.
 - Titel macht neugierig und verrät die Wendung nicht. Keine Versionsnummern im Dateinamen, denn er wird zum Titel.
 - Am Ende eine Wendung, möglichst als Endlosschleife. Auch ohne Ton verständlich.
 - Kurze gesprochene Sätze, höchstens 3 Figuren und 2 Orte.
