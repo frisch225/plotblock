@@ -1,0 +1,240 @@
+{
+ "nr": 16,
+ "titel": "2 plus 2 ist 5",
+ "beschreibung": "Drei Tage Streit im Fernsehstudio. Wer hat recht?\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  60
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Zwei plus zwei ist fünf! Her mit dem Geld!",
+   "untertitel": [
+    "ZWEI PLUS ZWEI",
+    "IST FÜNF!",
+    "HER MIT DEM GELD!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0.0,
+   "pruef": "2 plus 2 ist 5! Her mit dem Geld!"
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Falsch! Raus aus meiner Sendung!",
+   "untertitel": [
+    "FALSCH!",
+    "RAUS AUS",
+    "MEINER SENDUNG!"
+   ],
+   "gefuehl": 0.85,
+   "start": 3.0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Niemals! Es ist fünf!",
+   "untertitel": [
+    "NIEMALS!",
+    "ES IST FÜNF!"
+   ],
+   "gefuehl": 0.95,
+   "start": 6.0,
+   "pruef": "Niemals! Es ist 5!"
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Eins! Zwei! Drei! Vier!",
+   "untertitel": [
+    "EINS!",
+    "ZWEI!",
+    "DREI!",
+    "VIER!"
+   ],
+   "gefuehl": 0.8,
+   "start": 9.0,
+   "pruef": "1, 2, 3, 4"
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Und der hier macht fünf!",
+   "untertitel": [
+    "UND DER HIER",
+    "MACHT FÜNF!"
+   ],
+   "gefuehl": 0.9,
+   "start": 12.0,
+   "pruef": "Und der hier macht 5!"
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Der war in deiner Kapuze!",
+   "untertitel": [
+    "DER WAR IN",
+    "DEINER KAPUZE!"
+   ],
+   "gefuehl": 0.8,
+   "start": 15.0
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Dann rufe ich meinen Joker an!",
+   "untertitel": [
+    "DANN RUFE ICH",
+    "MEINEN JOKER AN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 18.0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Ja, hallo?",
+   "untertitel": [
+    "JA, HALLO?"
+   ],
+   "gefuehl": 0.5,
+   "start": 21.0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Was ist zwei plus zwei?",
+   "untertitel": [
+    "WAS IST",
+    "ZWEI PLUS ZWEI?"
+   ],
+   "gefuehl": 0.7,
+   "start": 24.0,
+   "pruef": "Was ist 2 plus 2?"
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Es ist vier!",
+   "untertitel": [
+    "ES IST VIER!"
+   ],
+   "gefuehl": 0.9,
+   "start": 27.0,
+   "pruef": "Es ist 4!"
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Oh. Falsch verbunden.",
+   "untertitel": [
+    "OH.",
+    "FALSCH VERBUNDEN."
+   ],
+   "gefuehl": 0.4,
+   "start": 30.0
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Drei Tage geht das schon! Na gut! Es ist fünf!",
+   "untertitel": [
+    "DREI TAGE",
+    "GEHT DAS SCHON!",
+    "NA GUT!",
+    "ES IST FÜNF!"
+   ],
+   "gefuehl": 0.8,
+   "start": 33.0,
+   "pruef": "3 Tage geht das schon! Na gut! Es ist 5!"
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ja! Ich habe gewonnen!",
+   "untertitel": [
+    "JA! ICH HABE",
+    "GEWONNEN!"
+   ],
+   "gefuehl": 1.0,
+   "start": 36.0
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Hier sind zwei Koffer. Und noch zwei.",
+   "untertitel": [
+    "HIER SIND",
+    "ZWEI KOFFER.",
+    "UND NOCH ZWEI."
+   ],
+   "gefuehl": 0.6,
+   "start": 39.0,
+   "pruef": "Hier sind 2 Koffer. Und noch 2."
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Eins, zwei, drei, vier. Da fehlt doch einer!",
+   "untertitel": [
+    "EINS, ZWEI,",
+    "DREI, VIER.",
+    "DA FEHLT",
+    "DOCH EINER!"
+   ],
+   "gefuehl": 0.8,
+   "start": 42.0,
+   "pruef": "1, 2, 3, 4. Da fehlt doch einer!"
+  },
+  {
+   "id": "o8",
+   "wer": "o",
+   "text": "Nein. Zwei plus zwei ist fünf.",
+   "untertitel": [
+    "NEIN.",
+    "ZWEI PLUS ZWEI",
+    "IST FÜNF."
+   ],
+   "gefuehl": 0.5,
+   "start": 45.0,
+   "pruef": "Nein. 2 plus 2 ist 5."
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Quatsch! Das sind nur vier!",
+   "untertitel": [
+    "QUATSCH!",
+    "DAS SIND NUR VIER!"
+   ],
+   "gefuehl": 0.95,
+   "start": 48.0,
+   "pruef": "Quatsch! Das sind nur 4!"
+  },
+  {
+   "id": "o9",
+   "wer": "o",
+   "text": "Falsch! Und tschüss!",
+   "untertitel": [
+    "FALSCH!",
+    "UND TSCHÜSS!"
+   ],
+   "gefuehl": 0.9,
+   "start": 51.0
+  },
+  {
+   "id": "o10",
+   "wer": "o",
+   "text": "Der fünfte gehört mir.",
+   "untertitel": [
+    "DER FÜNFTE",
+    "GEHÖRT MIR."
+   ],
+   "gefuehl": 0.5,
+   "start": 54.0,
+   "pruef": "Der 5. gehört mir."
+  }
+ ]
+}

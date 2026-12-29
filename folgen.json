@@ -13,7 +13,7 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
@@ -45,7 +45,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 17,
@@ -70,7 +70,7 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 1279,
     "likes": 6,
     "wiedergabedauer_s": 28,
@@ -95,7 +95,7 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 1200,
     "likes": 10,
     "wiedergabedauer_s": 23,
@@ -119,7 +119,7 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 9,
     "likes": 0
    },
@@ -140,7 +140,7 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 1184,
     "likes": 11,
     "wiedergabedauer_s": 23,
@@ -187,8 +187,8 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "UbIHTofWALU",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
-    "aufrufe": 2451,
+    "stand": "2026-12-29 05:45",
+    "aufrufe": 2475,
     "likes": 16
    },
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
@@ -206,8 +206,8 @@
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
    "youtube_id": "N9Ftk79XP_U",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
-    "aufrufe": 1190,
+    "stand": "2026-12-29 05:45",
+    "aufrufe": 1191,
     "likes": 10
    },
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
@@ -226,9 +226,9 @@
    "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "ivVgWCGIGis",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
-    "aufrufe": 266,
-    "likes": 7
+    "stand": "2026-12-29 05:45",
+    "aufrufe": 329,
+    "likes": 6
    },
    "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
    "laenge_s": 29.9,
@@ -264,9 +264,9 @@
    "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
    "youtube_id": "qZZSCO5i4Eo",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
-    "aufrufe": 421,
-    "likes": 6
+    "stand": "2026-12-29 05:45",
+    "aufrufe": 593,
+    "likes": 8
    },
    "laenge_s": 31.6,
    "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
@@ -321,6 +321,20 @@
    "hinweis": "Fertig, liegt seit 29.12.2026 03:10 in Drive (Datei-ID 1SokU2KSCHXXC4LsTZP6xiSJo2Nf2uHNE). Der YouTube-Upload durch den Workflow scheiterte an „throttled“ (429), sie ist also NOCH NICHT auf YouTube (Stand 03:16). Nächtliche Läufe: nicht neu bauen, mit Nr. 16 weitermachen.",
    "laenge_s": 35.0,
    "technik": "Laden L mit Regalen als InstancedMesh, laufendes Band (band0, erbsen), Waren-Baukasten ware(i) und stapel(), Zitrone wandert mit halten()/frei() von Hand zu Hand, Kassenanzeige und Kassenschild als Canvas, Preisschild und Bart an Kubi, Licht aus am Ende. Dritte Stimme „c“ (Kubi-Stimme, Tonhöhe 1.12), Durchsage durch Lautsprecherfilter. Sprachmodell wurde bei 8 GB nach rund 8 Zeilen wegen Speicher beendet: Zeilen in Gruppen zu 3 sprechen"
+  },
+  {
+   "nr": 16,
+   "titel": "2 plus 2 ist 5",
+   "datum": "2026-12-29",
+   "idee": "Quizshow: Kubi besteht darauf, dass zwei plus zwei fünf ist, und verlangt den Gewinn. Weder Falltür noch Äpfel noch Telefonjoker (es klingelt beim Quizmaster: „Es ist vier!“ „Falsch verbunden.“) bringen ihn ab. Nach drei Tagen gibt der alte Kubi nach und bringt den Gewinn: zwei Koffer und noch zwei. Kubi zählt: „Da fehlt einer! Das sind nur vier!“ „Falsch!“ Falltür. Den fünften Koffer behält der Alte.",
+   "orte": [
+    "Fernsehstudio"
+   ],
+   "einstieg": "Kubi hämmert auf den Buzzer, erster Satz ist die falsche Antwort samt Forderung",
+   "wendung": "Mit der eigenen Behauptung geschlagen: Er bekommt recht und zahlt dafür. Danach versteckter fünfter Koffer. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "IN ARBEIT (29.12.2026, zweiter Nachtlauf)"
   }
  ],
  "ideen": [
@@ -355,7 +369,7 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-29 02:43",
+    "stand": "2026-12-29 05:45",
     "aufrufe": 3854,
     "likes": 13,
     "wiedergabedauer_s": 25,
