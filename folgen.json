@@ -334,7 +334,7 @@
    "wendung": "Mit der eigenen Behauptung geschlagen: Er bekommt recht und zahlt dafür. Danach versteckter fünfter Koffer. Keine Endlosschleife",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "IN ARBEIT (29.12.2026, zweiter Nachtlauf)",
+   "hinweis": "Fertig, liegt seit 29.12.2026 06:08 in Drive (Datei-ID 1pdL8gzTMtWCLaoDiYyAUx9WYpVTf-oIT). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:15). Nächtliche Läufe: nicht neu bauen, mit Nr. 17 weitermachen.",
    "laenge_s": 35.0,
    "technik": "Quizstudio mit Leinwand als Canvas (wand(), folgt der Kamera ueber LW.position.x), Publikum als Instanzen mit Stimmungen (publikum(t,'jubel'|'schreck'|'schlaf')), Falltuer mit echtem Loch im Boden (klappe()), Spagat (spagat()), Aepfel, Telefone, Koffer. Ton: Buzzer, Raunen, Klatschen. Zwischen Sekunde 3 und 9 Schlagabtausch, Pausen unter 0,2 s, 9 % schneller"
   }
@@ -362,7 +362,9 @@
   "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive.",
   "UPLOAD (28.12., 06:20): Auch der elfte nächtliche Workflow-Upload (Folge 14) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folgen 13 und 14 liegen nur in Drive.",
   "VERMUTUNG (29.12., 02:43): Das Museum ist mit 2451 Aufrufen nach anderthalb Tagen die stärkste eigene Folge (nur Oma liegt höher): sofort verständliche Lage („Ich habe etwas zerbrochen“) und Verstecken als Ziel. Verlaufskurve lag noch nicht vor. Parkplatz (266) und Käsebrot-Felswand (421) gingen am 28.12. um 23:52 gleichzeitig online, erst nach zwei Tagen vergleichen. Vorrat an privaten Videos: 0, Folgen 13 und 14 liegen nur in Drive.",
-  "UPLOAD (29.12., 03:16): Auch der zwölfte nächtliche Workflow-Upload (Folge 15) scheiterte an „throttled“/429. Vorrat an privaten Videos: 0. Folgen 13, 14 und 15 liegen nur in Drive."
+  "UPLOAD (29.12., 03:16): Auch der zwölfte nächtliche Workflow-Upload (Folge 15) scheiterte an „throttled“/429. Vorrat an privaten Videos: 0. Folgen 13, 14 und 15 liegen nur in Drive.",
+  "UPLOAD (29.12., 06:15): Auch der dreizehnte nächtliche Workflow-Upload (Folge 16) scheiterte an „throttled“. Vorrat an privaten Videos: 0, deshalb hat der Workflow um 16:45 Uhr heute nichts zu veröffentlichen, wenn vorher niemand hochlädt. Folgen 13, 14, 15 und 16 liegen nur in Drive.",
+  "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden."
  ],
  "andere_videos": [
   {
