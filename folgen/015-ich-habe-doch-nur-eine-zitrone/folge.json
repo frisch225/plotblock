@@ -1,0 +1,252 @@
+{
+ "nr": 15,
+ "titel": "Ich habe doch nur eine Zitrone",
+ "beschreibung": "Eine Zitrone gegen dreihundert Sachen. Wer darf zuerst an die Kasse?\n\n#shorts #comedy #animation",
+ "szenen": [],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Lass mich vor! Ich habe nur eine Zitrone!",
+   "untertitel": [
+    "LASS MICH VOR!",
+    "ICH HAB NUR",
+    "EINE ZITRONE!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Niemals! Hinten anstellen!",
+   "untertitel": [
+    "NIEMALS!",
+    "HINTEN ANSTELLEN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Du hast dreihundert Sachen!",
+   "untertitel": [
+    "DU HAST",
+    "DREIHUNDERT SACHEN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Ja! Und jede Erbse kommt einzeln!",
+   "untertitel": [
+    "JA! UND JEDE ERBSE",
+    "KOMMT EINZELN!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Dann fahre ich eben mit!",
+   "untertitel": [
+    "DANN FAHRE ICH",
+    "EBEN MIT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "c1",
+   "wer": "c",
+   "text": "Neunundneunzig Cent.",
+   "untertitel": [
+    "99 CENT."
+   ],
+   "gefuehl": 0.3,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.12
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Was? Ich bin viel mehr wert!",
+   "untertitel": [
+    "WAS?",
+    "ICH BIN VIEL",
+    "MEHR WERT!"
+   ],
+   "gefuehl": 0.9,
+   "start": 0
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Den will ich nicht! Zurück damit!",
+   "untertitel": [
+    "DEN WILL ICH NICHT!",
+    "ZURÜCK DAMIT!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Ich stehe hier schon drei Stunden!",
+   "untertitel": [
+    "ICH STEHE HIER",
+    "SCHON DREI STUNDEN!"
+   ],
+   "gefuehl": 0.6,
+   "start": 0
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Fertig! Oh nein! Ich habe die Zitrone vergessen!",
+   "untertitel": [
+    "FERTIG!",
+    "OH NEIN!",
+    "ICH HAB DIE ZITRONE",
+    "VERGESSEN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "c2",
+   "wer": "c",
+   "text": "Zitronen sind leider aus.",
+   "untertitel": [
+    "ZITRONEN SIND",
+    "LEIDER AUS."
+   ],
+   "gefuehl": 0.3,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.12
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Gib mir deine Zitrone!",
+   "untertitel": [
+    "GIB MIR",
+    "DEINE ZITRONE!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Nur, wenn ich vor darf!",
+   "untertitel": [
+    "NUR, WENN",
+    "ICH VOR DARF!"
+   ],
+   "gefuehl": 0.7,
+   "start": 0
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Na gut. Dann geh vor.",
+   "untertitel": [
+    "NA GUT.",
+    "DANN GEH VOR."
+   ],
+   "gefuehl": 0.5,
+   "start": 0
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ja! Ich bin Erster!",
+   "untertitel": [
+    "JA!",
+    "ICH BIN ERSTER!"
+   ],
+   "gefuehl": 1.0,
+   "start": 0
+  },
+  {
+   "id": "c3",
+   "wer": "c",
+   "text": "Und was möchten Sie kaufen?",
+   "untertitel": [
+    "UND WAS MÖCHTEN",
+    "SIE KAUFEN?"
+   ],
+   "gefuehl": 0.3,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.12
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Eine Zitrone, bitte.",
+   "untertitel": [
+    "EINE ZITRONE,",
+    "BITTE."
+   ],
+   "gefuehl": 0.35,
+   "start": 0
+  },
+  {
+   "id": "c4",
+   "wer": "c",
+   "text": "Zitronen sind leider aus.",
+   "untertitel": [
+    "ZITRONEN SIND",
+    "LEIDER AUS."
+   ],
+   "gefuehl": 0.3,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.12
+  },
+  {
+   "id": "o7",
+   "wer": "o",
+   "text": "Dann bin ich jetzt dran!",
+   "untertitel": [
+    "DANN BIN ICH",
+    "JETZT DRAN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  },
+  {
+   "id": "c5",
+   "wer": "c",
+   "text": "Nein. Jetzt ist Feierabend.",
+   "untertitel": [
+    "NEIN. JETZT IST",
+    "FEIERABEND."
+   ],
+   "gefuehl": 0.3,
+   "start": 0,
+   "stimme": "k",
+   "tonhoehe": 1.12
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Aber ich war Erster!",
+   "untertitel": [
+    "ABER ICH",
+    "WAR ERSTER!"
+   ],
+   "gefuehl": 0.8,
+   "start": 0
+  }
+ ]
+}
