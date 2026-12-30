@@ -375,9 +375,9 @@
    ],
    "einstieg": "Kubi rennt mit vierzehn Tüten vom Auto weg, der Sprecher nennt Ziel und Sturheit im ersten Satz",
    "wendung": "Der Sturkopf findet einen noch dümmeren Ausweg, um recht zu behalten. Der Kreis schließt sich in der Haustür",
-   "youtube_id": "",
+   "youtube_id": "T8TVOwkCSUQ",
    "zahlen": {},
-   "hinweis": "Video fertig, Ablage in Drive laeuft (30.12.2026).",
+   "hinweis": "Seit 30.12.2026 03:29 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1_Xi125s2bSDrjQPvaMAke_fqMMB0G5o8). Nicht noch einmal hochladen.",
    "laenge_s": 32.2,
    "technik": "Filmlook in nach() (Farbstich, Korn, Vignette, Kratzer, unscharfe Blaetter, Fernglas), 14 Tueten als Gruppe BG mit Anordnungen TRAG, KOBRA, BODEN, SCHLITTEN, STAU, HINTEN; Haustuer von innen und aussen, Treppe mit Absatz und Aufzug; Nachbarin N = umgefaerbter Kubi. drehbuch.py berechnet Schnitte aus den Aufnahmen. Sprecher: Stimme o, tonhoehe 0.93, gefuehl 0.35"
   }
@@ -409,7 +409,8 @@
   "UPLOAD (29.12., 06:15): Auch der dreizehnte nächtliche Workflow-Upload (Folge 16) scheiterte an „throttled“. Vorrat an privaten Videos: 0, deshalb hat der Workflow um 16:45 Uhr heute nichts zu veröffentlichen, wenn vorher niemand hochlädt. Folgen 13, 14, 15 und 16 liegen nur in Drive.",
   "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden.",
   "AUSWERTUNG (30.12., 02:50): Verlaufskurve vom Museum liegt vor: bei 7 s noch 61 %, Hälfte 49 %, Ende 40 %, im Schnitt 87 % gesehen, 46 % wischen nicht weg. Es verhält sich wie die Oma: klare Lage, danach kaum Verlust. Steilste Stelle zwischen 4,3 und 6,6 s (rund 17 %). Vorrat an privaten Videos: 0.",
-  "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen."
+  "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen.",
+  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach vierzehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig."
  ],
  "andere_videos": [
   {
