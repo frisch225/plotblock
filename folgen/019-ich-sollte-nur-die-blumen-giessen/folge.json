@@ -1,0 +1,171 @@
+{
+ "nr": 19,
+ "titel": "Ich sollte nur die Blumen gießen",
+ "beschreibung": "Kubi sollte nur kurz die Blumen gießen. Jetzt schickt er Sprachnachrichten.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  3.1,
+  5.0333,
+  7.1,
+  9.7667,
+  12.4,
+  14.9333,
+  17.4667,
+  18.6333,
+  20.9667,
+  23.1,
+  24.9333,
+  26.3667,
+  28.9333
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Keine Panik! Deine Wohnung steht nur ein bisschen unter Wasser.",
+   "untertitel": [
+    "KEINE PANIK!",
+    "DEINE WOHNUNG STEHT",
+    "NUR EIN BISSCHEN",
+    "UNTER WASSER."
+   ],
+   "gefuehl": 1.0,
+   "start": 0.05
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Ich wollte doch nur deine Blumen gießen!",
+   "untertitel": [
+    "ICH WOLLTE DOCH NUR",
+    "DEINE BLUMEN GIESSEN!"
+   ],
+   "gefuehl": 0.9,
+   "start": 3.144
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "So! Der Wasserhahn ist jetzt ab.",
+   "untertitel": [
+    "SO!",
+    "DER WASSERHAHN",
+    "IST JETZT AB."
+   ],
+   "gefuehl": 0.8,
+   "start": 5.088
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Einen Klempner? Brauche ich nicht!",
+   "untertitel": [
+    "EINEN KLEMPNER?",
+    "BRAUCHE ICH NICHT!"
+   ],
+   "gefuehl": 1.0,
+   "start": 7.138
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Dein Goldfisch ist wirklich sehr nett.",
+   "untertitel": [
+    "DEIN GOLDFISCH",
+    "IST WIRKLICH",
+    "SEHR NETT."
+   ],
+   "gefuehl": 0.7,
+   "start": 9.83
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Dein Fisch und ich haben alles im Griff!",
+   "untertitel": [
+    "DEIN FISCH UND ICH",
+    "HABEN ALLES IM GRIFF!"
+   ],
+   "gefuehl": 0.9,
+   "start": 12.452
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Kubi? Ich habe gar keinen Goldfisch.",
+   "untertitel": [
+    "KUBI?",
+    "ICH HABE GAR",
+    "KEINEN GOLDFISCH."
+   ],
+   "gefuehl": 0.5,
+   "start": 14.981
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Und wer ist dann das?",
+   "untertitel": [
+    "UND WER IST DANN DAS?"
+   ],
+   "gefuehl": 0.8,
+   "start": 17.505
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Du hast einen Goldfisch.",
+   "untertitel": [
+    "DU HAST",
+    "EINEN GOLDFISCH."
+   ],
+   "gefuehl": 0.6,
+   "start": 18.673
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Deshalb hat mein Schlüssel gepasst!",
+   "untertitel": [
+    "DESHALB",
+    "HAT MEIN SCHLÜSSEL",
+    "GEPASST."
+   ],
+   "gefuehl": 0.6,
+   "start": 21.004
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Und wer gießt jetzt meine Blumen?",
+   "untertitel": [
+    "UND WER GIESST JETZT",
+    "MEINE BLUMEN?"
+   ],
+   "gefuehl": 0.6,
+   "start": 23.15
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "text": "Ich komme sofort rüber!",
+   "untertitel": [
+    "ICH KOMME",
+    "SOFORT RÜBER!"
+   ],
+   "gefuehl": 1.0,
+   "start": 24.991
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Nein! Bleib bloß da!",
+   "untertitel": [
+    "NEIN!",
+    "BLEIB BLOSS DA!"
+   ],
+   "gefuehl": 1.0,
+   "start": 26.427
+  }
+ ]
+}
