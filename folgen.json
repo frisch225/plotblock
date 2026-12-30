@@ -401,7 +401,9 @@
    "wendung": "Verwechslung: Der Schaden trifft ihn selbst (sein Porträt hängt die ganze Zeit an der Wand). Danach wird der erste Satz doch noch wahr, deshalb passt der Schluss zum Anfang",
    "youtube_id": "",
    "zahlen": {},
-   "hinweis": "In Arbeit (30.12.2026, 05:45)."
+   "hinweis": "Video fertig, Ablage in Drive folgt (30.12.2026, 06:15).",
+   "laenge_s": 28.5,
+   "technik": "Eine Kamerafahrt ohne Schnitt (Liste w in pose()), Szenen sind nur Abschnitte zum Rendern. Haus im Querschnitt, Wasser als ein Netz mit Oberfläche, Vorderseite und Schaumkante (pegel(x), welle()), Tropfen als InstancedMesh (strahl, platsch), Trennwand aus 40 Klötzen bricht, Tageszeit über zeit/stufe, Sprachnachrichten-Blase in nach(). Musik wird mit dem Pegel dumpfer. drehbuch.py berechnet Zeiten aus den Aufnahmen."
   }
  ],
  "ideen": [

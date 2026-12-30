@@ -55,9 +55,9 @@ for x in np.arange(.02,K2,.37): sfx(platsch(.35),x,.33); sfx(blub(240+200*rng.ra
 for x in np.arange(K2+.4,K3-.6,.09): sfx(blub(600+500*rng.random(),.07),x,.13)
 sfx(whoosh(.35),K3-.6,.6); [sfx(platsch(.3),K3-.55+i*.16,.4) for i in range(3)]
 sfx(quietsch(.5),K3+.08,.07); sfx(creak(.45),K3+.05,.35); sfx(pop(420),T1,1.5); sfx(thud(180,.2,.5),T1,.9); sfx(glitzer(.6),T1+.42,.2); sfx(rausch(J1-T1),T1,.10)
-sfx(rausch(PL-J1,500,5000),J1,.5); sfx(thud(70,.4,1),J1,1.3); sfx(whoosh(.4),J1,1.0); sfx(platsch(.6),K4-.06,1.2)
-for x in np.arange(K4+.12,PL,.13): sfx(platsch(.2),x,.35)
-sfx(thud(120,.25,.6),PL,1.0); sfx(rausch(F-PL,1800,6500),PL,.18); sfx(quietsch(F-PL-.1),PL+.05,.045)
+sfx(rausch(PL-J1,500,5000)*np.linspace(1,.45,int(SR*(PL-J1))),J1,.42); sfx(thud(70,.4,1),J1,1.3); sfx(whoosh(.4),J1,1.0); sfx(platsch(.6),K4-.06,1.2)
+for x in np.arange(K4+.12,PL,.13): sfx(platsch(.2),x,.18)
+sfx(thud(120,.25,.6),PL,1.0); sfx(rausch(F-PL,3500,8000),PL,.12); sfx(quietsch(F-PL-.1),PL+.05,.045)
 sfx(pop(300),F,1.6); sfx(thud(55,.5,1),F,1.5); sfx(boing(150,.5),F+.4,.4); sfx(rausch(K6-.6-F),F,.16); sfx(platsch(.6),F+.45,1.0); [sfx(thud(200,.12,.5),F+.12+i*.11,.7) for i in range(3)]
 for x in np.arange(F+.5,K5-.1,.1): sfx(blub(180+(x-F)*330),x,.28)
 J0=K5-.5; sfx(platsch(.4),J0+.05,.8); sfx(boing(320,.5),J0+.08,.3); sfx(platsch(.6),K5+.26,1.0)
@@ -77,4 +77,4 @@ for q in st['fo']['zeilen']:
     if i in ('o1','o2'): x=np.tanh(bp(x,380,3300)*3/np.abs(x).max())
     if i=='k9': x=lp(x,1100)+.3*x*0+.25*bp(x,1100,2600)
     x=np.tanh(x/np.abs(x).max()*1.3)/np.tanh(1.3); x*=(.15 if i=='k9' else .17)/np.sqrt((x[np.abs(x)>.03]**2).mean()); tonlib._add('vo',x,W(q['start']),1.)
-mischen()
+st["mus"]*=.85; mischen()
