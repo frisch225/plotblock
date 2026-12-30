@@ -2,7 +2,7 @@
 // Wasser: pegel(x) fuer beide Raeume, ein Netz mit Oberflaeche, Vorderseite und Schaumkante. Tropfen = ein InstancedMesh (tropf, strahl, platsch).
 // Zeitanker heissen wie die Zeilen (K2, K3, ... O4). Blase oben (Sprachnachricht / Anruf) in nach().
 import * as KIT from '/engine/kit.js';
-const { THREE, TL, W, H, clamp, E, seg, mix, key, rnd, scene, cam, M, box, cyl, canvasTex, makeKubi, reset, walk, breathe, look, shake, blinkAt, start, mund } = KIT;
+const { THREE, TL, W, H, clamp, E, seg, mix, key, rnd, scene, cam, M, box, cyl, canvasTex, makeKubi, reset, walk, breathe, look, shake, blinkAt, start, mund, dust } = KIT; dust.visible = false;
 const PI = Math.PI, sin = Math.sin, cos = Math.cos, S = TL.S;
 const [, K2, K3, K4, K5, K6, O1, K7, O2, K8, O3, K9, O4, END] = S;
 const cap = (x, k = 't0') => TL.caps.find(c => c.text === x)[k];
@@ -19,7 +19,7 @@ const hemi = new THREE.HemisphereLight(0xffffff, 0xa89a88, 1.9), sun = new THREE
 { const c = sun.shadow.camera; c.left = c.bottom = -7; c.right = c.top = 7; c.near = .5; c.far = 40; c.updateProjectionMatrix(); } scene.add(hemi, sun, sun.target);
 const lampe = new THREE.PointLight(0xffc27a, 0, 9, 1.4); lampe.position.set(8.0, 3.2, -1.2); scene.add(lampe);
 const zeit = [[0, 0], [F, 0], [K5 - .2, 1], [K5 + 2, 1], [K6 - .1, 2], [K8, 2.3], [O3, 3]];
-const HI = [0xfff3df, 0xffffff, 0xffc9a0, 0x9aa6e0], SU = [0xffe6b8, 0xffffff, 0xff9a5c, 0xffd9a8], SK = ['#bfe6ff', '#7cc8f5', '#ff9a63', '#1d2550'], HS = [1.9, 2.0, 1.55, 1.25], SS = [2, 2.2, 2, 1.5];
+const HI = [0xfff3df, 0xffffff, 0xffe0c8, 0xb4bce8], SU = [0xffe6b8, 0xffffff, 0xffb98a, 0xffd9a8], SK = ['#bfe6ff', '#7cc8f5', '#ff9a63', '#1d2550'], HS = [2.2, 2.3, 1.8, 1.45], SS = [2, 2.2, 2, 1.5];
 const stufe = (A, v) => { const i = Math.min(2, Math.floor(v)); return [A[i], A[i + 1], v - i]; };
 
 // ---------- Haus ----------
@@ -78,7 +78,7 @@ scene.add(box(3.2, .04, 1.8, 0xb5523f, 6.4, .02, -1.3, .02));
 
 // ---------- Figuren ----------
 const K = makeKubi(), O = makeKubi(true); scene.add(K.root, O.root);
-const hk = HANDY(), ho = HANDY(); K.arms[1].add(at(hk, -.06, -.72, .06, 0, .35)); O.arms[0].add(at(ho, .06, -.72, .06, 0, .35));
+const hk = HANDY(), ho = HANDY(); K.arms[1].add(at(hk, 0, -.6, -.2, .25, 1.5)); O.arms[0].add(at(ho, 0, -.6, -.2, -.25, 1.5));
 
 // ---------- Wasser ----------
 const NX = 200, NZ = 12, X0 = -2.9, X1 = 9.1, wx = i => X0 + (X1 - X0) * i / NX;
@@ -89,11 +89,11 @@ const wild = () => key(t, [[0, 1.5], [K3, 1.1], [F, 1.8], [K5, 1.3], [K6, .8], [
 const welle = (x, z) => { const p = pegel(x); return p < 0 ? p : p + .035 * wild() * (sin(x * 2.1 + t * 3.3) + .6 * sin(x * 4.7 - t * 4.6 + z * 1.6) + .5 * sin(z * 3.1 + t * 2.7)); };
 const geo = (n, m, cl) => { const g = new THREE.BufferGeometry(), id = []; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * m * 3), 3)); if (cl) g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(n * m * 3), 3)); for (let j = 0; j < m - 1; j++) for (let i = 0; i < n - 1; i++) { const a = j * n + i; id.push(a, a + 1, a + n, a + 1, a + n + 1, a + n); } g.setIndex(id); return g; };
 const wo = new THREE.Mesh(geo(NX + 1, NZ + 1), new THREE.MeshPhongMaterial({ color: 0x5cc0f0, transparent: true, opacity: .72, side: 2, shininess: 90, specular: 0xaaddff, depthWrite: false }));
-const wv = new THREE.Mesh(geo(NX + 1, 2, true), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .5, side: 2, depthWrite: false }));
+const wv = new THREE.Mesh(geo(NX + 1, 2, true), new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: .56, side: 2, depthWrite: false }));
 const ws = new THREE.Mesh(geo(NX + 1, 2), glow(0xffffff, { transparent: true, opacity: .85, side: 2, depthWrite: false }));
 [wo, wv, ws].forEach((m, i) => { m.frustumCulled = false; m.renderOrder = 5 + i; scene.add(m); });
 function wasser(dunkel) {
-  const p = wo.geometry.attributes.position, v = wv.geometry.attributes.position, c = wv.geometry.attributes.color, s = ws.geometry.attributes.position, a = col(0x49b4ee, 0x2a5fb8, dunkel), b = col(0x1f78c8, 0x163a86, dunkel);
+  const p = wo.geometry.attributes.position, v = wv.geometry.attributes.position, c = wv.geometry.attributes.color, s = ws.geometry.attributes.position, a = col(0x3fbcff, 0x2a62c8, dunkel), b = col(0x1684e8, 0x163c98, dunkel);
   for (let j = 0; j <= NZ; j++) for (let i = 0; i <= NX; i++) p.setXYZ(j * (NX + 1) + i, wx(i), welle(wx(i), -3.4 * j / NZ), -3.4 * j / NZ);
   for (let i = 0; i <= NX; i++) { const x = wx(i), y = welle(x, 0), n = NX + 1; v.setXYZ(i, x, Math.min(y, 0), 0.0); v.setXYZ(n + i, x, y, 0.0); c.setXYZ(i, b.r, b.g, b.b); c.setXYZ(n + i, a.r, a.g, a.b); s.setXYZ(i, x, y - .05, .012); s.setXYZ(n + i, x, y + .015, .012); }
   [p, v, c, s].forEach(q => q.needsUpdate = true); wo.geometry.computeVertexNormals(); wo.material.color = col(0x6cc8f4, 0x3b6fcf, dunkel);
@@ -106,7 +106,7 @@ function platsch(t0, x, z, n, p, s = .11, d = .75) { const q = t - t0; if (q < 0
 
 // ---------- Hilfen ----------
 const arm = (c, i, x, z = 0, y = 0) => { const s = i ? 1 : -1; c.arms[i].rotation.set(x, y * s, z * s); };
-const amOhr = (c, i, wackel = 0) => arm(c, i, -2.15 + wackel, -.38, 0);
+const amOhr = (c, i, wackel = 0) => arm(c, i, -1.62 + wackel, -.3, 0);
 const sitz = (c) => { c.body.position.y = -.42; c.legs.forEach((l, i) => l.rotation.set(-1.45, i ? .2 : -.2, 0)); };
 const treib = (o, x, z, tief, ph, k = 1) => { const y = Math.max(tief * 0, welle(x, z) - tief); at(o, x, y, z, 0, .1 * sin(t * 2.1 + ph) * k, .13 * sin(t * 2.6 + ph) * k); return y; };
 const std = [[0, 8.03], [K3, 8.15], [F, 8.35], [K5 - .1, 12.7], [K5 + 2, 12.8], [K6 - .1, 19.9], [O1, 20.05], [END, 20.2]];
@@ -122,12 +122,12 @@ function pose(tt, T) {
 
   // Kubi
   reset(K); K.root.visible = true; let kx, ky = 0, kz = -1.3, ry = 0, f = { smile: .7 }, sofa;
-  const fg = E.io(clamp((t - Q) / 1.35)), sx = key(t, [[0, 1.5], [K3, 1.55], [F, .15], [K5, -.3], [K6, -.55], [Q, -.4], [Q + .18, 1.6, E.in], [END, 5.0, E.out]]), sz = key(t, [[0, -2.65], [K3, -2.6], [F, -1.55]]);
+  const fg = E.io(clamp((t - Q) / 1.35)), sx = key(t, [[0, 1.5], [K3, 1.55], [F, .15], [K5, -.3], [K6, -.55], [Q, -.4], [Q + .18, 1.6, E.in], [END, 4.75, E.out]]), sz = key(t, [[0, -2.65], [K3, -2.6], [F, -1.55]]);
   const sy = Math.max(0, welle(Math.min(sx, 2.8), sz) - .46), sR = .05 * sin(t * 2.2); at(SOFA, sx, t > Q ? Math.max(sy, .9) + .9 * sin(clamp((t - Q - .1) / 1.1) * PI) : sy, sz, t > Q ? .55 * clamp((t - Q) * 2) : 0, .04 * sin(t * 1.7), t > Q ? -.22 * sin(clamp((t - Q) / 1.2) * PI) : sR);
   an(KANNE, scene); let kan = null;
   const gehen = (ph, a) => { walk(K, ph, a); };
   if (t < F) {
-    kx = key(t, [[0, -.95], [K2, .2], [K3 - .6, .3], [K3 - .02, -1.62], [J1, -1.62], [K4 - .03, .75, E.out], [K4 + .1, .75], [PL, -1.62], [F, -1.62]]);
+    kx = key(t, [[0, -.95], [K2, .2], [K3 - .6, .3], [K3 - .02, -1.62], [J1, -1.62], [K4 - .03, .5, E.out], [K4 + .1, .5], [PL, -1.62], [F, -1.62]]);
     ry = key(t, [[0, .55], [K2 - .1, .5], [K2 + .2, .75], [K3 - .6, .75], [K3 - .4, -1.1], [T1 + .15, -1.05], [T1 + .4, -.15], [J1, -.1], [K4 - .03, -.5], [PL - .1, -1.1], [F, -1.15]]);
     const lauf = t < K2 + .1 || (t > K3 - .6 && t < K3) || (t > K4 + .05 && t < PL);
     gehen(t * (t < K2 ? 8.5 : 14), lauf ? 1 : .12);
@@ -138,7 +138,7 @@ function pose(tt, T) {
       K.neck.rotation.z = .08 * sin(t * 6); K.neck.rotation.x = .08 * mk;
     } else if (t < T1) { arm(K, 0, -1.6 + .12 * sin(t * 40), -.25); f = { open: mk, brow: 1, smile: .3, lx: .3 }; K.neck.rotation.y = .5; K.body.rotation.x = -.12 * seg(t, K3, T1) + .02 * sin(t * 50); }
     else if (t < J1) { const u = E.back(clamp((t - T1 - .1) / .3)); arm(K, 0, mix(-1.6, -2.6, u), mix(-.2, .35, u)); f = { open: mk, smile: 1, brow: .2, browY: .5 }; K.neck.rotation.z = .1; }
-    else if (t < K4 + .05) { const u = clamp((t - J1) / .33); ky = .9 * sin(u * PI) - .25 * u; K.root.rotation.z = -1.0 * sin(u * PI * .75); arm(K, 0, -2.6 + sin(t * 30) * .5, .9); arm(K, 1, -1.5 + sin(t * 26) * .5, .8); f = { open: 1, wide: 1, browY: 1, smile: 0 }; }
+    else if (t < K4 + .05) { const u = clamp((t - J1) / .33); ky = 1.0 * sin(u * PI) + .1; K.root.rotation.z = -.75 * sin(u * PI); arm(K, 0, -2.6 + sin(t * 30) * .5, .9); arm(K, 1, -1.5 + sin(t * 26) * .5, .8); f = { open: 1, wide: 1, browY: 1, smile: 0 }; }
     else if (t < PL) { arm(K, 0, -1.5, -.3); f = { open: mk, brow: 1.1, smile: -.3 }; }
     else { const b = .035 * sin(t * 55); arm(K, 0, -1.55, -.5); amOhr(K, 1); K.body.rotation.x = .1 + b; K.neck.rotation.y = .75; K.legs[0].rotation.x = .35; K.legs[1].rotation.x = -.3; f = { open: mk, brow: 1.1, smile: t > cap('BRAUCHE ICH NICHT!') ? .6 : -.2, sweat: .6 + .4 * sin(t * 9), lx: .5 }; }
     kz = -1.3;
@@ -148,11 +148,11 @@ function pose(tt, T) {
     if (u < 1) { K.root.rotation.x = -.6 * sin(u * PI); arm(K, 0, -2.8, .5); f = { open: 1, wide: 1, browY: 1 }; }
     else if (t < K5 + .1) { f = { smile: .1, lx: key(t, [[K5 - .5, -.8], [K5 + .1, .9]]), wide: .6, browY: .6, open: .3 }; K.neck.rotation.y = f.lx * .45; }
     else if (t < K6 - .7) { const a = t > NETT + .22 ? 1 : 0; f = a && t < NETT + .95 ? { blink: 1, smile: -.4, brow: .5, open: mk * .6 } : { open: mk, smile: .9, lx: .5, browY: .2 }; K.neck.rotation.y = a ? -.25 : .3; }
-    else if (t < O1 - .5) { K.neck.rotation.z = .3 * seg(t, K6 - .6, K6 - .1); K.neck.rotation.x = .1; f = { open: mk, smile: .9, brow: -.2, browY: .3, sweat: .5 + .5 * sin(t * 4), blink: blinkAt(t, [K6 + .7, K6 + 1.6]) }; arm(K, 0, -1.15, -.55); }
-    else if (t < K7) { const g = t > cap('ICH HABE GAR'); K.neck.rotation.z = .2; f = { smile: g ? -.5 : .4, browY: g ? .9 : .4, wide: g ? .9 : 0, lx: .6, ly: -.1, blink: blinkAt(t, [O1 + .9, O1 + 1.25]) }; arm(K, 0, -1.15, -.55); }
-    else if (t < O2) { K.neck.rotation.set(.12, -.35, .12); f = { open: mk, browY: .7, brow: .2, lx: -.7, ly: .6 }; arm(K, 0, -1.4, -.45); }
-    else if (t < K8 - .1) { const g = seg(t, DU + .5, O2 + 1.3); K.neck.rotation.set(0, mix(-.35, .75, g), .12); f = { wide: 1, browY: 1, smile: -.6, open: .12 * (1 - g), lx: mix(-.7, 1, g), ly: -.2 * g }; arm(K, 0, -1.2, -.5); }
-    else if (t < Q) { K.neck.rotation.set(.05, .1, .16); f = { open: mk, smile: .5, smirk: .7, brow: -.5, browY: .5, lx: .1, sweat: .7, blink: blinkAt(t, [K8 + 1.0, K8 + 1.1]) }; arm(K, 0, -1.2, -.5); }
+    else if (t < O1 - .5) { K.neck.rotation.z = .3 * seg(t, K6 - .6, K6 - .1); K.neck.rotation.x = .1; f = { open: mk, smile: .9, brow: -.2, browY: .3, sweat: .5 + .5 * sin(t * 4), blink: blinkAt(t, [K6 + .7, K6 + 1.6]) }; arm(K, 0, -.8, .62); }
+    else if (t < K7) { const g = t > cap('ICH HABE GAR'); K.neck.rotation.z = .2; f = { smile: g ? -.5 : .4, browY: g ? .9 : .4, wide: g ? .9 : 0, lx: .6, ly: -.1, blink: blinkAt(t, [O1 + .9, O1 + 1.25]) }; arm(K, 0, -.8, .62); }
+    else if (t < O2) { K.neck.rotation.set(.12, -.35, .12); f = { open: mk, browY: .7, brow: .2, lx: -.7, ly: .6 }; arm(K, 0, -1.25, .55); }
+    else if (t < K8 - .1) { const g = seg(t, DU + .5, O2 + 1.3); K.neck.rotation.set(0, mix(-.35, .75, g), .12); f = { wide: 1, browY: 1, smile: -.6, open: .12 * (1 - g), lx: mix(-.7, 1, g), ly: -.2 * g }; arm(K, 0, -.85, .6); }
+    else if (t < Q) { K.neck.rotation.set(.05, .1, .16); f = { open: mk, smile: .5, smirk: .7, brow: -.5, browY: .5, lx: .1, sweat: .7, blink: blinkAt(t, [K8 + 1.0, K8 + 1.1]) }; arm(K, 0, -.85, .6); }
     else { arm(K, 0, -2.7 + .3 * sin(t * 13), .35); arm(K, 1, -2.7 + .3 * cos(t * 12), .5); f = { open: .85, smile: 1, wide: .5, browY: .6 }; }
     if (u >= 1) { an(KANNE, K.arms[0]); at(KANNE, .1, -.98, .1); KANNE.rotation.set(-K.arms[0].rotation.x, t > K6 - .7 ? -.25 : -PI / 2, 0); }
   }
@@ -174,10 +174,10 @@ function pose(tt, T) {
   if (t < J0) { const u = t * .55, x = 1.7 * sin(u * 1.7 - 1.2), dir = cos(u * 1.7 - 1.2) > 0; at(FI, x, Math.max(.3, LA * .45 + .06 * sin(t * 3)), -.38, dir ? .15 : PI - .15); }
   else if (t < JE) { const u = (t - J0) / (JE - J0); at(FI, mix(-1.9, 1.35, u), welle(0, -.4) - .3 + 2.15 * sin(u * PI), -.35, 0, 0, 1.0 * cos(u * PI)); FI.scale.setScalar(1.15); }
   else if (t < K6 - .75) { const u = seg(t, NETT - .3, NETT, E.back); at(FI, 1.45, mix(LA - .8, welle(1.45, -.35) + .12, u), -.35, PI + .55, 0, .35 * u); FI.scale.setScalar(1.15); }
-  else if (t < Q + 9) { an(FI, KANNE); const m = seg(t, K6 - .7, K6 - .4); at(FI, 0, mix(.1, .34, m) + .02 * sin(t * 5), .02, 0, 0, 1.15); FI.rotation.set(0, -PI / 2 + .6 + (t > K7 && t < K8 ? .35 * sin((t - K7) * 2) : 0), 1.1, 'YXZ'); if (t > O1 + 1.6 && t < K8) auge.forEach(a => a.scale.setScalar(1.35)); }
+  else if (t < Q + 9) { an(FI, KANNE); const m = seg(t, K6 - .7, K6 - .4); at(FI, 0, mix(.1, .34, m) + .02 * sin(t * 5), .02, 0, 0, 1.15); FI.rotation.set(0, .2 + (t > K7 && t < K8 ? .35 * sin((t - K7) * 2) : 0), 1.1, 'YXZ'); if (t > O1 + 1.6 && t < K8) auge.forEach(a => a.scale.setScalar(1.35)); }
 
   // Alter Kubi
-  reset(O); const oq = t - Q, ox = 6.55 + (oq > .3 ? 1.2 * E.io(clamp((oq - .3) / 1.0)) : 0), oy = oq > .3 ? Math.max(0, .95 * E.out(clamp((oq - .3) / .5)) + .1 * sin(t * 7)) : 0;
+  reset(O); const oq = t - Q, ox = 6.55 + (oq > .3 ? .95 * E.io(clamp((oq - .3) / 1.0)) : 0), oy = oq > .3 ? Math.max(0, .95 * E.out(clamp((oq - .3) / .5)) + .1 * sin(t * 7)) : 0;
   at(SESSEL, ox, oy, -1.55, -.22, 0, oq > .3 ? -.22 * sin((oq - .3) * 4) : 0); sitz(O); at(O.root, ox, oy + .48, -1.42, -.22, 0, SESSEL.rotation.z); amOhr(O, 0, .04 * sin(t * 5)); arm(O, 1, -.55, .1);
   let fo = { open: mo, brow: .7, smile: -.3, lid: .25, lx: -.1, blink: blinkAt(t, [O3 + 1.1]) };
   if (t < O3 + 1.2) { const g = seg(t, O3 + .3, O3 + .8); arm(O, 1, mix(-.55, -1.1, g), mix(.1, .5, g)); O.neck.rotation.y = -.35 * g; fo.lx = -.7 * g; }
@@ -197,7 +197,7 @@ function pose(tt, T) {
   else if (t < Q) { const g = t < K6 ? 1 : .6; if (LA < 1.95) strahl(-2.45, 1.9, -1.3, 6, 1.2, .1, 130, .7, 1.2, .12); strahl(-2.6, 3.3, -1.3, 4.2 * g, .8, .5, 90, .9, 1.0, .09); strahl(-2.6, 4.5, -1.3, 2.6, .3, .7, 60, 1.0, .8, .08); }
   if (kan > .5) strahl(kx + 1.0, 1.62, -.95, .55, -.2, 0, 34, .5, .5, .055);
   for (let k = .05; k < K2; k += .37) platsch(k, key(k, [[0, -.95], [K2, .2]]) + .3, -.8, 16, 2.1, .09, .5);
-  platsch(K4 - .06, .8, -1.1, 60, 4.2, .15); for (let k = K4 + .15; k < PL; k += .13) platsch(k, .2 - (k - K4) * 3, -.9, 14, 2.4, .1, .5);
+  platsch(K4 - .06, .5, -1.1, 60, 4.2, .15); for (let k = K4 + .15; k < PL; k += .13) platsch(k, .2 - (k - K4) * 3, -.9, 14, 2.4, .1, .5);
   platsch(F + .45, .1, -1.0, 50, 3.6, .14); platsch(J0 + .06, -1.7, -.35, 26, 2.8); platsch(JE - .03, 1.3, -.35, 34, 3.2); platsch(NETT - .25, 1.45, -.3, 14, 1.8, .08);
   if (t > NETT + .15 && t < NETT + .85) strahl(1.05, LA + .42, -.42, -3.0, 4.3, -1.6, 60, .5, .35, .065);
   for (let k = K6 - .3; k < O3; k += .5) platsch(k, -2.0 + 3.6 * rnd(k), -.6, 5, 1.2, .06, .5);
@@ -209,11 +209,11 @@ function pose(tt, T) {
   const C = (i, l) => key(t, l.map(a => [a[0], a[i], a[7] || E.io]));
   const w = [ // Zeit, Position, Ziel
     [0, .1, 1.95, 4.0, -.55, 1.55, -1.3], [K2 - .3, .5, 2.05, 5.0, .25, 1.5, -1.3], [K2 + .5, .9, 2.1, 4.7, .55, 1.55, -1.2], [K3 - .6, .6, 2.1, 4.7, .3, 1.55, -1.2],
-    [K3 - .02, -.75, 2.1, 3.9, -1.75, 1.65, -1.3], [T1 + .3, -.9, 2.15, 3.5, -1.6, 1.75, -1.3], [J1, -.9, 2.15, 3.6, -1.55, 1.75, -1.3], [K4, .1, 2.2, 5.4, .1, 1.6, -1.2], [PL, -.75, 2.2, 4.4, -1.55, 1.7, -1.3], [F - .05, -.85, 2.2, 3.9, -1.65, 1.75, -1.3],
+    [K3 - .02, -.75, 2.1, 3.9, -1.75, 1.65, -1.3], [T1 + .3, -.9, 2.15, 3.5, -1.6, 1.75, -1.3], [J1, -.9, 2.15, 3.6, -1.55, 1.75, -1.3], [J1 + .13, .3, 2.25, 5.9, .25, 1.9, -1.2], [K4 + .12, .1, 2.2, 5.2, .1, 1.65, -1.2], [PL, -.75, 2.2, 4.4, -1.55, 1.7, -1.3], [F - .05, -.85, 2.2, 3.9, -1.65, 1.75, -1.3],
     [F + .6, .1, 3.0, 7.0, .0, 2.4, -1.4], [K5 + .2, .1, 3.2, 6.2, .1, 2.55, -1.3], [NETT + .2, .3, 3.3, 5.2, .35, 2.75, -1.2], [K6 - .8, .3, 3.3, 5.4, .3, 2.8, -1.2],
-    [K6 - .05, -.2, 3.7, 4.8, -.3, 3.45, -1.3], [O1 - .3, -.25, 3.75, 4.4, -.35, 3.5, -1.3], [O1 + 1.6, -.3, 3.95, 3.0, -.45, 3.75, -1.3], [K7, -.35, 3.9, 3.0, -.5, 3.7, -1.3], [K7 + .5, -.55, 3.75, 3.2, -.65, 3.55, -1.2], [DU + .45, -.5, 3.8, 3.3, -.55, 3.6, -1.2],
-    [O2 + 1.45, 1.0, 4.1, 1.3, 1.6, 3.9, -3.3], [K8 - .3, 1.05, 4.1, 1.0, 1.65, 3.9, -3.3], [K8 + .15, -.1, 3.9, 3.7, -.45, 3.65, -1.3], [O3 - .75, -.1, 3.9, 3.5, -.45, 3.65, -1.3],
-    [O3 + .2, 5.9, 2.3, 4.6, 6.05, 1.65, -1.4], [K9 - .1, 5.8, 2.3, 4.2, 6.1, 1.7, -1.4], [O4, 5.5, 2.3, 4.7, 5.8, 1.7, -1.4], [Q, 5.4, 2.4, 5.0, 5.6, 1.8, -1.4], [Q + .5, 5.4, 2.7, 6.4, 5.5, 2.1, -1.4], [END, 5.4, 2.6, 5.2, 5.4, 2.3, -1.4]];
+    [K6 - .05, -.5, 3.7, 4.9, -.65, 3.45, -1.3], [O1 - .3, -.55, 3.75, 4.6, -.7, 3.5, -1.3], [O1 + 1.6, -.6, 3.9, 3.6, -.75, 3.75, -1.3], [K7, -.6, 3.85, 3.6, -.8, 3.7, -1.3], [K7 + .5, -.8, 3.75, 3.4, -1.0, 3.55, -1.2], [DU + .45, -.7, 3.8, 3.5, -.85, 3.6, -1.2],
+    [O2 + 1.45, 1.0, 4.1, 1.3, 1.6, 3.9, -3.3], [K8 - .3, 1.05, 4.1, 1.0, 1.65, 3.9, -3.3], [K8 + .15, -.4, 3.9, 4.0, -.7, 3.65, -1.3], [O3 - .75, -.4, 3.9, 3.8, -.7, 3.65, -1.3],
+    [O3 + .2, 5.9, 2.3, 4.6, 6.05, 1.65, -1.4], [K9 - .1, 5.8, 2.3, 4.2, 6.1, 1.7, -1.4], [O4, 5.5, 2.3, 4.7, 5.8, 1.7, -1.4], [Q, 5.4, 2.4, 5.0, 5.6, 1.8, -1.4], [Q + .5, 5.4, 2.7, 6.4, 5.5, 2.1, -1.4], [END, 5.75, 2.6, 6.0, 5.8, 2.25, -1.4]];
   look(C(1, w), C(2, w), C(3, w), C(4, w), C(5, w), C(6, w), 50); cam.position.x += .03 * sin(t * 1.3); cam.position.y += .025 * sin(t * 1.9);
   shake(t, J1, .12, .4); shake(t, K4 - .06, .1); shake(t, F, .16, .5); shake(t, Q, .3, .9);
   const lx = clamp(cam.position.x, -1, 6.4); sun.target.position.set(lx, 2, -1.5); sun.position.set(lx - 3.2, 8, 9);

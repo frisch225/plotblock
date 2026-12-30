@@ -7,7 +7,7 @@ Z=[('k1','k',1.0,'Keine Panik! Deine Wohnung steht nur ein bisschen unter Wasser
 ('k3','k',.8,'So! Der Wasserhahn ist jetzt ab.',['SO!','DER WASSERHAHN','IST JETZT AB.'],.4),
 ('k4','k',1.0,'Einen Klempner? Brauche ich nicht!',['EINEN KLEMPNER?','BRAUCHE ICH NICHT!'],1.0),
 ('k5','k',.7,'Dein Goldfisch ist wirklich sehr nett.',['DEIN GOLDFISCH','IST WIRKLICH','SEHR NETT.'],.9),
-('k6','k',.9,'Dein Fisch und ich haben alles im Griff!',['DEIN FISCH UND ICH','HABEN ALLES IM GRIFF!'],.6),
+('k6','k',.9,'Wir zwei haben alles im Griff!',['WIR ZWEI HABEN','ALLES IM GRIFF!'],.6),
 ('o1','o',.5,'Kubi? Ich habe gar keinen Goldfisch.',['KUBI?','ICH HABE GAR','KEINEN GOLDFISCH.'],.55),
 ('k7','k',.8,'Und wer ist dann das?',['UND WER IST DANN DAS?'],.3),
 ('o2','o',.6,'Du hast einen Goldfisch.',['DU HAST','EINEN GOLDFISCH.'],1.1),

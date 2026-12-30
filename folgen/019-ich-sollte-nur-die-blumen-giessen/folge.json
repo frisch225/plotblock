@@ -9,14 +9,14 @@
   7.1,
   9.7667,
   12.4,
-  14.9333,
-  17.4667,
-  18.6333,
-  20.9667,
-  23.1,
-  24.9333,
-  26.3667,
-  28.9333
+  14.5333,
+  17.0667,
+  18.2333,
+  20.5667,
+  22.7,
+  24.5667,
+  26.0,
+  28.5333
  ],
  "zeilen": [
   {
@@ -81,10 +81,10 @@
   {
    "id": "k6",
    "wer": "k",
-   "text": "Dein Fisch und ich haben alles im Griff!",
+   "text": "Wir zwei haben alles im Griff!",
    "untertitel": [
-    "DEIN FISCH UND ICH",
-    "HABEN ALLES IM GRIFF!"
+    "WIR ZWEI HABEN",
+    "ALLES IM GRIFF!"
    ],
    "gefuehl": 0.9,
    "start": 12.452
@@ -99,7 +99,7 @@
     "KEINEN GOLDFISCH."
    ],
    "gefuehl": 0.5,
-   "start": 14.981
+   "start": 14.595
   },
   {
    "id": "k7",
@@ -109,7 +109,7 @@
     "UND WER IST DANN DAS?"
    ],
    "gefuehl": 0.8,
-   "start": 17.505
+   "start": 17.119
   },
   {
    "id": "o2",
@@ -120,7 +120,7 @@
     "EINEN GOLDFISCH."
    ],
    "gefuehl": 0.6,
-   "start": 18.673
+   "start": 18.286
   },
   {
    "id": "k8",
@@ -132,7 +132,7 @@
     "GEPASST."
    ],
    "gefuehl": 0.6,
-   "start": 21.004
+   "start": 20.617
   },
   {
    "id": "o3",
@@ -143,7 +143,7 @@
     "MEINE BLUMEN?"
    ],
    "gefuehl": 0.6,
-   "start": 23.15
+   "start": 22.763
   },
   {
    "id": "k9",
@@ -154,7 +154,7 @@
     "SOFORT RÜBER!"
    ],
    "gefuehl": 1.0,
-   "start": 24.991
+   "start": 24.605
   },
   {
    "id": "o4",
@@ -165,7 +165,7 @@
     "BLEIB BLOSS DA!"
    ],
    "gefuehl": 1.0,
-   "start": 26.427
+   "start": 26.04
   }
  ]
 }
