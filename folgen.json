@@ -410,7 +410,7 @@
   "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden.",
   "AUSWERTUNG (30.12., 02:50): Verlaufskurve vom Museum liegt vor: bei 7 s noch 61 %, Hälfte 49 %, Ende 40 %, im Schnitt 87 % gesehen, 46 % wischen nicht weg. Es verhält sich wie die Oma: klare Lage, danach kaum Verlust. Steilste Stelle zwischen 4,3 und 6,6 s (rund 17 %). Vorrat an privaten Videos: 0.",
   "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen.",
-  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach vierzehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig."
+  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach dreizehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig."
  ],
  "andere_videos": [
   {
