@@ -14,14 +14,14 @@ Z=[('e1','e','o',.93,.35,'Ein wilder Sturkopf. Er trägt vierzehn Tüten, denn e
 ('k4','k','k',1,.95,'Bleib hier!',['BLEIB HIER!'],.3,None),
 ('k5','k','k',1,1.0,'Geschafft! Einmal gegangen!',['GESCHAFFT!','EINMAL GEGANGEN!'],.2,None),
 ('e6','e','o',.93,.35,'Jetzt braucht er nur noch den Schlüssel.',['JETZT BRAUCHT ER','NUR NOCH','DEN SCHLÜSSEL.'],.55,None),
-('k6','k','k',1,.6,'Der liegt im Auto.',['DER LIEGT IM AUTO.'],.45,None),
+('k6','k','k',1,.6,'Der liegt im Auto.',['DER LIEGT IM AUTO.'],.85,None),
 ('e7','e','o',.93,.35,'Er muss also doch zweimal gehen.',['ER MUSS ALSO DOCH','ZWEIMAL GEHEN.'],.12,None),
 ('k7','k','k',1,1.0,'Niemals!',['NIEMALS!'],.2,None),
 ('e8','e','o',.93,.35,'Er nimmt alle Tüten wieder mit.',['ER NIMMT ALLE TÜTEN','WIEDER MIT.'],.6,None),
 ('k8','k','k',1,.9,'Das passt!',['DAS PASST!'],.15,None),
 ('e9','e','o',.93,.35,'Ein schönes Tier. Nicht klug. Aber schön.',['EIN SCHÖNES TIER.','NICHT KLUG.','ABER SCHÖN.'],.45,None)]
 # Szenenschnitte: (Zeile, 's'|'e' = Start|Ende, Versatz)
-C=[('e1','c',.52),('k1','s',-.1),('k2','s',-.06),('k2','e',.02),('e3','s',.95),('n1','s',-.05),('k3','s',-.06),('e4','s',-.12),('e5','s',-.12),('k4','s',-.05),('k5','s',-.12),('e6','s',-.1),('k6','s',-.35),('k6','e',.02),('e7','s',-.05),('k7','s',-.06),('e8','s',-.1),('k8','s',-.15),('e9','s',-.06)]
+C=[('e1','c',.52),('k1','s',-.1),('e2','s',-.06),('k2','s',-.06),('k2','e',.02),('e3','s',.95),('n1','s',-.05),('k3','s',-.06),('e4','s',-.12),('e5','s',-.12),('k4','s',-.05),('k5','s',-.12),('e6','s',-.1),('k6','s',-.35),('k6','e',.02),('e7','s',-.05),('k7','s',-.06),('e8','s',-.1),('k8','s',-.15),('e9','s',-.06)]
 F=lambda x: round(round(x*30)/30,4)
 t=.05; P={}; L=[]
 for i,w,s,h,g,x,u,p,q in Z:
