@@ -28,11 +28,12 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
 ## Was bei den Zuschauern ankommt (Auswertung vom 28.12.2026)
-Verlaufskurven gibt es für 6 Folgen, Aufrufe für 8. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
+Verlaufskurven gibt es für 7 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
 
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
 | Oma | 3852 | 83 % | 63 % / 47 % / 39 % |
+| Ich habe im Museum etwas zerbrochen (30.12.) | 2618 | 87 % | 61 % / 49 % / 40 % |
 | Mein Navi lügt | 1282 | 89 % | 68 % / 55 % / 38 % |
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
 | In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |

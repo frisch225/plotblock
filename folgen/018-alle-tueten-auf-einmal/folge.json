@@ -1,0 +1,256 @@
+{
+ "nr": 18,
+ "titel": "Alle Tüten auf einmal",
+ "beschreibung": "Naturfilm aus dem Treppenhaus: der wilde Sturkopf und seine vierzehn Einkaufstüten.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  2.7667,
+  5.3333,
+  7.3333,
+  8.1667,
+  9.8667,
+  12.4,
+  13.9,
+  16.1333,
+  19.4667,
+  21.8,
+  22.8,
+  24.9,
+  28.0,
+  29.6333,
+  30.0,
+  32.3667,
+  33.0667,
+  35.8,
+  36.7333,
+  40.1333
+ ],
+ "zeilen": [
+  {
+   "id": "e1",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Ein wilder Sturkopf. Er trägt vierzehn Tüten, denn er geht niemals zweimal.",
+   "untertitel": [
+    "EIN WILDER STURKOPF.",
+    "ER TRÄGT 14 TÜTEN,",
+    "DENN ER GEHT",
+    "NIEMALS ZWEIMAL."
+   ],
+   "gefuehl": 0.35,
+   "start": 0.05,
+   "tonhoehe": 0.93,
+   "pruef": "Ein wilder Sturkopf. Er trägt 14 Tüten, denn er geht niemals zweimal."
+  },
+  {
+   "id": "k1",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Das passt!",
+   "untertitel": [
+    "DAS PASST!"
+   ],
+   "gefuehl": 0.9,
+   "start": 5.42
+  },
+  {
+   "id": "e2",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Es passt nicht.",
+   "untertitel": [
+    "ES PASST NICHT."
+   ],
+   "gefuehl": 0.35,
+   "start": 6.24,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Passt wohl!",
+   "untertitel": [
+    "PASST WOHL!"
+   ],
+   "gefuehl": 1.0,
+   "start": 7.39
+  },
+  {
+   "id": "e3",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Vorsicht. Sein größter Feind: Jemand will helfen.",
+   "untertitel": [
+    "VORSICHT.",
+    "SEIN GRÖSSTER FEIND:",
+    "JEMAND WILL HELFEN."
+   ],
+   "gefuehl": 0.35,
+   "start": 8.91,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "n1",
+   "wer": "n",
+   "stimme": "k",
+   "text": "Soll ich was tragen?",
+   "untertitel": [
+    "SOLL ICH WAS TRAGEN?"
+   ],
+   "gefuehl": 0.5,
+   "start": 12.44,
+   "tonhoehe": 1.13
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Nein! Ich schaffe das allein!",
+   "untertitel": [
+    "NEIN!",
+    "ICH SCHAFFE DAS ALLEIN!"
+   ],
+   "gefuehl": 1.0,
+   "start": 13.96
+  },
+  {
+   "id": "e4",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Fünfter Stock. Der Aufzug wäre frei gewesen.",
+   "untertitel": [
+    "FÜNFTER STOCK.",
+    "DER AUFZUG",
+    "WÄRE FREI GEWESEN."
+   ],
+   "gefuehl": 0.35,
+   "start": 16.24,
+   "tonhoehe": 0.93,
+   "pruef": "5. Stock. Der Aufzug wäre frei gewesen."
+  },
+  {
+   "id": "e5",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Eine Orange verlässt die Herde.",
+   "untertitel": [
+    "EINE ORANGE",
+    "VERLÄSST DIE HERDE."
+   ],
+   "gefuehl": 0.35,
+   "start": 19.57,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Bleib hier!",
+   "untertitel": [
+    "BLEIB HIER!"
+   ],
+   "gefuehl": 0.95,
+   "start": 21.84
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Geschafft! Einmal gegangen!",
+   "untertitel": [
+    "GESCHAFFT!",
+    "EINMAL GEGANGEN!"
+   ],
+   "gefuehl": 1.0,
+   "start": 22.91
+  },
+  {
+   "id": "e6",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Jetzt braucht er nur noch den Schlüssel.",
+   "untertitel": [
+    "JETZT BRAUCHT ER",
+    "NUR NOCH",
+    "DEN SCHLÜSSEL."
+   ],
+   "gefuehl": 0.35,
+   "start": 25.0,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Der liegt im Auto.",
+   "untertitel": [
+    "DER LIEGT IM AUTO."
+   ],
+   "gefuehl": 0.6,
+   "start": 28.35
+  },
+  {
+   "id": "e7",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Er muss also doch zweimal gehen.",
+   "untertitel": [
+    "ER MUSS ALSO DOCH",
+    "ZWEIMAL GEHEN."
+   ],
+   "gefuehl": 0.35,
+   "start": 30.06,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Niemals!",
+   "untertitel": [
+    "NIEMALS!"
+   ],
+   "gefuehl": 1.0,
+   "start": 32.42
+  },
+  {
+   "id": "e8",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Er nimmt alle Tüten wieder mit.",
+   "untertitel": [
+    "ER NIMMT ALLE TÜTEN",
+    "WIEDER MIT."
+   ],
+   "gefuehl": 0.35,
+   "start": 33.18,
+   "tonhoehe": 0.93
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Das passt!",
+   "untertitel": [
+    "DAS PASST!"
+   ],
+   "gefuehl": 0.9,
+   "start": 35.95
+  },
+  {
+   "id": "e9",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Ein schönes Tier. Nicht klug. Aber schön.",
+   "untertitel": [
+    "EIN SCHÖNES TIER.",
+    "NICHT KLUG.",
+    "ABER SCHÖN."
+   ],
+   "gefuehl": 0.35,
+   "start": 36.8,
+   "tonhoehe": 0.93
+  }
+ ]
+}
