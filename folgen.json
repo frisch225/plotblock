@@ -399,9 +399,9 @@
    ],
    "einstieg": "Kubi watet mit Gießkanne durch die überflutete Wohnung, erster Satz: „Keine Panik! Deine Wohnung steht nur ein bisschen unter Wasser.“",
    "wendung": "Verwechslung: Der Schaden trifft ihn selbst (sein Porträt hängt die ganze Zeit an der Wand). Danach wird der erste Satz doch noch wahr, deshalb passt der Schluss zum Anfang",
-   "youtube_id": "",
+   "youtube_id": "qxPetfJGJwo",
    "zahlen": {},
-   "hinweis": "Video fertig, Ablage in Drive folgt (30.12.2026, 06:15).",
+   "hinweis": "Seit 30.12.2026 06:12 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1Gdku0yzfIkSGIbxBH1BL3C1eg0OVpThB). Nicht noch einmal hochladen.",
    "laenge_s": 28.5,
    "technik": "Eine Kamerafahrt ohne Schnitt (Liste w in pose()), Szenen sind nur Abschnitte zum Rendern. Haus im Querschnitt, Wasser als ein Netz mit Oberfläche, Vorderseite und Schaumkante (pegel(x), welle()), Tropfen als InstancedMesh (strahl, platsch), Trennwand aus 40 Klötzen bricht, Tageszeit über zeit/stufe, Sprachnachrichten-Blase in nach(). Musik wird mit dem Pegel dumpfer. drehbuch.py berechnet Zeiten aus den Aufnahmen."
   }
@@ -434,7 +434,9 @@
   "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden.",
   "AUSWERTUNG (30.12., 02:50): Verlaufskurve vom Museum liegt vor: bei 7 s noch 61 %, Hälfte 49 %, Ende 40 %, im Schnitt 87 % gesehen, 46 % wischen nicht weg. Es verhält sich wie die Oma: klare Lage, danach kaum Verlust. Steilste Stelle zwischen 4,3 und 6,6 s (rund 17 %). Vorrat an privaten Videos: 0.",
   "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen.",
-  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach dreizehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig."
+  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach dreizehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig.",
+  "UPLOAD (30.12., 06:12): Auch der zweite Workflow-Upload dieser Nacht (Folge 19) klappte sofort. Vorrat an privaten Videos: 2 (Folgen 18 und 19). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. Der Kanal zeigt ein neues Video erst nach einigen Minuten an, die Video-ID steht sofort im Ergebnis des Workflow-Laufs.",
+  "TECHNIK (30.12., Folge 19): Die Sprachausgabe hängte wieder zweimal Gemurmel an (k1, k9, abgeschnitten). „Der Fisch“ und „Dein Fisch“ am Satzanfang wurden verschluckt, „übrigens“ unverständlich: umformulieren."
  ],
  "andere_videos": [
   {
