@@ -60,7 +60,7 @@ for x in (a(20,.3),a(20,1.1),a(20,2.2)): effekt(vogel(3000+600*rng.random()),x,.
 for k in np.arange(.05,a(2)-.1,np.pi/13.5): effekt(step(),k,.55); effekt(raschel(),k+.05,.3)
 effekt(thud(80,.4,.8),a(2),1.2); effekt(creak(.4),a(2,.1),.35); effekt(raschel(.3),a(2,.02),.5); effekt(quietsch(.4),a(2,.55),.05)
 for k in np.arange(0,a(4)-a(3)-.1,.15): effekt(raschel(.1),a(3,k),.35)
-effekt(creak(.5),a(3,.1),.4); effekt(creak(a(5)-a(4)),a(4),.5); effekt(quietsch(a(5)-a(4)),a(4),.08)
+effekt(creak(.5),a(3,.1),.4); effekt(creak(a(5)-a(4)),a(4),.28); effekt(quietsch(a(5)-a(4)),a(4),.035)
 effekt(pop(330),a(5),1.4); effekt(whoosh(.4),a(5),1.0); effekt(thud(60,.5,1),a(5,.42),1.4); effekt(raschel(.5),a(5,.42),.7); effekt(boing(150,.5),a(5,.5),.2)
 effekt(grille(),a(6),.02); effekt(ding(1320,.4),a(6,.05),.06)
 effekt(fauch(),a(8,.02),.5); effekt(whoosh(.25),a(8),.9); effekt(raschel(1.1),a(8,.1),.4)
