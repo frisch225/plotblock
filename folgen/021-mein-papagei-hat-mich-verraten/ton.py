@@ -58,15 +58,15 @@ swing(a(15),a(16)-.55,[41,45,48,50],1.,.26); lick(a(16)-.5,[(65,.14),(64,.14),(6
 # 16 Tuerkises, 17-19 Finale
 for k in (0,.36,.72,1.08): musik(kbass(38+int(k*4)),a(16,k),.28)
 akk((61,64,67,70),a(16),.045); e=S[-1]
-swing(a(17,.25),e,D,1.1,.27); akk((62,66,69,74),a(17,.25),.05); lick(a(18),[(77,.13),(80,.13),(77,.13),(80,.13),(83,.13),(80,.13),(83,.4)],.05,vib); akk((62,65,69,74),a(19),.05); lick(a(19,.3),[(69,.13),(72,.13),(74,.4)],.045)
+swing(a(17,.25),e,D,1.1,.27); akk((62,66,69,74),a(17,.25),.05); lick(a(18),[(77,.13),(80,.13),(77,.13),(80,.13),(83,.13),(80,.13),(83,.4)],.03,vib); akk((62,65,69,74),a(19),.05); lick(a(19,.3),[(69,.13),(72,.13),(74,.4)],.045)
 
 # Geraeusche
-for t0 in (.12,cap('HAT MICH VERRATEN!')): effekt(schlag(),t0,1.3); effekt(ding(2600,.25),t0+.02,.05)
+for t0 in (.12,cap('HAT MICH VERRATEN!')): effekt(schlag(),t0,.85); effekt(ding(2600,.25),t0+.02,.05)
 for x in np.arange(.3,a(4),1.21): effekt(creak(.4),x,.05)
 effekt(whoosh(.2),a(1),.5); effekt(whoosh(.3),cap('DEN HALBEN BART')-.14,.8); effekt(thud(55,.5,.4),cap('DEN HALBEN BART')+.04,.8)
 effekt(pop(420),a(3),.6); effekt(glitzer(1.2),a(4,.05),.28); effekt(glitzer(.8),a(4,.8),.18)
-effekt(donner(),a(5,.03),1.4); effekt(donner(.8),a(6)-.5,.8)
-for k in np.arange(a(5,.35),a(6)-.05,np.pi/6): effekt(scher(),k,.8)
+effekt(donner(),a(5,.0),.8); effekt(donner(.8),a(6)-.5,.5)
+for k in np.arange(a(5,.35),a(6)-.05,np.pi/6): effekt(scher(),k,.5)
 effekt(thud(70,.3),a(6),.7); effekt(flatter(.45),a(7),.55); effekt(kraechz(.18),a(7)-.05,.07)
 for k in np.arange(a(8,.05),a(9)-.1,.14): effekt(pinsel(.1),k,.16)
 effekt(kraechz(.2),cap('KUBI IST DUMM!')-.12,.09); effekt(flatter(.4),cap('KUBI IST DUMM!'),.5); effekt(boing(200,.35),a(10)-.15,.16)
@@ -74,9 +74,9 @@ effekt(flatter(.65),a(11),1.0); effekt(kraechz(.35),a(11,.05),.09); effekt(whoos
 effekt(whoosh(a(13)-a(12)-.1,200,1200),a(12),.35); effekt(pop(260),a(13,.4),.8)
 for k in np.arange(a(14,.05),a(15)-.66,np.pi/14): effekt(scher(),k,.9)
 effekt(grille(),a(14,.02),.05); effekt(pop(600),a(15)-.62,.7); effekt(kraechz(.14),a(15)-.45,.08)
-effekt(thud(80,.35,.8),a(15,.02),1.1); effekt(whoosh(.35),cap('ICH HATTE RECHT!')+.3,.6); effekt(glitzer(.9),a(16)-.5,.4); effekt(ding(2093,.6),a(16)-.48,.14)
+effekt(thud(80,.35,.8),a(15,.0),.6); effekt(whoosh(.35),cap('ICH HATTE RECHT!')+.3,.3); effekt(glitzer(.9),a(16)-.5,.4); effekt(ding(2093,.6),a(16)-.48,.14)
 effekt(ding(1568,.5),cap('DAS TÜRKISE DA?'),.12); effekt(boing(150,.5),a(17)-.35,.14)
 effekt(whoosh(.25),a(17,.2),.8); effekt(thud(60,.4),a(17,.3),.8)
-effekt(flatter(a(19)-a(18)),a(18),.8); effekt(kraechz(.2),a(18)-.08,.09)
-for t0 in (a(19,.1),cap('ER LÜGT!',1)+.02): effekt(schlag(),t0,1.3)
+effekt(flatter(a(19)-a(18)),a(18),.3); effekt(kraechz(.2),a(18)-.08,.09)
+for t0 in (a(19,.02),cap('ER LÜGT!',1)-.04): effekt(schlag(),t0,.6)
 stimmen(); mischen()
