@@ -4,21 +4,21 @@
  "beschreibung": "Kubi hat Sonne vorhergesagt. Dabei bleibt er, egal was gerade an ihm vorbeifliegt.\n\n#shorts #comedy #animation",
  "szenen": [
   0,
-  3.8,
-  6.0333,
-  7.6333,
-  8.5667,
-  10.6333,
-  12.6667,
-  15.6333,
-  16.9667,
-  20.2,
-  22.4,
-  24.7,
-  27.2333,
-  29.8667,
-  31.8,
-  34.5667
+  3.1,
+  5.4,
+  7.1667,
+  8.1,
+  10.0667,
+  12.1333,
+  14.6333,
+  15.9667,
+  18.7333,
+  20.7,
+  23.0667,
+  25.1333,
+  27.7333,
+  29.6,
+  32.3
  ],
  "zeilen": [
   {
@@ -43,7 +43,7 @@
     "FLIEGT EINE KUH."
    ],
    "gefuehl": 0.45,
-   "start": 3.855
+   "start": 3.17
   },
   {
    "id": "k2",
@@ -53,7 +53,7 @@
     "DAS IST EIN VOGEL!"
    ],
    "gefuehl": 1.0,
-   "start": 6.4
+   "start": 5.77
   },
   {
    "id": "o2",
@@ -63,7 +63,7 @@
     "UND DAS HAUS?"
    ],
    "gefuehl": 0.45,
-   "start": 7.69
+   "start": 7.23
   },
   {
    "id": "k3",
@@ -74,7 +74,7 @@
     "EIN GROSSER VOGEL!"
    ],
    "gefuehl": 1.0,
-   "start": 8.935
+   "start": 8.49
   },
   {
    "id": "o3",
@@ -85,7 +85,7 @@
     "DAS IST EIN STURM."
    ],
    "gefuehl": 0.5,
-   "start": 10.71
+   "start": 10.16
   },
   {
    "id": "k4",
@@ -97,7 +97,7 @@
     "EIN BISSCHEN WIND!"
    ],
    "gefuehl": 1.0,
-   "start": 12.715
+   "start": 12.18
   },
   {
    "id": "s1",
@@ -107,7 +107,7 @@
     "AAAAAH!"
    ],
    "gefuehl": 1.0,
-   "start": 15.7,
+   "start": 14.68,
    "schrei": 1.08
   },
   {
@@ -120,7 +120,7 @@
     "ICH HATTE RECHT!"
    ],
    "gefuehl": 0.95,
-   "start": 17.53
+   "start": 16.51
   },
   {
    "id": "o4",
@@ -131,7 +131,7 @@
     "DAS AUGE VOM STURM."
    ],
    "gefuehl": 0.45,
-   "start": 20.265
+   "start": 18.83
   },
   {
    "id": "k6",
@@ -141,7 +141,7 @@
     "WELCHES AUGE?"
    ],
    "gefuehl": 0.7,
-   "start": 22.48
+   "start": 20.77
   },
   {
    "id": "k7",
@@ -152,7 +152,7 @@
     "WIE LANGE!"
    ],
    "gefuehl": 0.95,
-   "start": 24.825
+   "start": 23.19
   },
   {
    "id": "o5",
@@ -163,7 +163,7 @@
     "ES MORGEN?"
    ],
    "gefuehl": 0.45,
-   "start": 28.19
+   "start": 26.1
   },
   {
    "id": "k8",
@@ -174,7 +174,7 @@
     "DIE SONNE!"
    ],
    "gefuehl": 0.9,
-   "start": 29.935
+   "start": 27.83
   },
   {
    "id": "o6",
@@ -184,7 +184,7 @@
     "UND JETZT ZUM SPORT."
    ],
    "gefuehl": 0.4,
-   "start": 32.56
+   "start": 30.35
   }
  ]
 }
