@@ -5,7 +5,7 @@ d=os.path.dirname(os.path.abspath(__file__))
 # id, wer, stimme, tonhoehe, gefuehl, text, untertitel, pause danach, pruef
 Z=[('k1','k','k',1,.95,'Mein eigener Papagei hat mich verraten! Und er lügt!',['MEIN EIGENER PAPAGEI','HAT MICH VERRATEN!','UND ER LÜGT!'],.08,None),
 ('o1','o','o',1,.6,'Und wer hat mir dann den halben Bart geklaut?',['UND WER HAT MIR DANN','DEN HALBEN BART','GEKLAUT?'],.1,None),
-('k2','k','k',1,.85,'Ich nicht! Ich habe ganz brav geschlafen!',['ICH NICHT!','ICH HABE GANZ BRAV','GESCHLAFEN!'],.12,None),
+('k2','k','k',1,.85,'Ich nicht! Ich habe geschlafen wie ein Engel!',['ICH NICHT!','ICH HABE GESCHLAFEN','WIE EIN ENGEL!'],.12,None),
 ('p1','p','k',1.24,.9,'Ich bin Kubi! Ich klaue jetzt den Bart!',['„ICH BIN KUBI!','ICH KLAUE JETZT','DEN BART!“'],.15,'Ich bin Kubi! Ich klaue jetzt den Bart!'),
 ('k3','k','k',1,.95,'So rede ich doch gar nicht!',['SO REDE ICH','DOCH GAR NICHT!'],.1,None),
 ('p2','p','k',1.24,.95,'So rede ich doch gar nicht!',['SO REDE ICH','DOCH GAR NICHT!'],.12,None),
@@ -21,7 +21,7 @@ Z=[('k1','k','k',1,.95,'Mein eigener Papagei hat mich verraten! Und er lügt!',[
 ('p4','p','k',1.24,.95,'Ich habe eine Glatze!',['ICH HABE EINE GLATZE!'],.1,None),
 ('k8','k','k',1,1.0,'Er lügt! Er lügt!',['ER LÜGT!','ER LÜGT!'],.25,None)]
 # Szenenschnitte: (Zeile, 's'|'e'|Untertitel-Anteil 'c', Versatz)
-C=[('k1','c',.7),('o1','s',-.06),('k2','s',-.06),('k2','c',.33),('p1','s',-.08),('k3','s',-.08),('p2','s',-.06),('o2','s',-.08),('k4','s',-.06),('o3','s',-.08),('o3','e',.05),('k5','c',.4),('o4','s',-.5),('o4','e',.1),('k6','s',-.08),('o5','s',-.1),('k7','s',-.35),('p4','s',-.06),('k8','s',-.06)]
+C=[('k1','c',.7),('o1','s',-.06),('k2','s',-.06),('k2','c',.28),('p1','s',-.08),('k3','s',-.08),('p2','s',-.06),('o2','s',-.08),('k4','s',-.06),('o3','s',-.08),('o3','e',.05),('k5','c',.4),('o4','s',-.5),('o4','e',.1),('k6','s',-.08),('o5','s',-.1),('k7','s',-.35),('p4','s',-.06),('k8','s',-.06)]
 F=lambda x: round(round(x*30)/30,4)
 t=.05; P={}; L=[]
 for i,w,s,h,g,x,u,p,q in Z:
