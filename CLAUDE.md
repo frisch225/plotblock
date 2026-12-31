@@ -28,12 +28,13 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
 ## Was bei den Zuschauern ankommt (Auswertung vom 28.12.2026)
-Verlaufskurven gibt es für 7 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
+Verlaufskurven gibt es für 8 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
 
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
 | Oma | 3852 | 83 % | 63 % / 47 % / 39 % |
 | Ich habe im Museum etwas zerbrochen (30.12.) | 2618 | 87 % | 61 % / 49 % / 40 % |
+| Ich entschuldige mich niemals (31.12., wenige Aufrufe ausgewertet) | 1577 | 101 % | 65 % / 51 % / 46 % |
 | Mein Navi lügt | 1282 | 89 % | 68 % / 55 % / 38 % |
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
 | In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |
@@ -64,13 +65,13 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 | Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief (Folge 20) |
 | Sprachnachrichten | Kubi spricht Nachrichten auf, die Lage wird von Mal zu Mal schlimmer |
 | Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
-| Verhör | Aussagen und Rückblenden widersprechen sich |
+| Verhör | Aussagen und Rückblenden widersprechen sich (Folge 21) |
 
 | Kamera | Look |
 |---|---|
 | Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
 | durch Kubis Augen | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
-| von oben, Miniatur | Schwarz-Weiß oder Farbstich, Nacht |
+| von oben, Miniatur | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
 | Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |
 | eine Einstellung ohne Schnitt | |
 
