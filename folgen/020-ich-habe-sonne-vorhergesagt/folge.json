@@ -1,0 +1,190 @@
+{
+ "nr": 20,
+ "titel": "Ich habe Sonne vorhergesagt",
+ "beschreibung": "Kubi hat Sonne vorhergesagt. Dabei bleibt er, egal was gerade an ihm vorbeifliegt.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  3.8,
+  6.0333,
+  7.6333,
+  8.5667,
+  10.6333,
+  12.6667,
+  15.6333,
+  16.9667,
+  20.2,
+  22.4,
+  24.7,
+  27.2333,
+  29.8667,
+  31.8,
+  34.5667
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "text": "Ich habe Sonne vorhergesagt! Also scheint hier die Sonne!",
+   "untertitel": [
+    "ICH HABE SONNE",
+    "VORHERGESAGT!",
+    "ALSO SCHEINT HIER",
+    "DIE SONNE!"
+   ],
+   "gefuehl": 1.0,
+   "start": 0.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "text": "Kubi, hinter dir fliegt eine Kuh.",
+   "untertitel": [
+    "KUBI, HINTER DIR",
+    "FLIEGT EINE KUH."
+   ],
+   "gefuehl": 0.45,
+   "start": 3.855
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "text": "Das ist ein Vogel!",
+   "untertitel": [
+    "DAS IST EIN VOGEL!"
+   ],
+   "gefuehl": 1.0,
+   "start": 6.4
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "text": "Und das Haus?",
+   "untertitel": [
+    "UND DAS HAUS?"
+   ],
+   "gefuehl": 0.45,
+   "start": 7.69
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "text": "Das ist ein großer Vogel!",
+   "untertitel": [
+    "DAS IST",
+    "EIN GROSSER VOGEL!"
+   ],
+   "gefuehl": 1.0,
+   "start": 8.935
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "text": "Gib es zu. Das ist ein Sturm.",
+   "untertitel": [
+    "GIB ES ZU.",
+    "DAS IST EIN STURM."
+   ],
+   "gefuehl": 0.5,
+   "start": 10.71
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "text": "Niemals! Das ist nur ein bisschen Wind!",
+   "untertitel": [
+    "NIEMALS!",
+    "DAS IST NUR",
+    "EIN BISSCHEN WIND!"
+   ],
+   "gefuehl": 1.0,
+   "start": 12.715
+  },
+  {
+   "id": "s1",
+   "wer": "k",
+   "text": "Aaah!",
+   "untertitel": [
+    "AAAAAH!"
+   ],
+   "gefuehl": 1.0,
+   "start": 15.7,
+   "schrei": 1.08
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "text": "Ha! Die Sonne scheint! Ich hatte recht!",
+   "untertitel": [
+    "HA!",
+    "DIE SONNE SCHEINT!",
+    "ICH HATTE RECHT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 17.53
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "text": "Das ist nur das Auge vom Sturm.",
+   "untertitel": [
+    "DAS IST NUR",
+    "DAS AUGE VOM STURM."
+   ],
+   "gefuehl": 0.45,
+   "start": 20.265
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "text": "Welches Auge?",
+   "untertitel": [
+    "WELCHES AUGE?"
+   ],
+   "gefuehl": 0.7,
+   "start": 22.48
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "text": "Ich habe nie gesagt, wie lange!",
+   "untertitel": [
+    "ICH HABE NIE GESAGT,",
+    "WIE LANGE!"
+   ],
+   "gefuehl": 0.95,
+   "start": 24.825
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "text": "Und wie wird es morgen?",
+   "untertitel": [
+    "UND WIE WIRD",
+    "ES MORGEN?"
+   ],
+   "gefuehl": 0.45,
+   "start": 28.19
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "text": "Morgen scheint die Sonne!",
+   "untertitel": [
+    "MORGEN SCHEINT",
+    "DIE SONNE!"
+   ],
+   "gefuehl": 0.9,
+   "start": 29.935
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "text": "Und jetzt zum Sport.",
+   "untertitel": [
+    "UND JETZT ZUM SPORT."
+   ],
+   "gefuehl": 0.4,
+   "start": 32.56
+  }
+ ]
+}
