@@ -1,498 +1,500 @@
 {
-  "folgen": [
-    {
-      "nr": 1,
-      "titel": "Der rote Knopf",
-      "datum": "2026-12-22",
-      "idee": "Kubi drückt den verbotenen Knopf, fällt in den Keller und muss selbst das Schild malen. Endlosschleife.",
-      "orte": [
-        "Knopfraum",
-        "Schilderkeller"
-      ],
-      "laenge_s": 27.5,
-      "einstieg": "Riesiger Knopf und Schild sofort im Bild",
-      "youtube_id": "oPqhgAr70oA",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1929,
-        "likes": 16,
-        "wiedergabedauer_s": 21,
-        "wiedergabe_prozent": 79.44,
-        "dauer_aus_aufrufen": 1929,
-        "nicht_weggewischt": 0.494
-      },
-      "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
-      "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
-      "zahlen_neue_stimmen": {
-        "stand": "2026-12-27 05:45",
-        "aufrufe": 4,
-        "likes": 0,
-        "wiedergabedauer_s": 9,
-        "wiedergabe_prozent": 32.91
-      }
-    },
-    {
-      "nr": 2,
-      "titel": "Mein Spiegelbild ist weg",
-      "datum": "2026-12-23",
-      "idee": "Kubi findet sein Spiegelbild nicht. Auf dem Glas steht „Du kommst zu spät“. Wendung: Er selbst ist das Spiegelbild und kommt beim Nachmachen immer zu spät. Licht aus, alles vergessen, Endlosschleife.",
-      "orte": [
-        "Bad",
-        "Bad im Spiegel"
-      ],
-      "laenge_s": 27.2,
-      "einstieg": "Panik vor leerem Spiegel, erster Satz nennt das Rätsel",
-      "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
-      "youtube_id": "YhQqaHffj-Y",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1487,
-        "likes": 18,
-        "wiedergabedauer_s": 17,
-        "wiedergabe_prozent": 61.73,
-        "dauer_aus_aufrufen": 1487,
-        "nicht_weggewischt": 0.58
-      },
-      "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
-    },
-    {
-      "nr": 3,
-      "titel": "Mein Navi lügt",
-      "datum": "2026-12-24",
-      "idee": "Kubi will zum Strand und macht aus Trotz immer das Gegenteil von dem, was sein Navi sagt. Das Navi sagt aber die ganze Zeit die Wahrheit: Am Funkgerät sitzt der alte Kubi, sein Zahnarzt, und lotst ihn so in die Praxis. Im Stuhl klappt derselbe Trick noch einmal („Dann lass ihn zu.“ „Niemals!“).",
-      "orte": [
-        "Straße (Wiese, Schnee)",
-        "Zahnarztpraxis"
-      ],
-      "laenge_s": 31.0,
-      "einstieg": "Schleudernde Autofahrt, erster Satz nennt die ganze Lage",
-      "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
-      "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
-      "youtube_id": "d_cDP6_mzSQ",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1280,
-        "likes": 6,
-        "wiedergabedauer_s": 28,
-        "wiedergabe_prozent": 88.79,
-        "dauer_aus_aufrufen": 1284,
-        "nicht_weggewischt": 0.44
-      },
-      "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
-    },
-    {
-      "nr": 4,
-      "titel": "In meinem Kühlschrank wohnt jemand",
-      "datum": "2026-12-24",
-      "idee": "Eine Hand klaut Kubi jede Nacht den Pudding aus dem Kühlschrank. Er stellt eine Falle und entdeckt hinten eine zweite Tür: Der Kühlschrank steckt in der Wand und gehört dem Nachbarn (alter Kubi), der auch alles einkauft. Kubi ist also selbst der Dieb. Er isst den Pudding trotzdem, aber es ist Senf.",
-      "orte": [
-        "Kubis Küche",
-        "Küche des Nachbarn"
-      ],
-      "laenge_s": 32.3,
-      "einstieg": "Tauziehen mit einer Hand im Kühlschrank ab Bild 1, erster Satz nennt das Rätsel",
-      "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
-      "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
-      "youtube_id": "USGWS1EoxAo",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1200,
-        "likes": 10,
-        "wiedergabedauer_s": 23,
-        "wiedergabe_prozent": 70.86,
-        "dauer_aus_aufrufen": 1200,
-        "nicht_weggewischt": 0.464
-      },
-      "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
-    },
-    {
-      "nr": 5,
-      "titel": "Ich stecke im Aufzug fest",
-      "datum": "2026-12-25",
-      "idee": "Kubi hämmert seit drei Stunden gegen die Aufzugtür, während hinter ihm die echte Tür ständig aufgeht. Der alte Kubi sagt es ihm, Kubi hält die offene Tür für eine Fata Morgana. Mit dem Pömpel reißt er die falsche Tür ab: dahinter nur eine Wand und die Kabel. Jetzt stecken sie wirklich fest, und Kubi hat recht behalten. Der Alte isst den letzten Keks.",
-      "orte": [
-        "Aufzugkabine (Flur und Dachterrasse nur durch die Tür zu sehen)"
-      ],
-      "laenge_s": 32.6,
-      "einstieg": "Kubi hämmert gegen die Kamera, erster Satz nennt die ganze Lage",
-      "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
-      "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
-      "youtube_id": "bK-eVjzIHqc",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 9,
-        "likes": 0,
-        "wiedergabedauer_s": 33,
-        "wiedergabe_prozent": 101.26,
-        "dauer_aus_aufrufen": 9,
-        "nicht_weggewischt": 0.222
-      },
-      "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
-    },
-    {
-      "nr": 6,
-      "titel": "An meiner Angel hängt etwas Riesiges",
-      "datum": "2026-12-25",
-      "idee": "Wettangeln: Kubi hat etwas Riesiges am Haken, der alte Kubi hilft nur gegen den Pokal. Gemeinsam ziehen sie, aber es ist der Stöpsel des Sees. Strudel, der See läuft leer, der echte Riesenfisch und der Pokal verschwinden im Abfluss. Kubi geht zu Hause baden: In seiner Wanne sitzt der Fisch („Hier ist besetzt!“), der Pokal steht auf dem Regal.",
-      "orte": [
-        "See (über Wasser, unter Wasser, leer)",
-        "Badezimmer"
-      ],
-      "laenge_s": 34.5,
-      "einstieg": "Gebogene Angel, kippendes Boot und Panik ab Bild 1, erster Satz wirft die Frage auf",
-      "wendung": "Der Fang ist etwas ganz anderes (Größenwitz), danach kommt der Abfluss am anderen Ende wieder heraus. Keine Endlosschleife, kein Rollentausch",
-      "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
-      "youtube_id": "8RbvYwE4ps4",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1189,
-        "likes": 11,
-        "wiedergabedauer_s": 23,
-        "wiedergabe_prozent": 67.17,
-        "dauer_aus_aufrufen": 1184,
-        "nicht_weggewischt": 0.391
-      },
-      "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
-    },
-    {
-      "nr": 7,
-      "titel": "Übermüdet zum Vorstellungsgespräch",
-      "datum": "2026-12-25",
-      "idee": "Erzählervideo in Du-Form nach einem Stilvorbild von Louis: Kubi hat drei Tage nicht geschlafen und hält den Friseur für sein Vorstellungsgespräch (Umhang = Dienstkleidung, Stufen, „Was soll weg?“, Haare = Bürohund, Spiegel = Foto vom Chef). Danach schläft er im echten Gespräch im Stehen ein und wird Matratzentester.",
-      "orte": [
-        "Friseursalon",
-        "Büro der Traum GmbH"
-      ],
-      "laenge_s": 67.5,
-      "einstieg": "Übermüdetes Gesicht groß, erster Satz nennt die Lage",
-      "wendung": "Der ganze Ort war ein anderer, danach macht ausgerechnet die Müdigkeit den Job klar",
-      "technik": "Neuer Look engine/knete.js (weiche Knetfiguren, unscharfer Hintergrund), Wort-Untertitel und Schnitte aus werkzeuge/zeitplan_wort.py, 40 Schnitte. Aufnahmen: Pausen gekürzt, 9 % schneller",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 8 weitermachen.",
-      "hessische_fassung": {
-        "ordner": "folgen/007b-uebermuedet-hessisch",
-        "titel": "Übermüdet zum Vorstellungsgespräch (Hessisch)",
-        "laenge_s": 67.1,
-        "hinweis": "Von Louis bestellt und als Datei geschickt, nicht hochgeladen. Nur EINE der beiden Fassungen veröffentlichen, eine zweite Fassung bekam bei Folge 1 kaum Aufrufe."
-      }
-    },
-    {
-      "nr": 8,
-      "titel": "Ich habe im Museum etwas zerbrochen",
-      "datum": "2026-12-26",
-      "idee": "Kubi zerbricht die teuerste Statue der Welt, stäubt sich weiß ein und stellt sich selbst auf den Sockel. Der alte Kubi (Wärter) wedelt ihn ab, Kubi niest, „Gesundheit.“ „Danke!“ Nachts fragt die Nachbarstatue: „Und was hast du zerbrochen?“ Alle Statuen sind Besucher, die etwas kaputt gemacht haben. Kubi will gehen, der Wärter zeigt die Rechnung über drei Millionen, Kubi steht wieder auf dem Sockel. Schild: DER STURKOPF.",
-      "orte": [
-        "Museumssaal (Tag und Nacht)"
-      ],
-      "laenge_s": 32.9,
-      "einstieg": "Statue kippt ab Bild 1, erster Satz nennt die ganze Lage",
-      "wendung": "Enthüllung über den ganzen Ort: Keine Statue ist echt. Danach Rechnung als Schlusspointe, keine Endlosschleife",
-      "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
-      "youtube_id": "UbIHTofWALU",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 2751,
-        "likes": 16,
-        "wiedergabedauer_s": 29,
-        "wiedergabe_prozent": 88.07,
-        "dauer_aus_aufrufen": 2485,
-        "nicht_weggewischt": 0.47
-      },
-      "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
-    },
-    {
-      "nr": 9,
-      "titel": "Jede Nacht trampelt jemand über mir",
-      "datum": "2026-12-26",
-      "idee": "Kubi kann nicht schlafen, weil jede Nacht jemand über ihm trampelt. Der alte Kubi eine Etage höher war es nicht, es kommt vom Dach: Dort springen Schafe über einen Zaun, weil unten einer Schafe zählt, nämlich Kubi selbst („Bei dem Lärm kann ja keiner schlafen!“). Er verspricht: keine Schafe mehr. Dann zählt er Elefanten.",
-      "orte": [
-        "Haus im Querschnitt (zwei Schlafzimmer)",
-        "Dach bei Nacht"
-      ],
-      "einstieg": "Kubi wird im Bett durchgeschüttelt, erster Satz nennt die ganze Lage",
-      "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
-      "youtube_id": "N9Ftk79XP_U",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1311,
-        "likes": 11,
-        "wiedergabedauer_s": 27,
-        "wiedergabe_prozent": 76.53,
-        "dauer_aus_aufrufen": 1191,
-        "nicht_weggewischt": 0.51
-      },
-      "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
-      "laenge_s": 35.1,
-      "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
-    },
-    {
-      "nr": 10,
-      "titel": "Der klaut mir meinen Parkplatz",
-      "datum": "2026-12-27",
-      "idee": "Kubi und der alte Kubi streiten um einen Parkplatz und belagern ihn mit Klappstuhl, Sofa und Zelt, tagelang bis in den Winter. Dann fragt der Alte, wo Kubis Auto steht: Beide haben gar keins. Danach werden sie samt Sofa abgeschleppt („Wir parken hier!“ „Ja. Aber falsch.“), und eine Taube besetzt den Platz.",
-      "orte": [
-        "Parkplatz am Straßenrand (Sommer, Herbst, Winter)"
-      ],
-      "einstieg": "Kubi hängt waagerecht am Schild, der Alte zieht an seinen Beinen, erster Satz nennt den Konflikt",
-      "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
-      "youtube_id": "ivVgWCGIGis",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1151,
-        "likes": 16,
-        "wiedergabedauer_s": 22,
-        "wiedergabe_prozent": 75.0,
-        "dauer_aus_aufrufen": 502,
-        "nicht_weggewischt": 0.394
-      },
-      "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
-      "laenge_s": 29.9,
-      "technik": "Belagerung in drei Jahreszeiten (zeit() schaltet Himmel, Licht, Laub, Schnee), Autos, Zelt, Abschleppwagen, Sofa als Pendel am Haken (haengen()), Taube. Sprechpausen gekürzt, 5 % schneller. Zwischen Sekunde 3 und 9 nur kurze Pausen mit lautem Aufprall"
-    },
-    {
-      "nr": 11,
-      "titel": "Der Mähroboter von nebenan",
-      "datum": "2026-12-27",
-      "idee": "Erzählervideo in Ich-Form nach einem Stilvorbild von Louis (Bildschirmaufnahme): Der alte Kubi will Mittagsruhe, trägt den Pullover, an dem Hilde drei Winter gestrickt hat. Kubis Mähroboter Günther kann nicht wenden, bricht durch die Hecke, frisst Zeitung und Pantoffel, erwischt einen Faden und ribbelt den Pullover auf. Eine Runde um den Baum, zwei um den Zwerg, sieben um den Alten. Hilde: „Der sitzt ja besser als vorher!“ Anfang und Schluss sind dasselbe Bild.",
-      "orte": [
-        "Garten des Alten",
-        "Kubis Garten",
-        "Hildes Stube"
-      ],
-      "laenge_s": 49.9,
-      "einstieg": "Vorgriff auf das Schlussbild (eingewickelt, Blätter im Bart), Dauerspruch „Schon wieder der Junge von nebenan!“",
-      "wendung": "Kettenreaktion, danach Lob von Hilde für den Kokon. Endlosschleife über das gleiche Anfangs- und Schlussbild",
-      "technik": "engine/knete.js, Rasen und Laub als InstancedMesh, Günther mit Augen, Faden als Kurve, Ärmel ribbelt sich auf (arm(...,rest)), kleid('pulli'|'hemd'|'wolle'), Einblendungen als 2D (wort, plakette, zahl, kreispfeil), eigene Polka in F mit 123 bpm in ton.py. Rendern dauert rund 30 Minuten",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 12 weitermachen."
-    },
-    {
-      "nr": 12,
-      "titel": "Ich entschuldige mich niemals",
-      "datum": "2026-12-27",
-      "idee": "Kubi hängt am Seil über dem Abgrund. Der alte Kubi zieht ihn nur hoch, wenn er sich für das gegessene Käsebrot entschuldigt. Kubi war es nicht, es war die Ziege, und die frisst jetzt auch noch das Seil. Es reißt, doch der Boden ist direkt unter ihm. Kubi jubelt, der Nebel verzieht sich: Er steht auf einem winzigen Vorsprung. „Entschuldigung?“ „Geht doch. Wo ist eigentlich das Seil?“",
-      "orte": [
-        "Felswand im Nebel"
-      ],
-      "einstieg": "Kubi zappelt am Seil über dem Abgrund, erster Satz „Hilfe! Zieh mich hoch!“, zweiter Satz nennt die Bedingung",
-      "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
-      "youtube_id": "qZZSCO5i4Eo",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 1566,
-        "likes": 18,
-        "wiedergabedauer_s": 32,
-        "wiedergabe_prozent": 100.91,
-        "dauer_aus_aufrufen": 713,
-        "nicht_weggewischt": 0.407
-      },
-      "laenge_s": 31.6,
-      "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
-      "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich."
-    },
-    {
-      "nr": 13,
-      "titel": "Das Flugzeug fliegt ohne mich",
-      "datum": "2026-12-28",
-      "idee": "Kubi rennt einem startenden Flugzeug hinterher. Der alte Kubi (Steward) lässt ihn ohne Ticket nicht hinein, sogar das Huhn hat eins. Kubi fliegt auf der Tragfläche mit und klopft ans Fenster. Warum er unbedingt mit muss? Er ist der Pilot. Jetzt fliegt keiner. Der Alte wirft ihm Tickets hinterher, Kubi verlangt einen Fensterplatz und bleibt dann stur darauf sitzen. Am Steuer sitzt das Huhn.",
-      "orte": [
-        "Startbahn",
-        "Flugzeug (Tragfläche, Kabine, Cockpit)"
-      ],
-      "einstieg": "Kubi rennt neben dem rollenden Flugzeug, erster Satz nennt die ganze Lage",
-      "wendung": "Der Grund kommt spät und macht alles schlimmer (der Ausgesperrte ist der Pilot). Danach Sturheit mit den eigenen Regeln des Alten, das früh gezeigte Huhn als Schlussbild. Keine Endlosschleife",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Fertig, liegt seit 28.12.2026 03:08 in Drive (Datei-ID 1lhHtlWoz9GXXDSFS6bdgfZQbcAAB2tI_). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 03:25). Nächtliche Läufe: nicht neu bauen, mit Nr. 14 weitermachen.",
-      "laenge_s": 32.6,
-      "technik": "Flugzeug Q mit begehbarer Tuer und Tragflaeche (neigt sich als Ganzes), Boden/Wolken ziehen vorbei (welt()), Kabine C mit Fenster und Rollo, Cockpit D, Huhn H mit Ticket und Pilotenmuetze, wehender Schal, fliegende Tickets. Sprechpausen gekuerzt, 5 % schneller, zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
-    },
-    {
-      "nr": 14,
-      "titel": "Der Geist kriegt mich hier nicht raus",
-      "datum": "2026-12-28",
-      "idee": "Ein Geist (alter Kubi) will Kubi aus dem Haus ekeln. Kubi findet alles praktisch: Unter schwebenden Möbeln kann man saugen, ohne Kopf taugt der Geist als Lampe. Erst als der Geist sich eine Krawatte umbindet („Guten Abend. Finanzamt.“), flieht Kubi durch die Wand. Dann klingelt das echte Finanzamt: dreihundert Jahre keine Steuern. Der Geist flieht auch. Draußen im Busch: „Hast du etwa Angst?“ „Nein! Vor gar nichts!“",
-      "orte": [
-        "Wohnzimmer im alten Haus",
-        "Garten bei Nacht"
-      ],
-      "einstieg": "Kubi klammert sich an ein fliegendes Sofa, erster Satz nennt den ganzen Konflikt",
-      "wendung": "Die eigene Waffe trifft den Geist selbst, danach antwortet er mit Kubis Satz. Keine Endlosschleife, kein Rollentausch",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Fertig, liegt seit 28.12.2026 früh in Drive (Datei-ID 1E0lzjALgEtHc1M6CRBCOmQl1HHUoliGz). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:20). Nächtliche Läufe: nicht neu bauen, mit Nr. 15 weitermachen.",
-      "laenge_s": 34.9,
-      "technik": "Geist = alter Kubi umgefaerbt (farben()) mit Schweif statt Beinen, Lichtschein und Punktlicht; Kopf abnehmbar (neck.position); schwebende Moebel (flug()); Umriss-Loecher in der Wand als Canvas (loch()); abrollende Rechnung (papier()); Hut, Schlips, Koffer; neue Option brauen in face(). Zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
-    },
-    {
-      "nr": 15,
-      "titel": "Ich habe doch nur eine Zitrone",
-      "datum": "2026-12-29",
-      "idee": "Kubi will mit einer einzigen Zitrone vor, der alte Kubi hat dreihundert Sachen und legt jede Erbse einzeln aufs Band. Kubi fährt auf dem Band mit und wird für 99 Cent gescannt. Nach drei Stunden merkt der Alte, dass er die Zitrone vergessen hat, und es gibt keine mehr. Kubi tauscht seine Zitrone gegen den ersten Platz, ist Erster und hat nichts mehr zu kaufen. Dann macht die Kasse zu.",
-      "orte": [
-        "Supermarktkasse"
-      ],
-      "einstieg": "Kubi klettert mit der Zitrone über den riesigen Einkaufswagen, erster Satz nennt Wunsch und Hindernis",
-      "wendung": "Kubi verkauft aus Sturheit genau das, wofür er anstand. „Zitronen sind aus“ kehrt als Pointe zurück. Keine Endlosschleife, kein Rollentausch",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Fertig, liegt seit 29.12.2026 03:10 in Drive (Datei-ID 1SokU2KSCHXXC4LsTZP6xiSJo2Nf2uHNE). Der YouTube-Upload durch den Workflow scheiterte an „throttled“ (429), sie ist also NOCH NICHT auf YouTube (Stand 03:16). Nächtliche Läufe: nicht neu bauen, mit Nr. 16 weitermachen.",
-      "laenge_s": 35.0,
-      "technik": "Laden L mit Regalen als InstancedMesh, laufendes Band (band0, erbsen), Waren-Baukasten ware(i) und stapel(), Zitrone wandert mit halten()/frei() von Hand zu Hand, Kassenanzeige und Kassenschild als Canvas, Preisschild und Bart an Kubi, Licht aus am Ende. Dritte Stimme „c“ (Kubi-Stimme, Tonhöhe 1.12), Durchsage durch Lautsprecherfilter. Sprachmodell wurde bei 8 GB nach rund 8 Zeilen wegen Speicher beendet: Zeilen in Gruppen zu 3 sprechen"
-    },
-    {
-      "nr": 16,
-      "titel": "2 plus 2 ist 5",
-      "datum": "2026-12-29",
-      "idee": "Quizshow: Kubi besteht darauf, dass zwei plus zwei fünf ist, und verlangt den Gewinn. Weder Falltür noch Äpfel noch Telefonjoker (es klingelt beim Quizmaster: „Es ist vier!“ „Falsch verbunden.“) bringen ihn ab. Nach drei Tagen gibt der alte Kubi nach und bringt den Gewinn: zwei Koffer und noch zwei. Kubi zählt: „Da fehlt einer! Das sind nur vier!“ „Falsch!“ Falltür. Den fünften Koffer behält der Alte.",
-      "orte": [
-        "Fernsehstudio"
-      ],
-      "einstieg": "Kubi hämmert auf den Buzzer, erster Satz ist die falsche Antwort samt Forderung",
-      "wendung": "Mit der eigenen Behauptung geschlagen: Er bekommt recht und zahlt dafür. Danach versteckter fünfter Koffer. Keine Endlosschleife",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "Fertig, liegt seit 29.12.2026 06:08 in Drive (Datei-ID 1pdL8gzTMtWCLaoDiYyAUx9WYpVTf-oIT). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:15). Nächtliche Läufe: nicht neu bauen, mit Nr. 17 weitermachen.",
-      "laenge_s": 35.0,
-      "technik": "Quizstudio mit Leinwand als Canvas (wand(), folgt der Kamera ueber LW.position.x), Publikum als Instanzen mit Stimmungen (publikum(t,'jubel'|'schreck'|'schlaf')), Falltuer mit echtem Loch im Boden (klappe()), Spagat (spagat()), Aepfel, Telefone, Koffer. Ton: Buzzer, Raunen, Klatschen. Zwischen Sekunde 3 und 9 Schlagabtausch, Pausen unter 0,2 s, 9 % schneller"
-    },
-    {
-      "nr": 17,
-      "titel": "Ich bleibe bei Wespen ganz ruhig",
-      "datum": "2026-12-29",
-      "form": "Erzähler lügt",
-      "kamera": "Überwachungskamera, viele Blickwinkel",
-      "look": "Knetfiguren",
-      "idee": "Kubi erzählt ruhig, wie gelassen er mit einer Wespe umging, die Küchenkamera zeigt das Chaos. Er sitzt bei der Versicherung, die das Video hat („Das ist mein Zwillingsbruder.“). Die Wespe landet auf dem Sachbearbeiter, Kubi hebt die Pfanne, danach ist das Büro ein Trümmerhaufen.",
-      "orte": [
-        "Küche",
-        "Haus von außen",
-        "Versicherungsbüro"
-      ],
-      "einstieg": "Kubi rennt schreiend im Kreis, während er erzählt, er bleibe ganz ruhig",
-      "wendung": "Die Bilder sind das Beweisvideo der Versicherung, danach wiederholt sich das Chaos live",
-      "youtube_id": "",
-      "zahlen": {},
-      "hinweis": "ANGEHALTEN am 29.12.2026: Probefolge aus dem Chat mit Louis, bisher nur das Drehbuch (folge.json). Nächtliche Läufe: nicht anfassen und nicht fertigstellen, mit Nr. 18 weitermachen."
-    },
-    {
-      "nr": 18,
-      "titel": "Alle Tüten auf einmal",
-      "datum": "2026-12-30",
-      "form": "Tierdoku",
-      "kamera": "Verfolgung, läuft mit (Teleobjektiv, Blätter im Vordergrund)",
-      "look": "Farbstich: alter Naturfilm mit Filmkorn",
-      "idee": "Naturfilm: Ein Sprecher beschreibt Kubi wie ein wildes Tier. Der Sturkopf trägt vierzehn Tüten auf einmal in den fünften Stock, denn er geht niemals zweimal. Er steckt in der Haustür fest, droht einer hilfsbereiten Nachbarin wie eine Kobra, läuft am freien Aufzug vorbei und verliert eine Orange. Oben fehlt der Schlüssel, der liegt im Auto. Statt zweimal zu gehen, nimmt er alle Tüten wieder mit und steckt unten wieder in der Tür.",
-      "orte": [
-        "Straße vor dem Haus",
-        "Treppenhaus"
-      ],
-      "einstieg": "Kubi rennt mit vierzehn Tüten vom Auto weg, der Sprecher nennt Ziel und Sturheit im ersten Satz",
-      "wendung": "Der Sturkopf findet einen noch dümmeren Ausweg, um recht zu behalten. Der Kreis schließt sich in der Haustür",
-      "youtube_id": "T8TVOwkCSUQ",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 314,
-        "likes": 4
-      },
-      "hinweis": "Seit 30.12.2026 16:45 öffentlich (03:29 privat hochgeladen), vom Drive-Workflow hochgeladen (Drive-Datei 1_Xi125s2bSDrjQPvaMAke_fqMMB0G5o8). Nicht noch einmal hochladen.",
-      "laenge_s": 32.2,
-      "technik": "Filmlook in nach() (Farbstich, Korn, Vignette, Kratzer, unscharfe Blaetter, Fernglas), 14 Tueten als Gruppe BG mit Anordnungen TRAG, KOBRA, BODEN, SCHLITTEN, STAU, HINTEN; Haustuer von innen und aussen, Treppe mit Absatz und Aufzug; Nachbarin N = umgefaerbter Kubi. drehbuch.py berechnet Schnitte aus den Aufnahmen. Sprecher: Stimme o, tonhoehe 0.93, gefuehl 0.35"
-    },
-    {
-      "nr": 19,
-      "titel": "Ich sollte nur die Blumen gießen",
-      "datum": "2026-12-30",
-      "form": "Sprachnachrichten",
-      "kamera": "Eine Einstellung ohne Schnitt, fährt durch das Haus im Querschnitt",
-      "look": "Klötzchen, Licht wandert von Morgen bis Nacht",
-      "idee": "Kubi soll nur die Blumen vom alten Kubi gießen und setzt die Wohnung unter Wasser. In Sprachnachrichten redet er alles schön, während das Wasser bis unter die Decke steigt: Wasserhahn abgerissen, kein Klempner, der Goldfisch ist sehr nett. Der Alte antwortet: „Ich habe gar keinen Goldfisch. Du hast einen Goldfisch.“ Kubi steht in seiner eigenen Wohnung. Die Kamera fährt durch die Wand zum trockenen Alten: „Und wer gießt jetzt meine Blumen?“ „Ich komme sofort rüber!“ Die Wand bricht, das Wasser kommt mit.",
-      "orte": [
-        "Kubis Wohnung",
-        "Wohnung des alten Kubi nebenan"
-      ],
-      "einstieg": "Kubi watet mit Gießkanne durch die überflutete Wohnung, erster Satz: „Keine Panik! Deine Wohnung steht nur ein bisschen unter Wasser.“",
-      "wendung": "Verwechslung: Der Schaden trifft ihn selbst (sein Porträt hängt die ganze Zeit an der Wand). Danach wird der erste Satz doch noch wahr, deshalb passt der Schluss zum Anfang",
-      "youtube_id": "qxPetfJGJwo",
-      "zahlen": {},
-      "hinweis": "Seit 30.12.2026 06:12 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1Gdku0yzfIkSGIbxBH1BL3C1eg0OVpThB). Nicht noch einmal hochladen.",
-      "laenge_s": 28.5,
-      "technik": "Eine Kamerafahrt ohne Schnitt (Liste w in pose()), Szenen sind nur Abschnitte zum Rendern. Haus im Querschnitt, Wasser als ein Netz mit Oberfläche, Vorderseite und Schaumkante (pegel(x), welle()), Tropfen als InstancedMesh (strahl, platsch), Trennwand aus 40 Klötzen bricht, Tageszeit über zeit/stufe, Sprachnachrichten-Blase in nach(). Musik wird mit dem Pegel dumpfer. drehbuch.py berechnet Zeiten aus den Aufnahmen."
-    },
-    {
-      "nr": 20,
-      "titel": "Ich habe Sonne vorhergesagt",
-      "datum": "2026-12-31",
-      "form": "Nachrichtensendung",
-      "kamera": "Wackelige Reporterkamera (Live-Schalte), einmal weit von oben",
-      "look": "Papier-Optik (engine/papier.js)",
-      "idee": "Kubi hat Sonne vorhergesagt und bleibt dabei, obwohl er waagerecht an der Laterne im Sturm hängt. Eine Kuh fliegt vorbei („Das ist ein Vogel!“), dann ein Haus („Ein großer Vogel!“). Die Laterne reißt aus, plötzlich ist Ruhe und Sonne: „Ich hatte recht!“ Es ist nur das Auge vom Sturm. „Ich habe nie gesagt, wie lange!“ Danach kracht er samt Kuh durch die Studiodecke: „Morgen scheint die Sonne!“ Das Studio fliegt weg, der alte Kubi hängt waagerecht am Tischmikrofon: „Und jetzt zum Sport.“",
-      "orte": [
-        "Straße im Sturm",
-        "Nachrichtenstudio",
-        "Wiese im Auge des Sturms"
-      ],
-      "laenge_s": 32.3,
-      "einstieg": "Kubi hängt waagerecht an der Laterne im Sturm, erster Satz ist die offensichtlich falsche Behauptung",
-      "wendung": "Der Sturkopf bekommt kurz recht (Auge des Sturms), die Kamera zeigt von oben die Wahrheit. Danach trifft der Sturm den Sprecher. Keine Endlosschleife, Kubi gibt nicht nach",
-      "youtube_id": "",
-      "zahlen": {},
-      "technik": "engine/papier.js: Scherenschnitt mit echten Schatten zwischen den Lagen, makePapierKubi(alt) mit face(), wind(t,w), reset(). haengt() hängt eine Figur an einen Punkt, sturm() Regen und Laub, ringform() gerissene Ringe für den Wirbel, Einblendungen (LIVE, Wetterkarte) in nach(). drehbuch.py berechnet Schnitte. Rendern 5 Minuten."
-    }
-  ],
-  "ideen": [
-    "Waschsalon: Kubis Lieblingssocke steckt in der Maschine des Alten, keiner öffnet die Tür",
-    "Campingplatz: Kubi baut sein Zelt stur ohne Anleitung auf",
-    "Fundbüro: Kubi soll beweisen, dass der Regenschirm ihm gehört",
-    "Paketbote gibt das Paket nur gegen Ausweis heraus, aber der neue Ausweis steckt im Paket (Abstand zum Flugzeug halten, dort fehlt das Ticket)"
-  ],
-  "erkenntnisse": [
-    "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
-    "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
-    "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
-    "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt.",
-    "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war.",
-    "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe.",
-    "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich.",
-    "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
-    "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
-    "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
-    "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
-    "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis.",
-    "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt.",
-    "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive.",
-    "UPLOAD (28.12., 06:20): Auch der elfte nächtliche Workflow-Upload (Folge 14) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folgen 13 und 14 liegen nur in Drive.",
-    "VERMUTUNG (29.12., 02:43): Das Museum ist mit 2451 Aufrufen nach anderthalb Tagen die stärkste eigene Folge (nur Oma liegt höher): sofort verständliche Lage („Ich habe etwas zerbrochen“) und Verstecken als Ziel. Verlaufskurve lag noch nicht vor. Parkplatz (266) und Käsebrot-Felswand (421) gingen am 28.12. um 23:52 gleichzeitig online, erst nach zwei Tagen vergleichen. Vorrat an privaten Videos: 0, Folgen 13 und 14 liegen nur in Drive.",
-    "UPLOAD (29.12., 03:16): Auch der zwölfte nächtliche Workflow-Upload (Folge 15) scheiterte an „throttled“/429. Vorrat an privaten Videos: 0. Folgen 13, 14 und 15 liegen nur in Drive.",
-    "UPLOAD (29.12., 06:15): Auch der dreizehnte nächtliche Workflow-Upload (Folge 16) scheiterte an „throttled“. Vorrat an privaten Videos: 0, deshalb hat der Workflow um 16:45 Uhr heute nichts zu veröffentlichen, wenn vorher niemand hochlädt. Folgen 13, 14, 15 und 16 liegen nur in Drive.",
-    "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden.",
-    "AUSWERTUNG (30.12., 02:50): Verlaufskurve vom Museum liegt vor: bei 7 s noch 61 %, Hälfte 49 %, Ende 40 %, im Schnitt 87 % gesehen, 46 % wischen nicht weg. Es verhält sich wie die Oma: klare Lage, danach kaum Verlust. Steilste Stelle zwischen 4,3 und 6,6 s (rund 17 %). Vorrat an privaten Videos: 0.",
-    "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen.",
-    "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach dreizehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig.",
-    "UPLOAD (30.12., 06:12): Auch der zweite Workflow-Upload dieser Nacht (Folge 19) klappte sofort. Vorrat an privaten Videos: 2 (Folgen 18 und 19). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. Der Kanal zeigt ein neues Video erst nach einigen Minuten an, die Video-ID steht sofort im Ergebnis des Workflow-Laufs.",
-    "TECHNIK (30.12., Folge 19): Die Sprachausgabe hängte wieder zweimal Gemurmel an (k1, k9, abgeschnitten). „Der Fisch“ und „Dein Fisch“ am Satzanfang wurden verschluckt, „übrigens“ unverständlich: umformulieren.",
-    "AUSWERTUNG (31.12., 02:45, Hinweise): Aufrufe steigen bei allen Folgen vom 28. und 29.12. weiter: Entschuldigung 1566, Trampeln 1311, Parkplatz 1151, Museum 2751. Entschuldigung wird im Schnitt zu 101 % gesehen (713 Aufrufe ausgewertet, bester Wert bisher), Parkplatz 75 %, Trampeln 77 %. Alle Tüten (Tierdoku) nach 10 Stunden 314 Aufrufe, Wiedergabedauer liegt noch nicht vor. Vorrat an privaten Videos vor Folge 20: 1.",
-    "TECHNIK (31.12., Folge 20): Hugging Face drosselte den Modell-Download mit 429 und nannte 126 s Wartezeit, nach rund 6 Minuten klappte es. Wieder Gemurmel nach kurzen Sätzen (k4, k6), von Hand abgeschnitten. Papier-Optik ist wiederverwendbar und rendert so schnell wie die Klötzchen."
-  ],
-  "andere_videos": [
-    {
-      "titel": "Die Oma die nie aufgibt v2",
-      "youtube_id": "Hmah6AVEkoY",
-      "datum": "2026-12-22",
-      "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
-      "zahlen": {
-        "stand": "2026-12-31 02:45",
-        "aufrufe": 3857,
-        "likes": 13,
-        "wiedergabedauer_s": 25,
-        "wiedergabe_prozent": 82.51,
-        "dauer_aus_aufrufen": 3854,
-        "nicht_weggewischt": 0.518
-      },
-      "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
-      "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
-    }
-  ]
+ "folgen": [
+  {
+   "nr": 1,
+   "titel": "Der rote Knopf",
+   "datum": "2026-12-22",
+   "idee": "Kubi drückt den verbotenen Knopf, fällt in den Keller und muss selbst das Schild malen. Endlosschleife.",
+   "orte": [
+    "Knopfraum",
+    "Schilderkeller"
+   ],
+   "laenge_s": 27.5,
+   "einstieg": "Riesiger Knopf und Schild sofort im Bild",
+   "youtube_id": "oPqhgAr70oA",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1929,
+    "likes": 16,
+    "wiedergabedauer_s": 21,
+    "wiedergabe_prozent": 79.44,
+    "dauer_aus_aufrufen": 1929,
+    "nicht_weggewischt": 0.494
+   },
+   "youtube_id_neue_stimmen": "GUXGFgRU1Sk",
+   "hinweis": "Stand 23.12. 22:20: Beide Fassungen sind öffentlich (oPqhgAr70oA alte Stimmen, GUXGFgRU1Sk neue Stimmen, von Louis um 22:00 veröffentlicht). Louis wurde geraten, die Fassung mit neuen Stimmen wieder auf privat zu stellen.",
+   "zahlen_neue_stimmen": {
+    "stand": "2026-12-27 05:45",
+    "aufrufe": 4,
+    "likes": 0,
+    "wiedergabedauer_s": 9,
+    "wiedergabe_prozent": 32.91
+   }
+  },
+  {
+   "nr": 2,
+   "titel": "Mein Spiegelbild ist weg",
+   "datum": "2026-12-23",
+   "idee": "Kubi findet sein Spiegelbild nicht. Auf dem Glas steht „Du kommst zu spät“. Wendung: Er selbst ist das Spiegelbild und kommt beim Nachmachen immer zu spät. Licht aus, alles vergessen, Endlosschleife.",
+   "orte": [
+    "Bad",
+    "Bad im Spiegel"
+   ],
+   "laenge_s": 27.2,
+   "einstieg": "Panik vor leerem Spiegel, erster Satz nennt das Rätsel",
+   "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
+   "youtube_id": "YhQqaHffj-Y",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1487,
+    "likes": 18,
+    "wiedergabedauer_s": 17,
+    "wiedergabe_prozent": 61.73,
+    "dauer_aus_aufrufen": 1487,
+    "nicht_weggewischt": 0.58
+   },
+   "hinweis": "Auf Wunsch von Louis am 23.12.2026 um 22:28 öffentlich gestellt. Das gilt nur für diese Folge, neue Folgen bleiben privat."
+  },
+  {
+   "nr": 3,
+   "titel": "Mein Navi lügt",
+   "datum": "2026-12-24",
+   "idee": "Kubi will zum Strand und macht aus Trotz immer das Gegenteil von dem, was sein Navi sagt. Das Navi sagt aber die ganze Zeit die Wahrheit: Am Funkgerät sitzt der alte Kubi, sein Zahnarzt, und lotst ihn so in die Praxis. Im Stuhl klappt derselbe Trick noch einmal („Dann lass ihn zu.“ „Niemals!“).",
+   "orte": [
+    "Straße (Wiese, Schnee)",
+    "Zahnarztpraxis"
+   ],
+   "laenge_s": 31.0,
+   "einstieg": "Schleudernde Autofahrt, erster Satz nennt die ganze Lage",
+   "wendung": "Überlistet durch umgekehrte Psychologie, keine Endlosschleife",
+   "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
+   "youtube_id": "d_cDP6_mzSQ",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1280,
+    "likes": 6,
+    "wiedergabedauer_s": 28,
+    "wiedergabe_prozent": 88.79,
+    "dauer_aus_aufrufen": 1284,
+    "nicht_weggewischt": 0.44
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
+  },
+  {
+   "nr": 4,
+   "titel": "In meinem Kühlschrank wohnt jemand",
+   "datum": "2026-12-24",
+   "idee": "Eine Hand klaut Kubi jede Nacht den Pudding aus dem Kühlschrank. Er stellt eine Falle und entdeckt hinten eine zweite Tür: Der Kühlschrank steckt in der Wand und gehört dem Nachbarn (alter Kubi), der auch alles einkauft. Kubi ist also selbst der Dieb. Er isst den Pudding trotzdem, aber es ist Senf.",
+   "orte": [
+    "Kubis Küche",
+    "Küche des Nachbarn"
+   ],
+   "laenge_s": 32.3,
+   "einstieg": "Tauziehen mit einer Hand im Kühlschrank ab Bild 1, erster Satz nennt das Rätsel",
+   "wendung": "Der Bestohlene ist der Dieb, danach Gegenfalle (Senf), keine Endlosschleife",
+   "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
+   "youtube_id": "USGWS1EoxAo",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1200,
+    "likes": 10,
+    "wiedergabedauer_s": 23,
+    "wiedergabe_prozent": 70.86,
+    "dauer_aus_aufrufen": 1200,
+    "nicht_weggewischt": 0.464
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
+  },
+  {
+   "nr": 5,
+   "titel": "Ich stecke im Aufzug fest",
+   "datum": "2026-12-25",
+   "idee": "Kubi hämmert seit drei Stunden gegen die Aufzugtür, während hinter ihm die echte Tür ständig aufgeht. Der alte Kubi sagt es ihm, Kubi hält die offene Tür für eine Fata Morgana. Mit dem Pömpel reißt er die falsche Tür ab: dahinter nur eine Wand und die Kabel. Jetzt stecken sie wirklich fest, und Kubi hat recht behalten. Der Alte isst den letzten Keks.",
+   "orte": [
+    "Aufzugkabine (Flur und Dachterrasse nur durch die Tür zu sehen)"
+   ],
+   "laenge_s": 32.6,
+   "einstieg": "Kubi hämmert gegen die Kamera, erster Satz nennt die ganze Lage",
+   "wendung": "Selbst verschuldete Prophezeiung: Der Fehlalarm wird durch die Rettung wahr. Zuschauer weiß früh mehr als Kubi. Keine Endlosschleife",
+   "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
+   "youtube_id": "bK-eVjzIHqc",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 9,
+    "likes": 0,
+    "wiedergabedauer_s": 33,
+    "wiedergabe_prozent": 101.26,
+    "dauer_aus_aufrufen": 9,
+    "nicht_weggewischt": 0.222
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
+  },
+  {
+   "nr": 6,
+   "titel": "An meiner Angel hängt etwas Riesiges",
+   "datum": "2026-12-25",
+   "idee": "Wettangeln: Kubi hat etwas Riesiges am Haken, der alte Kubi hilft nur gegen den Pokal. Gemeinsam ziehen sie, aber es ist der Stöpsel des Sees. Strudel, der See läuft leer, der echte Riesenfisch und der Pokal verschwinden im Abfluss. Kubi geht zu Hause baden: In seiner Wanne sitzt der Fisch („Hier ist besetzt!“), der Pokal steht auf dem Regal.",
+   "orte": [
+    "See (über Wasser, unter Wasser, leer)",
+    "Badezimmer"
+   ],
+   "laenge_s": 34.5,
+   "einstieg": "Gebogene Angel, kippendes Boot und Panik ab Bild 1, erster Satz wirft die Frage auf",
+   "wendung": "Der Fang ist etwas ganz anderes (Größenwitz), danach kommt der Abfluss am anderen Ende wieder heraus. Keine Endlosschleife, kein Rollentausch",
+   "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
+   "youtube_id": "8RbvYwE4ps4",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1189,
+    "likes": 11,
+    "wiedergabedauer_s": 23,
+    "wiedergabe_prozent": 67.17,
+    "dauer_aus_aufrufen": 1184,
+    "nicht_weggewischt": 0.391
+   },
+   "hinweis": "Am 25.12.2026 gegen 15:35 auf Wunsch von Louis im Chat direkt über die Zapier-Aktion „Upload Video“ privat hochgeladen, weil der Drive-Workflow nachts gescheitert war. Den gescheiterten Workflow-Lauf NICHT wiederholen, sonst ist die Folge doppelt auf dem Kanal. Stand 26.12.2026 02:45: öffentlich."
+  },
+  {
+   "nr": 7,
+   "titel": "Übermüdet zum Vorstellungsgespräch",
+   "datum": "2026-12-25",
+   "idee": "Erzählervideo in Du-Form nach einem Stilvorbild von Louis: Kubi hat drei Tage nicht geschlafen und hält den Friseur für sein Vorstellungsgespräch (Umhang = Dienstkleidung, Stufen, „Was soll weg?“, Haare = Bürohund, Spiegel = Foto vom Chef). Danach schläft er im echten Gespräch im Stehen ein und wird Matratzentester.",
+   "orte": [
+    "Friseursalon",
+    "Büro der Traum GmbH"
+   ],
+   "laenge_s": 67.5,
+   "einstieg": "Übermüdetes Gesicht groß, erster Satz nennt die Lage",
+   "wendung": "Der ganze Ort war ein anderer, danach macht ausgerechnet die Müdigkeit den Job klar",
+   "technik": "Neuer Look engine/knete.js (weiche Knetfiguren, unscharfer Hintergrund), Wort-Untertitel und Schnitte aus werkzeuge/zeitplan_wort.py, 40 Schnitte. Aufnahmen: Pausen gekürzt, 9 % schneller",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 8 weitermachen.",
+   "hessische_fassung": {
+    "ordner": "folgen/007b-uebermuedet-hessisch",
+    "titel": "Übermüdet zum Vorstellungsgespräch (Hessisch)",
+    "laenge_s": 67.1,
+    "hinweis": "Von Louis bestellt und als Datei geschickt, nicht hochgeladen. Nur EINE der beiden Fassungen veröffentlichen, eine zweite Fassung bekam bei Folge 1 kaum Aufrufe."
+   }
+  },
+  {
+   "nr": 8,
+   "titel": "Ich habe im Museum etwas zerbrochen",
+   "datum": "2026-12-26",
+   "idee": "Kubi zerbricht die teuerste Statue der Welt, stäubt sich weiß ein und stellt sich selbst auf den Sockel. Der alte Kubi (Wärter) wedelt ihn ab, Kubi niest, „Gesundheit.“ „Danke!“ Nachts fragt die Nachbarstatue: „Und was hast du zerbrochen?“ Alle Statuen sind Besucher, die etwas kaputt gemacht haben. Kubi will gehen, der Wärter zeigt die Rechnung über drei Millionen, Kubi steht wieder auf dem Sockel. Schild: DER STURKOPF.",
+   "orte": [
+    "Museumssaal (Tag und Nacht)"
+   ],
+   "laenge_s": 32.9,
+   "einstieg": "Statue kippt ab Bild 1, erster Satz nennt die ganze Lage",
+   "wendung": "Enthüllung über den ganzen Ort: Keine Statue ist echt. Danach Rechnung als Schlusspointe, keine Endlosschleife",
+   "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
+   "youtube_id": "UbIHTofWALU",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 2751,
+    "likes": 16,
+    "wiedergabedauer_s": 29,
+    "wiedergabe_prozent": 88.07,
+    "dauer_aus_aufrufen": 2485,
+    "nicht_weggewischt": 0.47
+   },
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen und öffentlich gestellt. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal."
+  },
+  {
+   "nr": 9,
+   "titel": "Jede Nacht trampelt jemand über mir",
+   "datum": "2026-12-26",
+   "idee": "Kubi kann nicht schlafen, weil jede Nacht jemand über ihm trampelt. Der alte Kubi eine Etage höher war es nicht, es kommt vom Dach: Dort springen Schafe über einen Zaun, weil unten einer Schafe zählt, nämlich Kubi selbst („Bei dem Lärm kann ja keiner schlafen!“). Er verspricht: keine Schafe mehr. Dann zählt er Elefanten.",
+   "orte": [
+    "Haus im Querschnitt (zwei Schlafzimmer)",
+    "Dach bei Nacht"
+   ],
+   "einstieg": "Kubi wird im Bett durchgeschüttelt, erster Satz nennt die ganze Lage",
+   "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
+   "youtube_id": "N9Ftk79XP_U",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1311,
+    "likes": 11,
+    "wiedergabedauer_s": 27,
+    "wiedergabe_prozent": 76.53,
+    "dauer_aus_aufrufen": 1191,
+    "nicht_weggewischt": 0.51
+   },
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
+   "laenge_s": 35.1,
+   "technik": "Haus im Querschnitt mit zwei Etagen und Dach (Fassaden ausblendbar, Decke in drei Teilen zum Einstürzen), Schafe mit Nummern und Sprungkurve, Elefanten, Rumms-Zeiten steuern Lampe, Krümel und Ton. Sprechpausen gekürzt"
+  },
+  {
+   "nr": 10,
+   "titel": "Der klaut mir meinen Parkplatz",
+   "datum": "2026-12-27",
+   "idee": "Kubi und der alte Kubi streiten um einen Parkplatz und belagern ihn mit Klappstuhl, Sofa und Zelt, tagelang bis in den Winter. Dann fragt der Alte, wo Kubis Auto steht: Beide haben gar keins. Danach werden sie samt Sofa abgeschleppt („Wir parken hier!“ „Ja. Aber falsch.“), und eine Taube besetzt den Platz.",
+   "orte": [
+    "Parkplatz am Straßenrand (Sommer, Herbst, Winter)"
+   ],
+   "einstieg": "Kubi hängt waagerecht am Schild, der Alte zieht an seinen Beinen, erster Satz nennt den Konflikt",
+   "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
+   "youtube_id": "ivVgWCGIGis",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1151,
+    "likes": 16,
+    "wiedergabedauer_s": 22,
+    "wiedergabe_prozent": 75.0,
+    "dauer_aus_aufrufen": 502,
+    "nicht_weggewischt": 0.394
+   },
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich.",
+   "laenge_s": 29.9,
+   "technik": "Belagerung in drei Jahreszeiten (zeit() schaltet Himmel, Licht, Laub, Schnee), Autos, Zelt, Abschleppwagen, Sofa als Pendel am Haken (haengen()), Taube. Sprechpausen gekürzt, 5 % schneller. Zwischen Sekunde 3 und 9 nur kurze Pausen mit lautem Aufprall"
+  },
+  {
+   "nr": 11,
+   "titel": "Der Mähroboter von nebenan",
+   "datum": "2026-12-27",
+   "idee": "Erzählervideo in Ich-Form nach einem Stilvorbild von Louis (Bildschirmaufnahme): Der alte Kubi will Mittagsruhe, trägt den Pullover, an dem Hilde drei Winter gestrickt hat. Kubis Mähroboter Günther kann nicht wenden, bricht durch die Hecke, frisst Zeitung und Pantoffel, erwischt einen Faden und ribbelt den Pullover auf. Eine Runde um den Baum, zwei um den Zwerg, sieben um den Alten. Hilde: „Der sitzt ja besser als vorher!“ Anfang und Schluss sind dasselbe Bild.",
+   "orte": [
+    "Garten des Alten",
+    "Kubis Garten",
+    "Hildes Stube"
+   ],
+   "laenge_s": 49.9,
+   "einstieg": "Vorgriff auf das Schlussbild (eingewickelt, Blätter im Bart), Dauerspruch „Schon wieder der Junge von nebenan!“",
+   "wendung": "Kettenreaktion, danach Lob von Hilde für den Kokon. Endlosschleife über das gleiche Anfangs- und Schlussbild",
+   "technik": "engine/knete.js, Rasen und Laub als InstancedMesh, Günther mit Augen, Faden als Kurve, Ärmel ribbelt sich auf (arm(...,rest)), kleid('pulli'|'hemd'|'wolle'), Einblendungen als 2D (wort, plakette, zahl, kreispfeil), eigene Polka in F mit 123 bpm in ton.py. Rendern dauert rund 30 Minuten",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Von Louis im Chat bestellt und ihm als Datei geschickt. NICHT in Drive und NICHT auf YouTube, solange Louis es nicht sagt. Nächtliche Läufe: nicht anfassen, mit Nr. 12 weitermachen."
+  },
+  {
+   "nr": 12,
+   "titel": "Ich entschuldige mich niemals",
+   "datum": "2026-12-27",
+   "idee": "Kubi hängt am Seil über dem Abgrund. Der alte Kubi zieht ihn nur hoch, wenn er sich für das gegessene Käsebrot entschuldigt. Kubi war es nicht, es war die Ziege, und die frisst jetzt auch noch das Seil. Es reißt, doch der Boden ist direkt unter ihm. Kubi jubelt, der Nebel verzieht sich: Er steht auf einem winzigen Vorsprung. „Entschuldigung?“ „Geht doch. Wo ist eigentlich das Seil?“",
+   "orte": [
+    "Felswand im Nebel"
+   ],
+   "einstieg": "Kubi zappelt am Seil über dem Abgrund, erster Satz „Hilfe! Zieh mich hoch!“, zweiter Satz nennt die Bedingung",
+   "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
+   "youtube_id": "qZZSCO5i4Eo",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 1566,
+    "likes": 18,
+    "wiedergabedauer_s": 32,
+    "wiedergabe_prozent": 100.91,
+    "dauer_aus_aufrufen": 713,
+    "nicht_weggewischt": 0.407
+   },
+   "laenge_s": 31.6,
+   "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
+   "hinweis": "Am 27.12.2026 gegen 15:37 im Auftrag von Louis direkt hochgeladen, privat. Der Workflow um 16:45 Uhr veröffentlicht die älteste zuerst. Gescheiterten Drive-Workflow-Lauf NICHT wiederholen, sonst ist sie doppelt auf dem Kanal. Stand 29.12.2026 02:43: öffentlich."
+  },
+  {
+   "nr": 13,
+   "titel": "Das Flugzeug fliegt ohne mich",
+   "datum": "2026-12-28",
+   "idee": "Kubi rennt einem startenden Flugzeug hinterher. Der alte Kubi (Steward) lässt ihn ohne Ticket nicht hinein, sogar das Huhn hat eins. Kubi fliegt auf der Tragfläche mit und klopft ans Fenster. Warum er unbedingt mit muss? Er ist der Pilot. Jetzt fliegt keiner. Der Alte wirft ihm Tickets hinterher, Kubi verlangt einen Fensterplatz und bleibt dann stur darauf sitzen. Am Steuer sitzt das Huhn.",
+   "orte": [
+    "Startbahn",
+    "Flugzeug (Tragfläche, Kabine, Cockpit)"
+   ],
+   "einstieg": "Kubi rennt neben dem rollenden Flugzeug, erster Satz nennt die ganze Lage",
+   "wendung": "Der Grund kommt spät und macht alles schlimmer (der Ausgesperrte ist der Pilot). Danach Sturheit mit den eigenen Regeln des Alten, das früh gezeigte Huhn als Schlussbild. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Fertig, liegt seit 28.12.2026 03:08 in Drive (Datei-ID 1lhHtlWoz9GXXDSFS6bdgfZQbcAAB2tI_). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 03:25). Nächtliche Läufe: nicht neu bauen, mit Nr. 14 weitermachen.",
+   "laenge_s": 32.6,
+   "technik": "Flugzeug Q mit begehbarer Tuer und Tragflaeche (neigt sich als Ganzes), Boden/Wolken ziehen vorbei (welt()), Kabine C mit Fenster und Rollo, Cockpit D, Huhn H mit Ticket und Pilotenmuetze, wehender Schal, fliegende Tickets. Sprechpausen gekuerzt, 5 % schneller, zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
+  },
+  {
+   "nr": 14,
+   "titel": "Der Geist kriegt mich hier nicht raus",
+   "datum": "2026-12-28",
+   "idee": "Ein Geist (alter Kubi) will Kubi aus dem Haus ekeln. Kubi findet alles praktisch: Unter schwebenden Möbeln kann man saugen, ohne Kopf taugt der Geist als Lampe. Erst als der Geist sich eine Krawatte umbindet („Guten Abend. Finanzamt.“), flieht Kubi durch die Wand. Dann klingelt das echte Finanzamt: dreihundert Jahre keine Steuern. Der Geist flieht auch. Draußen im Busch: „Hast du etwa Angst?“ „Nein! Vor gar nichts!“",
+   "orte": [
+    "Wohnzimmer im alten Haus",
+    "Garten bei Nacht"
+   ],
+   "einstieg": "Kubi klammert sich an ein fliegendes Sofa, erster Satz nennt den ganzen Konflikt",
+   "wendung": "Die eigene Waffe trifft den Geist selbst, danach antwortet er mit Kubis Satz. Keine Endlosschleife, kein Rollentausch",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Fertig, liegt seit 28.12.2026 früh in Drive (Datei-ID 1E0lzjALgEtHc1M6CRBCOmQl1HHUoliGz). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:20). Nächtliche Läufe: nicht neu bauen, mit Nr. 15 weitermachen.",
+   "laenge_s": 34.9,
+   "technik": "Geist = alter Kubi umgefaerbt (farben()) mit Schweif statt Beinen, Lichtschein und Punktlicht; Kopf abnehmbar (neck.position); schwebende Moebel (flug()); Umriss-Loecher in der Wand als Canvas (loch()); abrollende Rechnung (papier()); Hut, Schlips, Koffer; neue Option brauen in face(). Zwischen Sekunde 3 und 9 Schlagabtausch ohne Pause ueber 0,5 s"
+  },
+  {
+   "nr": 15,
+   "titel": "Ich habe doch nur eine Zitrone",
+   "datum": "2026-12-29",
+   "idee": "Kubi will mit einer einzigen Zitrone vor, der alte Kubi hat dreihundert Sachen und legt jede Erbse einzeln aufs Band. Kubi fährt auf dem Band mit und wird für 99 Cent gescannt. Nach drei Stunden merkt der Alte, dass er die Zitrone vergessen hat, und es gibt keine mehr. Kubi tauscht seine Zitrone gegen den ersten Platz, ist Erster und hat nichts mehr zu kaufen. Dann macht die Kasse zu.",
+   "orte": [
+    "Supermarktkasse"
+   ],
+   "einstieg": "Kubi klettert mit der Zitrone über den riesigen Einkaufswagen, erster Satz nennt Wunsch und Hindernis",
+   "wendung": "Kubi verkauft aus Sturheit genau das, wofür er anstand. „Zitronen sind aus“ kehrt als Pointe zurück. Keine Endlosschleife, kein Rollentausch",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Fertig, liegt seit 29.12.2026 03:10 in Drive (Datei-ID 1SokU2KSCHXXC4LsTZP6xiSJo2Nf2uHNE). Der YouTube-Upload durch den Workflow scheiterte an „throttled“ (429), sie ist also NOCH NICHT auf YouTube (Stand 03:16). Nächtliche Läufe: nicht neu bauen, mit Nr. 16 weitermachen.",
+   "laenge_s": 35.0,
+   "technik": "Laden L mit Regalen als InstancedMesh, laufendes Band (band0, erbsen), Waren-Baukasten ware(i) und stapel(), Zitrone wandert mit halten()/frei() von Hand zu Hand, Kassenanzeige und Kassenschild als Canvas, Preisschild und Bart an Kubi, Licht aus am Ende. Dritte Stimme „c“ (Kubi-Stimme, Tonhöhe 1.12), Durchsage durch Lautsprecherfilter. Sprachmodell wurde bei 8 GB nach rund 8 Zeilen wegen Speicher beendet: Zeilen in Gruppen zu 3 sprechen"
+  },
+  {
+   "nr": 16,
+   "titel": "2 plus 2 ist 5",
+   "datum": "2026-12-29",
+   "idee": "Quizshow: Kubi besteht darauf, dass zwei plus zwei fünf ist, und verlangt den Gewinn. Weder Falltür noch Äpfel noch Telefonjoker (es klingelt beim Quizmaster: „Es ist vier!“ „Falsch verbunden.“) bringen ihn ab. Nach drei Tagen gibt der alte Kubi nach und bringt den Gewinn: zwei Koffer und noch zwei. Kubi zählt: „Da fehlt einer! Das sind nur vier!“ „Falsch!“ Falltür. Den fünften Koffer behält der Alte.",
+   "orte": [
+    "Fernsehstudio"
+   ],
+   "einstieg": "Kubi hämmert auf den Buzzer, erster Satz ist die falsche Antwort samt Forderung",
+   "wendung": "Mit der eigenen Behauptung geschlagen: Er bekommt recht und zahlt dafür. Danach versteckter fünfter Koffer. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "Fertig, liegt seit 29.12.2026 06:08 in Drive (Datei-ID 1pdL8gzTMtWCLaoDiYyAUx9WYpVTf-oIT). Der YouTube-Upload durch den Workflow scheiterte an „throttled“, sie ist also NOCH NICHT auf YouTube (Stand 06:15). Nächtliche Läufe: nicht neu bauen, mit Nr. 17 weitermachen.",
+   "laenge_s": 35.0,
+   "technik": "Quizstudio mit Leinwand als Canvas (wand(), folgt der Kamera ueber LW.position.x), Publikum als Instanzen mit Stimmungen (publikum(t,'jubel'|'schreck'|'schlaf')), Falltuer mit echtem Loch im Boden (klappe()), Spagat (spagat()), Aepfel, Telefone, Koffer. Ton: Buzzer, Raunen, Klatschen. Zwischen Sekunde 3 und 9 Schlagabtausch, Pausen unter 0,2 s, 9 % schneller"
+  },
+  {
+   "nr": 17,
+   "titel": "Ich bleibe bei Wespen ganz ruhig",
+   "datum": "2026-12-29",
+   "form": "Erzähler lügt",
+   "kamera": "Überwachungskamera, viele Blickwinkel",
+   "look": "Knetfiguren",
+   "idee": "Kubi erzählt ruhig, wie gelassen er mit einer Wespe umging, die Küchenkamera zeigt das Chaos. Er sitzt bei der Versicherung, die das Video hat („Das ist mein Zwillingsbruder.“). Die Wespe landet auf dem Sachbearbeiter, Kubi hebt die Pfanne, danach ist das Büro ein Trümmerhaufen.",
+   "orte": [
+    "Küche",
+    "Haus von außen",
+    "Versicherungsbüro"
+   ],
+   "einstieg": "Kubi rennt schreiend im Kreis, während er erzählt, er bleibe ganz ruhig",
+   "wendung": "Die Bilder sind das Beweisvideo der Versicherung, danach wiederholt sich das Chaos live",
+   "youtube_id": "",
+   "zahlen": {},
+   "hinweis": "ANGEHALTEN am 29.12.2026: Probefolge aus dem Chat mit Louis, bisher nur das Drehbuch (folge.json). Nächtliche Läufe: nicht anfassen und nicht fertigstellen, mit Nr. 18 weitermachen."
+  },
+  {
+   "nr": 18,
+   "titel": "Alle Tüten auf einmal",
+   "datum": "2026-12-30",
+   "form": "Tierdoku",
+   "kamera": "Verfolgung, läuft mit (Teleobjektiv, Blätter im Vordergrund)",
+   "look": "Farbstich: alter Naturfilm mit Filmkorn",
+   "idee": "Naturfilm: Ein Sprecher beschreibt Kubi wie ein wildes Tier. Der Sturkopf trägt vierzehn Tüten auf einmal in den fünften Stock, denn er geht niemals zweimal. Er steckt in der Haustür fest, droht einer hilfsbereiten Nachbarin wie eine Kobra, läuft am freien Aufzug vorbei und verliert eine Orange. Oben fehlt der Schlüssel, der liegt im Auto. Statt zweimal zu gehen, nimmt er alle Tüten wieder mit und steckt unten wieder in der Tür.",
+   "orte": [
+    "Straße vor dem Haus",
+    "Treppenhaus"
+   ],
+   "einstieg": "Kubi rennt mit vierzehn Tüten vom Auto weg, der Sprecher nennt Ziel und Sturheit im ersten Satz",
+   "wendung": "Der Sturkopf findet einen noch dümmeren Ausweg, um recht zu behalten. Der Kreis schließt sich in der Haustür",
+   "youtube_id": "T8TVOwkCSUQ",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 314,
+    "likes": 4
+   },
+   "hinweis": "Seit 30.12.2026 16:45 öffentlich (03:29 privat hochgeladen), vom Drive-Workflow hochgeladen (Drive-Datei 1_Xi125s2bSDrjQPvaMAke_fqMMB0G5o8). Nicht noch einmal hochladen.",
+   "laenge_s": 32.2,
+   "technik": "Filmlook in nach() (Farbstich, Korn, Vignette, Kratzer, unscharfe Blaetter, Fernglas), 14 Tueten als Gruppe BG mit Anordnungen TRAG, KOBRA, BODEN, SCHLITTEN, STAU, HINTEN; Haustuer von innen und aussen, Treppe mit Absatz und Aufzug; Nachbarin N = umgefaerbter Kubi. drehbuch.py berechnet Schnitte aus den Aufnahmen. Sprecher: Stimme o, tonhoehe 0.93, gefuehl 0.35"
+  },
+  {
+   "nr": 19,
+   "titel": "Ich sollte nur die Blumen gießen",
+   "datum": "2026-12-30",
+   "form": "Sprachnachrichten",
+   "kamera": "Eine Einstellung ohne Schnitt, fährt durch das Haus im Querschnitt",
+   "look": "Klötzchen, Licht wandert von Morgen bis Nacht",
+   "idee": "Kubi soll nur die Blumen vom alten Kubi gießen und setzt die Wohnung unter Wasser. In Sprachnachrichten redet er alles schön, während das Wasser bis unter die Decke steigt: Wasserhahn abgerissen, kein Klempner, der Goldfisch ist sehr nett. Der Alte antwortet: „Ich habe gar keinen Goldfisch. Du hast einen Goldfisch.“ Kubi steht in seiner eigenen Wohnung. Die Kamera fährt durch die Wand zum trockenen Alten: „Und wer gießt jetzt meine Blumen?“ „Ich komme sofort rüber!“ Die Wand bricht, das Wasser kommt mit.",
+   "orte": [
+    "Kubis Wohnung",
+    "Wohnung des alten Kubi nebenan"
+   ],
+   "einstieg": "Kubi watet mit Gießkanne durch die überflutete Wohnung, erster Satz: „Keine Panik! Deine Wohnung steht nur ein bisschen unter Wasser.“",
+   "wendung": "Verwechslung: Der Schaden trifft ihn selbst (sein Porträt hängt die ganze Zeit an der Wand). Danach wird der erste Satz doch noch wahr, deshalb passt der Schluss zum Anfang",
+   "youtube_id": "qxPetfJGJwo",
+   "zahlen": {},
+   "hinweis": "Seit 30.12.2026 06:12 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1Gdku0yzfIkSGIbxBH1BL3C1eg0OVpThB). Nicht noch einmal hochladen.",
+   "laenge_s": 28.5,
+   "technik": "Eine Kamerafahrt ohne Schnitt (Liste w in pose()), Szenen sind nur Abschnitte zum Rendern. Haus im Querschnitt, Wasser als ein Netz mit Oberfläche, Vorderseite und Schaumkante (pegel(x), welle()), Tropfen als InstancedMesh (strahl, platsch), Trennwand aus 40 Klötzen bricht, Tageszeit über zeit/stufe, Sprachnachrichten-Blase in nach(). Musik wird mit dem Pegel dumpfer. drehbuch.py berechnet Zeiten aus den Aufnahmen."
+  },
+  {
+   "nr": 20,
+   "titel": "Ich habe Sonne vorhergesagt",
+   "datum": "2026-12-31",
+   "form": "Nachrichtensendung",
+   "kamera": "Wackelige Reporterkamera (Live-Schalte), einmal weit von oben",
+   "look": "Papier-Optik (engine/papier.js)",
+   "idee": "Kubi hat Sonne vorhergesagt und bleibt dabei, obwohl er waagerecht an der Laterne im Sturm hängt. Eine Kuh fliegt vorbei („Das ist ein Vogel!“), dann ein Haus („Ein großer Vogel!“). Die Laterne reißt aus, plötzlich ist Ruhe und Sonne: „Ich hatte recht!“ Es ist nur das Auge vom Sturm. „Ich habe nie gesagt, wie lange!“ Danach kracht er samt Kuh durch die Studiodecke: „Morgen scheint die Sonne!“ Das Studio fliegt weg, der alte Kubi hängt waagerecht am Tischmikrofon: „Und jetzt zum Sport.“",
+   "orte": [
+    "Straße im Sturm",
+    "Nachrichtenstudio",
+    "Wiese im Auge des Sturms"
+   ],
+   "laenge_s": 32.3,
+   "einstieg": "Kubi hängt waagerecht an der Laterne im Sturm, erster Satz ist die offensichtlich falsche Behauptung",
+   "wendung": "Der Sturkopf bekommt kurz recht (Auge des Sturms), die Kamera zeigt von oben die Wahrheit. Danach trifft der Sturm den Sprecher. Keine Endlosschleife, Kubi gibt nicht nach",
+   "youtube_id": "C32yFKDyHaw",
+   "zahlen": {},
+   "technik": "engine/papier.js: Scherenschnitt mit echten Schatten zwischen den Lagen, makePapierKubi(alt) mit face(), wind(t,w), reset(). haengt() hängt eine Figur an einen Punkt, sturm() Regen und Laub, ringform() gerissene Ringe für den Wirbel, Einblendungen (LIVE, Wetterkarte) in nach(). drehbuch.py berechnet Schnitte. Rendern 5 Minuten.",
+   "hinweis": "Seit 31.12.2026 03:07 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1iRc7hQkkGeCdna6oxRys_R3gQ6nt1n9g). Nicht noch einmal hochladen."
+  }
+ ],
+ "ideen": [
+  "Waschsalon: Kubis Lieblingssocke steckt in der Maschine des Alten, keiner öffnet die Tür",
+  "Campingplatz: Kubi baut sein Zelt stur ohne Anleitung auf",
+  "Fundbüro: Kubi soll beweisen, dass der Regenschirm ihm gehört",
+  "Paketbote gibt das Paket nur gegen Ausweis heraus, aber der neue Ausweis steckt im Paket (Abstand zum Flugzeug halten, dort fehlt das Ticket)"
+ ],
+ "erkenntnisse": [
+  "VERMUTUNG (nur 2 Videos, 1 Tag): Der Einstieg mit laufender Handlung und einem Satz, der eine Frage aufwirft (Oma), holt mehr Aufrufe als ein ruhiger Einstieg (Knopf: Kubi kommt zur Tür herein). Wiedergabedauer lag am 23.12. noch nicht vor, beim nächsten Lauf nachholen.",
+  "VERMUTUNG (4 Videos, 24.12.): Folge 2 mit Panik-Einstieg kam in rund 4 Stunden auf 928 Aufrufe. Wiedergabedauer lieferte der Bericht „video_top“ am 24.12. noch nicht (leer). Beim Bericht das Feld channel mit der Kanal-ID angeben. Eine zweite Fassung derselben Folge bekommt kaum Aufrufe (GUXGFgRU1Sk: 4).",
+  "VERMUTUNG (24.12., 05:45): Folge 2 stieg zwischen 02:45 und 05:45 von 928 auf 1047, Folge 1 nur von 1547 auf 1561. Der Bericht „video_top“ war weiter leer.",
+  "VERMUTUNG (25.12., erst 2 Videos mit Wiedergabedauer): „Der rote Knopf“ wird im Schnitt zu 76,8 % gesehen (20 s), die Oma zu 70,8 % (21 s). Der ruhige Einstieg hält also nicht schlechter, bringt aber weniger Aufrufe. Folge 2 blieb nach dem ersten Tag bei rund 1050 stehen, Folge 1 (1561 auf 1875) und Oma (3010 auf 3551) wachsen weiter. Der Bericht „video_top“ klappt jetzt.",
+  "UPLOAD (25.12.): Alle 5 nächtlichen Workflow-Uploads (03:00 bis 06:15) scheiterten an „throttled“/429, 4 direkte Uploads gegen 15:35 klappten sofort. Das passt zur Vermutung mit dem Tageslimit (Zurücksetzung 9 Uhr deutscher Zeit), beweist sie aber nicht, weil auch der Weg ein anderer war.",
+  "VERMUTUNG (26.12., Wiedergabedauer erst für 3 Videos): Oma 82,6 % und Knopf 80,0 % werden fast zu Ende gesehen, das Spiegelbild nur zu 56,5 % (15 von 27 s). Mögliche Gründe: schwerer zu verstehendes Rätsel, wenig Ortswechsel. Einfache, sofort verständliche Lage bevorzugen. Navi (1253) und Kühlschrank (1062) kamen in rund 12 Stunden über 1000 Aufrufe.",
+  "UPLOAD (26.12., 03:15): Auch der sechste nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos: 0, alle bisherigen sind öffentlich.",
+  "UPLOAD (26.12., 06:20): Auch der siebte nächtliche Workflow-Upload scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8 und 9 liegen nur in Drive. Drive macht aus „ü“ im Dateinamen ein „u“: nach dem Ablegen sofort umbenennen, der Name wird zum Titel.",
+  "AUSWERTUNG (27.12.): steht in CLAUDE.md unter „Was bei den Zuschauern ankommt“. UPLOAD: Auch direkte Uploads scheiterten um 01:24 und 01:26 an 429. Es liegt also an der Tageszeit, nicht am Workflow.",
+  "UPLOAD (27.12., 03:09): Auch der achte nächtliche Workflow-Upload (Folge 10) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9 und 10 liegen nur in Drive.",
+  "UPLOAD (27.12., 06:11): Auch der neunte nächtliche Workflow-Upload (Folge 12) scheiterte an „throttled“. Vorrat an privaten Videos weiter 0, Folgen 8, 9, 10 und 12 liegen nur in Drive.",
+  "UPLOAD (27.12., 09:23): Auch um 09:13 und 09:23 scheiterte der direkte Upload an „throttled“. Die Vermutung, dass ab 9 Uhr alles geht, ist damit widerlegt. Geklappt haben Uploads bisher nur zwischen 15:33 und 23:39 Uhr. Nächster Versuch am 27.12. um 15:36 aus dem Chat mit Louis.",
+  "UPLOAD (27.12., 15:37): 4 direkte Uploads klappten sofort. Bisher gelingen Uploads zwischen 15:33 und 23:39 Uhr und scheitern zwischen 01:24 und 09:23 Uhr. Dazwischen ist nicht getestet, die Ursache ist nicht belegt.",
+  "UPLOAD (28.12., 03:25): Auch der zehnte nächtliche Workflow-Upload (Folge 13) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folge 13 liegt nur in Drive.",
+  "UPLOAD (28.12., 06:20): Auch der elfte nächtliche Workflow-Upload (Folge 14) scheiterte an „throttled“. Vorrat an privaten Videos: 3 (Folgen 9, 10, 12). Folgen 13 und 14 liegen nur in Drive.",
+  "VERMUTUNG (29.12., 02:43): Das Museum ist mit 2451 Aufrufen nach anderthalb Tagen die stärkste eigene Folge (nur Oma liegt höher): sofort verständliche Lage („Ich habe etwas zerbrochen“) und Verstecken als Ziel. Verlaufskurve lag noch nicht vor. Parkplatz (266) und Käsebrot-Felswand (421) gingen am 28.12. um 23:52 gleichzeitig online, erst nach zwei Tagen vergleichen. Vorrat an privaten Videos: 0, Folgen 13 und 14 liegen nur in Drive.",
+  "UPLOAD (29.12., 03:16): Auch der zwölfte nächtliche Workflow-Upload (Folge 15) scheiterte an „throttled“/429. Vorrat an privaten Videos: 0. Folgen 13, 14 und 15 liegen nur in Drive.",
+  "UPLOAD (29.12., 06:15): Auch der dreizehnte nächtliche Workflow-Upload (Folge 16) scheiterte an „throttled“. Vorrat an privaten Videos: 0, deshalb hat der Workflow um 16:45 Uhr heute nichts zu veröffentlichen, wenn vorher niemand hochlädt. Folgen 13, 14, 15 und 16 liegen nur in Drive.",
+  "TECHNIK (29.12.): Die Sprachausgabe hängt manchmal leises Gemurmel an (Folge 16, k6). Spracherkennung meldet trotzdem Treffer 1.00. Zu lange Aufnahmen als Wellenform ansehen und abschneiden.",
+  "AUSWERTUNG (30.12., 02:50): Verlaufskurve vom Museum liegt vor: bei 7 s noch 61 %, Hälfte 49 %, Ende 40 %, im Schnitt 87 % gesehen, 46 % wischen nicht weg. Es verhält sich wie die Oma: klare Lage, danach kaum Verlust. Steilste Stelle zwischen 4,3 und 6,6 s (rund 17 %). Vorrat an privaten Videos: 0.",
+  "TECHNIK (30.12.): Filmkorn macht das Video 134 MB gross, GitHub nimmt hoechstens 100 MB. werkzeuge/zusammen.py kodiert kleiner und setzt einzeln neu gerenderte Szenen ein (rendern.py <ordner> seg 0 10). Kurze Saetze bekommen oft Gemurmel angehaengt: 9 von 18 Aufnahmen mussten gekuerzt werden, erst danach straffen.py nutzen.",
+  "UPLOAD (30.12., 03:29): Zum ersten Mal klappte ein nächtlicher Workflow-Upload (Folge 18), nach dreizehn gescheiterten Versuchen. Die Tageszeit allein erklärt die Drosselung also nicht. Vorrat an privaten Videos: 1. Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. „Upload File“ mit eigenem Namen (new_name) behält das „ü“, Umbenennen ist dann unnötig.",
+  "UPLOAD (30.12., 06:12): Auch der zweite Workflow-Upload dieser Nacht (Folge 19) klappte sofort. Vorrat an privaten Videos: 2 (Folgen 18 und 19). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. Der Kanal zeigt ein neues Video erst nach einigen Minuten an, die Video-ID steht sofort im Ergebnis des Workflow-Laufs.",
+  "TECHNIK (30.12., Folge 19): Die Sprachausgabe hängte wieder zweimal Gemurmel an (k1, k9, abgeschnitten). „Der Fisch“ und „Dein Fisch“ am Satzanfang wurden verschluckt, „übrigens“ unverständlich: umformulieren.",
+  "AUSWERTUNG (31.12., 02:45, Hinweise): Aufrufe steigen bei allen Folgen vom 28. und 29.12. weiter: Entschuldigung 1566, Trampeln 1311, Parkplatz 1151, Museum 2751. Entschuldigung wird im Schnitt zu 101 % gesehen (713 Aufrufe ausgewertet, bester Wert bisher), Parkplatz 75 %, Trampeln 77 %. Alle Tüten (Tierdoku) nach 10 Stunden 314 Aufrufe, Wiedergabedauer liegt noch nicht vor. Vorrat an privaten Videos vor Folge 20: 1.",
+  "TECHNIK (31.12., Folge 20): Hugging Face drosselte den Modell-Download mit 429 und nannte 126 s Wartezeit, nach rund 6 Minuten klappte es. Wieder Gemurmel nach kurzen Sätzen (k4, k6), von Hand abgeschnitten. Papier-Optik ist wiederverwendbar und rendert so schnell wie die Klötzchen.",
+  "UPLOAD (31.12., 03:07): Dritter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 20). Vorrat an privaten Videos: 2 (Folgen 19 und 20). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive."
+ ],
+ "andere_videos": [
+  {
+   "titel": "Die Oma die nie aufgibt v2",
+   "youtube_id": "Hmah6AVEkoY",
+   "datum": "2026-12-22",
+   "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
+   "zahlen": {
+    "stand": "2026-12-31 02:45",
+    "aufrufe": 3857,
+    "likes": 13,
+    "wiedergabedauer_s": 25,
+    "wiedergabe_prozent": 82.51,
+    "dauer_aus_aufrufen": 3854,
+    "nicht_weggewischt": 0.518
+   },
+   "inhalt": "Oma verfolgt einen Jungen seit drei Tagen, tippt ihn an: „Du bist!“ (Fangen, sein Opa hat sie vor 50 Jahren erwischt). Er gibt es weiter, 3 Tage später beginnt es von vorn.",
+   "einstieg": "Verfolgungsjagd ab Bild 1, erster Satz nennt die ganze Lage: „Diese Oma verfolgt mich seit drei Tagen!“, Schild TAG 3"
+  }
+ ]
 }

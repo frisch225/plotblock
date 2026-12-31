@@ -61,7 +61,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 | Streit zu zweit | zwei Figuren, Schlagabtausch (Folgen 1 bis 16, bis auf 7 und 11) |
 | Erzähler lügt | Kubi erzählt ruhig, die Bilder zeigen das Gegenteil (Folge 17) |
 | Fast ohne Worte | höchstens 3 gesprochene Sätze, alles über Bewegung, Geräusche, Musik |
-| Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief |
+| Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief (Folge 20) |
 | Sprachnachrichten | Kubi spricht Nachrichten auf, die Lage wird von Mal zu Mal schlimmer |
 | Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
 | Verhör | Aussagen und Rückblenden widersprechen sich |
@@ -71,7 +71,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 | Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
 | durch Kubis Augen | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
 | von oben, Miniatur | Schwarz-Weiß oder Farbstich, Nacht |
-| Handy- oder Überwachungskamera | Papier-Optik (flache Figuren) |
+| Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |
 | eine Einstellung ohne Schnitt | |
 
 - Figuren nicht nur nebeneinander von vorn zeigen: höchstens 2 solche Einstellungen pro Folge. Sonst Bewegung, Seitenansicht, Nahaufnahme, Blick von oben oder unten.
