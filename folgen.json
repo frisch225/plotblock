@@ -461,10 +461,11 @@
    ],
    "einstieg": "Kubi schlägt im Lampenlicht auf den Tisch, erster Satz: „Mein eigener Papagei hat mich verraten! Und er lügt!“",
    "wendung": "Der Zeuge ist der Täter, das Beweisstück ist die ganze Zeit im Bild. Danach ist Kubi selbst ein Opfer und streitet es ab",
-   "youtube_id": "",
+   "youtube_id": "zKuBlGR32ko",
    "zahlen": {},
    "laenge_s": 31.6,
-   "technik": "Schwarz-Weiss mit Farbtupfern als Shader (film, bild()): Haare, Hoodie und Papagei behalten nach Farbton ihre Farbe; Modi 0 Krimi, 1 Traum, 2 Rot, 3 Nachtblau wiederverwendbar. makePapagei() mit set({mouth,lid,wing,crest}), locke() fuer Bart und Nest, schwingende Lampe mit Lichtkegel, Glatze am Hinterkopf (glatze). Untertitelfarbe gruen fuer wer=p (kit.js). Papagei = Kubis Stimme mit tonhoehe 1.24. drehbuch.py berechnet Schnitte."
+   "technik": "Schwarz-Weiss mit Farbtupfern als Shader (film, bild()): Haare, Hoodie und Papagei behalten nach Farbton ihre Farbe; Modi 0 Krimi, 1 Traum, 2 Rot, 3 Nachtblau wiederverwendbar. makePapagei() mit set({mouth,lid,wing,crest}), locke() fuer Bart und Nest, schwingende Lampe mit Lichtkegel, Glatze am Hinterkopf (glatze). Untertitelfarbe gruen fuer wer=p (kit.js). Papagei = Kubis Stimme mit tonhoehe 1.24. drehbuch.py berechnet Schnitte.",
+   "hinweis": "Seit 31.12.2026 06:20 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1CQgaF5EQWc2OeCNnrySQ5Cm8xH8Naml-). Nicht noch einmal hochladen."
   }
  ],
  "ideen": [
@@ -502,7 +503,8 @@
   "TECHNIK (31.12., Folge 20): Hugging Face drosselte den Modell-Download mit 429 und nannte 126 s Wartezeit, nach rund 6 Minuten klappte es. Wieder Gemurmel nach kurzen Sätzen (k4, k6), von Hand abgeschnitten. Papier-Optik ist wiederverwendbar und rendert so schnell wie die Klötzchen.",
   "UPLOAD (31.12., 03:07): Dritter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 20). Vorrat an privaten Videos: 2 (Folgen 19 und 20). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive.",
   "AUSWERTUNG (31.12., 05:45): Verlaufskurve von „Ich entschuldige mich niemals“ (wenige Aufrufe ausgewertet, Hinweis): bei 7 s noch 65 %, Hälfte 51 %, Ende 46 %. Das ist der beste Schluss aller Folgen: eine Forderung („Entschuldige dich!“), die sofort verständlich ist, danach kaum Verlust. 41 % wischen nicht sofort weg, das ist eher wenig.",
-  "TECHNIK (31.12., Folge 21): stimmen.py lief zweimal in die Speichergrenze (8 GB) und brach nach rund 9 Zeilen ab: in Bloecken von 5 Zeilen sprechen, dabei nichts anderes rendern. Tempo 1.1 macht kurze Saetze unverstaendlich, 1.0 nehmen. Vor dem Rendern Stimme gegen Geraeusche messen (mindestens 6 dB), sonst gehen Pointen unter. Koepfe sind 1,28 breit: Kamera im Hochformat mindestens 4,5 entfernt."
+  "TECHNIK (31.12., Folge 21): stimmen.py lief zweimal in die Speichergrenze (8 GB) und brach nach rund 9 Zeilen ab: in Bloecken von 5 Zeilen sprechen, dabei nichts anderes rendern. Tempo 1.1 macht kurze Saetze unverstaendlich, 1.0 nehmen. Vor dem Rendern Stimme gegen Geraeusche messen (mindestens 6 dB), sonst gehen Pointen unter. Koepfe sind 1,28 breit: Kamera im Hochformat mindestens 4,5 entfernt.",
+  "UPLOAD (31.12., 06:20): Vierter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 21). Vorrat an privaten Videos: 3 (Folgen 19, 20 und 21). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. 7 Minuten nach dem Upload fehlte das Video noch in der Kanal-Liste (playlistItems), die Video-ID steht aber im Workflow-Lauf."
  ],
  "andere_videos": [
   {
