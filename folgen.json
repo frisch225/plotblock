@@ -13,7 +13,7 @@
    "einstieg": "Riesiger Knopf und Schild sofort im Bild",
    "youtube_id": "oPqhgAr70oA",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 1929,
     "likes": 16,
     "wiedergabedauer_s": 21,
@@ -45,7 +45,7 @@
    "technik": "Bildteilung (bild/nach in start), gespiegelter Raum, Schrift auf Glas",
    "youtube_id": "YhQqaHffj-Y",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 1487,
     "likes": 18,
     "wiedergabedauer_s": 17,
@@ -70,7 +70,7 @@
    "technik": "Vorbeiziehende Landschaft, Auto, Navi mit Gesicht (Brille als Hinweis), Lautsprecherklang für die Navi-Stimme in ton.py",
    "youtube_id": "d_cDP6_mzSQ",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 1280,
     "likes": 6,
     "wiedergabedauer_s": 28,
@@ -95,7 +95,7 @@
    "technik": "Blick aus dem Kühlschrank heraus, Hausschnitt von der Seite, Seil als Kurve, Kassenzettel, rotes Gesicht mit Dampf",
    "youtube_id": "USGWS1EoxAo",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 1200,
     "likes": 10,
     "wiedergabedauer_s": 23,
@@ -119,7 +119,7 @@
    "technik": "Kabine mit ausblendbaren Wänden, Schiebetür, Anzeige als Textur, rotes Notlicht",
    "youtube_id": "bK-eVjzIHqc",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 9,
     "likes": 0,
     "wiedergabedauer_s": 33,
@@ -144,7 +144,7 @@
    "technik": "Wellen, Strudel als Trichter mit Spiraltextur, Angelrute als Kurve, Unterwasser mit Nebel, sprechender Fisch",
    "youtube_id": "8RbvYwE4ps4",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 1189,
     "likes": 11,
     "wiedergabedauer_s": 23,
@@ -191,8 +191,8 @@
    "technik": "Figuren werden zu Marmor umgefärbt (marmor, stein, grau in szene.js), Tag/Nacht-Licht, Bruchstücke, Schwenk über die Statuen, dritte Stimme „s“ (Kubi-Stimme tiefer)",
    "youtube_id": "UbIHTofWALU",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
-    "aufrufe": 2751,
+    "stand": "2026-12-31 05:45",
+    "aufrufe": 2755,
     "likes": 16,
     "wiedergabedauer_s": 29,
     "wiedergabe_prozent": 88.07,
@@ -214,8 +214,8 @@
    "wendung": "Teufelskreis: Die Störung ist die Folge der eigenen Gegenmaßnahme. Danach Steigerung (Elefant kracht durch zwei Decken, der zweite kommt noch). Keine Endlosschleife",
    "youtube_id": "N9Ftk79XP_U",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
-    "aufrufe": 1311,
+    "stand": "2026-12-31 05:45",
+    "aufrufe": 1318,
     "likes": 11,
     "wiedergabedauer_s": 27,
     "wiedergabe_prozent": 76.53,
@@ -238,8 +238,8 @@
    "wendung": "Der ganze Streit war überflüssig (keiner hat ein Auto), danach werden die Streitenden selbst abgeschleppt. Keine Endlosschleife, kein Rollentausch",
    "youtube_id": "ivVgWCGIGis",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
-    "aufrufe": 1151,
+    "stand": "2026-12-31 05:45",
+    "aufrufe": 1153,
     "likes": 16,
     "wiedergabedauer_s": 22,
     "wiedergabe_prozent": 75.0,
@@ -280,13 +280,18 @@
    "wendung": "Doppelte Wendung mit dem Nebel: erst Entwarnung, dann viel schlimmer. Der Sturkopf gibt zum ersten Mal nach, zu spät. Keine Endlosschleife",
    "youtube_id": "qZZSCO5i4Eo",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
-    "aufrufe": 1566,
+    "stand": "2026-12-31 05:45",
+    "aufrufe": 1577,
     "likes": 18,
     "wiedergabedauer_s": 32,
     "wiedergabe_prozent": 100.91,
     "dauer_aus_aufrufen": 713,
-    "nicht_weggewischt": 0.407
+    "nicht_weggewischt": 0.407,
+    "noch_dabei": {
+     "7s": 0.65,
+     "haelfte": 0.51,
+     "ende": 0.46
+    }
    },
    "laenge_s": 31.6,
    "technik": "Felswand als InstancedMesh, Nebeldecke mit einstellbarer Höhe und Deckkraft (dunst()), Tal und Berge für den weiten Kamerazug, Ziege mit Kiefer (Z, kauen()), Seil als Kurve (legSeil()). Sprechpausen gekürzt, 4 bis 5 % schneller, zwischen Sekunde 3 und 9 keine Pause über 0,5 s",
@@ -393,8 +398,8 @@
    "wendung": "Der Sturkopf findet einen noch dümmeren Ausweg, um recht zu behalten. Der Kreis schließt sich in der Haustür",
    "youtube_id": "T8TVOwkCSUQ",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
-    "aufrufe": 314,
+    "stand": "2026-12-31 05:45",
+    "aufrufe": 326,
     "likes": 4
    },
    "hinweis": "Seit 30.12.2026 16:45 öffentlich (03:29 privat hochgeladen), vom Drive-Workflow hochgeladen (Drive-Datei 1_Xi125s2bSDrjQPvaMAke_fqMMB0G5o8). Nicht noch einmal hochladen.",
@@ -441,6 +446,23 @@
    "zahlen": {},
    "technik": "engine/papier.js: Scherenschnitt mit echten Schatten zwischen den Lagen, makePapierKubi(alt) mit face(), wind(t,w), reset(). haengt() hängt eine Figur an einen Punkt, sturm() Regen und Laub, ringform() gerissene Ringe für den Wirbel, Einblendungen (LIVE, Wetterkarte) in nach(). drehbuch.py berechnet Schnitte. Rendern 5 Minuten.",
    "hinweis": "Seit 31.12.2026 03:07 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1iRc7hQkkGeCdna6oxRys_R3gQ6nt1n9g). Nicht noch einmal hochladen."
+  },
+  {
+   "nr": 21,
+   "titel": "Mein Papagei hat mich verraten",
+   "datum": "2026-12-31",
+   "form": "Verhör",
+   "kamera": "Krimi: schräge Nahaufnahmen, Blick von unten und oben, schwingende Lampe",
+   "look": "Schwarz-Weiß-Krimi, nur Kubis Haare, Hoodie und Papagei farbig; jede Rückblende mit eigenem Farbstich",
+   "idee": "Kubi sitzt im Verhör: Dem Kommissar (alter Kubi) fehlt der halbe Bart, und Kubis Papagei belastet ihn mit Kubis eigener Stimme. Kubis Rückblende zeigt einen Engel im Bett, die des Papageis einen Bösewicht mit Schere. Dann fragt Kubi, woraus eigentlich das Nest ist: aus dem Bart. Der Papagei war es selbst. Kubi jubelt und dreht sich dabei um: Im Nest steckt auch Türkises, und sein Hinterkopf ist kahl. „Ich habe keine Glatze!“ „Ich habe eine Glatze!“",
+   "orte": [
+    "Verhörraum",
+    "Schlafzimmer in drei Fassungen"
+   ],
+   "einstieg": "Kubi schlägt im Lampenlicht auf den Tisch, erster Satz: „Mein eigener Papagei hat mich verraten! Und er lügt!“",
+   "wendung": "Der Zeuge ist der Täter, das Beweisstück ist die ganze Zeit im Bild. Danach ist Kubi selbst ein Opfer und streitet es ab",
+   "youtube_id": "",
+   "zahlen": {}
   }
  ],
  "ideen": [
@@ -476,7 +498,8 @@
   "TECHNIK (30.12., Folge 19): Die Sprachausgabe hängte wieder zweimal Gemurmel an (k1, k9, abgeschnitten). „Der Fisch“ und „Dein Fisch“ am Satzanfang wurden verschluckt, „übrigens“ unverständlich: umformulieren.",
   "AUSWERTUNG (31.12., 02:45, Hinweise): Aufrufe steigen bei allen Folgen vom 28. und 29.12. weiter: Entschuldigung 1566, Trampeln 1311, Parkplatz 1151, Museum 2751. Entschuldigung wird im Schnitt zu 101 % gesehen (713 Aufrufe ausgewertet, bester Wert bisher), Parkplatz 75 %, Trampeln 77 %. Alle Tüten (Tierdoku) nach 10 Stunden 314 Aufrufe, Wiedergabedauer liegt noch nicht vor. Vorrat an privaten Videos vor Folge 20: 1.",
   "TECHNIK (31.12., Folge 20): Hugging Face drosselte den Modell-Download mit 429 und nannte 126 s Wartezeit, nach rund 6 Minuten klappte es. Wieder Gemurmel nach kurzen Sätzen (k4, k6), von Hand abgeschnitten. Papier-Optik ist wiederverwendbar und rendert so schnell wie die Klötzchen.",
-  "UPLOAD (31.12., 03:07): Dritter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 20). Vorrat an privaten Videos: 2 (Folgen 19 und 20). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive."
+  "UPLOAD (31.12., 03:07): Dritter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 20). Vorrat an privaten Videos: 2 (Folgen 19 und 20). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive.",
+  "AUSWERTUNG (31.12., 05:45): Verlaufskurve von „Ich entschuldige mich niemals“ (wenige Aufrufe ausgewertet, Hinweis): bei 7 s noch 65 %, Hälfte 51 %, Ende 46 %. Das ist der beste Schluss aller Folgen: eine Forderung („Entschuldige dich!“), die sofort verständlich ist, danach kaum Verlust. 41 % wischen nicht sofort weg, das ist eher wenig."
  ],
  "andere_videos": [
   {
@@ -485,7 +508,7 @@
    "datum": "2026-12-22",
    "hinweis": "Nicht aus dieser Werkstatt, kam über den Drive-Ordner, öffentlich. Zahlen zum Vergleich mitlesen.",
    "zahlen": {
-    "stand": "2026-12-31 02:45",
+    "stand": "2026-12-31 05:45",
     "aufrufe": 3857,
     "likes": 13,
     "wiedergabedauer_s": 25,

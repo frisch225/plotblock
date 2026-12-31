@@ -1,0 +1,237 @@
+{
+ "nr": 21,
+ "titel": "Mein Papagei hat mich verraten",
+ "beschreibung": "Kubi sitzt im Verhör. Der einzige Zeuge hat Federn und Kubis Stimme.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  1.8,
+  2.6,
+  4.6,
+  5.3333,
+  6.7667,
+  8.5333,
+  9.6333,
+  10.5333,
+  11.6333,
+  13.7,
+  15.0333,
+  16.6,
+  18.1667,
+  20.0,
+  21.5667,
+  23.0667,
+  24.8,
+  26.5667,
+  27.8333,
+  29.2333
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Mein eigener Papagei hat mich verraten! Und er lügt!",
+   "untertitel": [
+    "MEIN EIGENER PAPAGEI",
+    "HAT MICH VERRATEN!",
+    "UND ER LÜGT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Und wer hat mir dann den halben Bart geklaut?",
+   "untertitel": [
+    "UND WER HAT MIR DANN",
+    "DEN HALBEN BART",
+    "GEKLAUT?"
+   ],
+   "gefuehl": 0.6,
+   "start": 2.646
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ich nicht! Ich habe ganz brav geschlafen!",
+   "untertitel": [
+    "ICH NICHT!",
+    "ICH HABE GANZ BRAV",
+    "GESCHLAFEN!"
+   ],
+   "gefuehl": 0.85,
+   "start": 4.669
+  },
+  {
+   "id": "p1",
+   "wer": "p",
+   "stimme": "k",
+   "text": "Ich bin Kubi! Ich klaue jetzt den Bart!",
+   "untertitel": [
+    "„ICH BIN KUBI!",
+    "ICH KLAUE JETZT",
+    "DEN BART!“"
+   ],
+   "gefuehl": 0.9,
+   "start": 6.848,
+   "tonhoehe": 1.24,
+   "pruef": "Ich bin Kubi! Ich klaue jetzt den Bart!"
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "stimme": "k",
+   "text": "So rede ich doch gar nicht!",
+   "untertitel": [
+    "SO REDE ICH",
+    "DOCH GAR NICHT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 8.607
+  },
+  {
+   "id": "p2",
+   "wer": "p",
+   "stimme": "k",
+   "text": "So rede ich doch gar nicht!",
+   "untertitel": [
+    "SO REDE ICH",
+    "DOCH GAR NICHT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 9.698,
+   "tonhoehe": 1.24
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Klingt genau wie Sie.",
+   "untertitel": [
+    "KLINGT GENAU WIE SIE."
+   ],
+   "gefuehl": 0.5,
+   "start": 10.612
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Papageien sind dumm!",
+   "untertitel": [
+    "PAPAGEIEN SIND DUMM!"
+   ],
+   "gefuehl": 0.95,
+   "start": 11.709
+  },
+  {
+   "id": "p3",
+   "wer": "p",
+   "stimme": "k",
+   "text": "Kubi ist dumm!",
+   "untertitel": [
+    "KUBI IST DUMM!"
+   ],
+   "gefuehl": 0.95,
+   "start": 13.0,
+   "tonhoehe": 1.24
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Das kann ich bestätigen.",
+   "untertitel": [
+    "DAS KANN ICH BESTÄTIGEN."
+   ],
+   "gefuehl": 0.45,
+   "start": 13.772
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Moment mal. Woraus ist eigentlich sein Nest?",
+   "untertitel": [
+    "MOMENT MAL.",
+    "WORAUS IST EIGENTLICH",
+    "SEIN NEST?"
+   ],
+   "gefuehl": 0.6,
+   "start": 15.717
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Das ist ja mein Bart!",
+   "untertitel": [
+    "DAS IST JA MEIN BART!"
+   ],
+   "gefuehl": 0.8,
+   "start": 18.664
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ha! Ich hatte recht!",
+   "untertitel": [
+    "HA!",
+    "ICH HATTE RECHT!"
+   ],
+   "gefuehl": 1.0,
+   "start": 21.634
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Und was ist das Türkise da?",
+   "untertitel": [
+    "UND WAS IST",
+    "DAS TÜRKISE DA?"
+   ],
+   "gefuehl": 0.5,
+   "start": 23.152
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ich habe keine Glatze!",
+   "untertitel": [
+    "ICH HABE KEINE GLATZE!"
+   ],
+   "gefuehl": 1.0,
+   "start": 25.142
+  },
+  {
+   "id": "p4",
+   "wer": "p",
+   "stimme": "k",
+   "text": "Ich habe eine Glatze!",
+   "untertitel": [
+    "ICH HABE EINE GLATZE!"
+   ],
+   "gefuehl": 0.95,
+   "start": 26.632,
+   "tonhoehe": 1.24
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Er lügt! Er lügt!",
+   "untertitel": [
+    "ER LÜGT!",
+    "ER LÜGT!"
+   ],
+   "gefuehl": 1.0,
+   "start": 27.907
+  }
+ ]
+}
