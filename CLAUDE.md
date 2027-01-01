@@ -33,10 +33,10 @@ Verlaufskurven gibt es für 10 Folgen, Aufrufe für 11. Das sind Hinweise, keine
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
 | Oma | 3852 | 83 % | 63 % / 47 % / 39 % |
-| Ich habe im Museum etwas zerbrochen (30.12.) | 2618 | 87 % | 61 % / 49 % / 40 % |
-| Ich entschuldige mich niemals (Kurve vom 31.12., Aufrufe vom 01.01.) | 1689 | 86 % | 65 % / 51 % / 46 % |
-| Jede Nacht trampelt jemand über mir (01.01.) | 1460 | 78 % | 69 % / 57 % / 28 % |
-| Der klaut mir meinen Parkplatz (01.01.) | 1235 | 76 % | 60 % / 42 % / 35 % |
+| Ich habe im Museum etwas zerbrochen (30.12.) | 2783 | 87 % | 61 % / 49 % / 40 % |
+| Ich entschuldige mich niemals (Kurve vom 31.12., Aufrufe vom 01.01.) | 1695 | 86 % | 65 % / 51 % / 46 % |
+| Jede Nacht trampelt jemand über mir (01.01.) | 1470 | 78 % | 69 % / 57 % / 28 % |
+| Der klaut mir meinen Parkplatz (01.01.) | 1253 | 76 % | 60 % / 42 % / 35 % |
 | Mein Navi lügt | 1282 | 89 % | 68 % / 55 % / 38 % |
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
 | In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |
@@ -68,11 +68,12 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 | Sprachnachrichten | Kubi spricht Nachrichten auf, die Lage wird von Mal zu Mal schlimmer |
 | Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
 | Verhör | Aussagen und Rückblenden widersprechen sich (Folge 21) |
+| Das Bild lügt | man sieht, was Kubi sich einbildet, die anderen sagen die Wahrheit, dann der Schnitt in die Wirklichkeit (Folge 23) |
 
 | Kamera | Look |
 |---|---|
 | Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
-| durch Kubis Augen | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
+| durch Kubis Augen (Vorbild Folge 23) | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
 | von oben, Miniatur (Vorbild Folge 22) | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
 | Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |
 | eine Einstellung ohne Schnitt | |

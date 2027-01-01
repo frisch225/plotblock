@@ -514,9 +514,11 @@
    ],
    "einstieg": "Kubi hängt schreiend über dem Abgrund, erster Satz streitet die Angst ab",
    "wendung": "Die Gefahr ist eingebildet, und am Ende doch nicht. Keine Endlosschleife, kein Rollentausch",
-   "youtube_id": "",
+   "youtube_id": "t7lQWAixKY4",
    "zahlen": {},
-   "hinweis": "In Arbeit"
+   "hinweis": "Seit 01.01.2027 06:04 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1up5ysVKYUQsgg6Sz9AVU04w4VLNV9RcZ). Nicht noch einmal hochladen.",
+   "laenge_s": 33.6,
+   "technik": "Zwei Welten in einer Szene: welt(true) = Einbildung (EIN), welt(false) = Freibad (ECHT). rinne() baut Rutschen aus einer Kurve, rahmen() setzt Figur und Kamera darauf. augen() zeigt Kubis Blick. Neue Figuren: Kind mit Zöpfen (wer=c, Kubis Stimme mit tonhoehe 1.26, rosa Untertitel), Adler, Ente. cam.far auf 400 setzen, sonst fehlt der Himmel. tonlib abstand(db) hält Stimmen über Musik und Geräuschen. Rendern rund 9 Minuten."
   }
  ],
  "ideen": [
@@ -558,7 +560,10 @@
   "UPLOAD (31.12., 06:20): Vierter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 21). Vorrat an privaten Videos: 3 (Folgen 19, 20 und 21). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. 7 Minuten nach dem Upload fehlte das Video noch in der Kanal-Liste (playlistItems), die Video-ID steht aber im Workflow-Lauf.",
   "AUSWERTUNG (01.01., 02:50, Hinweise): „Ich sollte nur die Blumen gießen“ (Sprachnachrichten) nach 10 Stunden 818 Aufrufe, „Alle Tüten“ (Tierdoku) nach 34 Stunden nur 396. Neue Kurven: Trampeln 69 % bei 7 s, 57 % zur Hälfte, 28 % am Ende; Parkplatz 60, 42 und 35 %. Trampeln hält vorn am besten von allen und verliert in der zweiten Hälfte nach der Auflösung stetig. Parkplatz verliert vorn und hält danach fast alle. Entschuldigung liegt mit mehr ausgewerteten Aufrufen (1395) bei 86 statt 101 %. Vorrat an privaten Videos vor Folge 22: 2 (Folgen 20 und 21).",
   "UPLOAD (01.01., 03:12): Fünfter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 22). Vorrat an privaten Videos: 3 (Folgen 20, 21 und 22). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive.",
-  "TECHNIK (01.01., Folge 22): Die fertige Datei hatte nach loudnorm Spitzen über 0 dB. Zum Schluss mit alimiter (limit 0.79) nur den Ton neu kodieren, das Bild kopieren. Figuren im Nachtlicht: Fernsehlicht nicht grün wählen, sonst wirkt die Haut krank."
+  "TECHNIK (01.01., Folge 22): Die fertige Datei hatte nach loudnorm Spitzen über 0 dB. Zum Schluss mit alimiter (limit 0.79) nur den Ton neu kodieren, das Bild kopieren. Figuren im Nachtlicht: Fernsehlicht nicht grün wählen, sonst wirkt die Haut krank.",
+  "AUSWERTUNG (01.01., 05:50, Hinweise): „Blumen gießen“ nach 13 Stunden 926 Aufrufe, „Alle Tüten“ bleibt bei 397. Museum 2783, Entschuldigung 1695, Trampeln 1470, Parkplatz 1253. Für Tüten und Blumen liegt noch keine Verlaufskurve vor. Vorrat an privaten Videos vor Folge 23: 3.",
+  "TECHNIK (01.01., Folge 23): Gemurmel nach kurzen Sätzen wieder bei 4 von 16 Zeilen, stimmen.py lehnt zu lange Aufnahmen jetzt strenger ab. straffen.py und atempo verschlucken leise Anlaute („Rutsche“, „Vorhin“): danach erneut mit Spracherkennung prüfen. „Rutsche“ versteht die Spracherkennung in der ersten Zeile nicht sicher, der Untertitel hilft.",
+  "UPLOAD (01.01., 06:04): Sechster nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 23). Vorrat an privaten Videos: 4 (Folgen 20, 21, 22 und 23). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive."
  ],
  "andere_videos": [
   {
