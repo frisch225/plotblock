@@ -1,0 +1,227 @@
+{
+ "nr": 23,
+ "titel": "Ich habe keine Angst vor der Rutsche",
+ "beschreibung": "Kubi hält sich nur kurz fest. Ganz oben. Seit heute Morgen.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0,
+  2.7333,
+  4.4,
+  7.9333,
+  10.6,
+  12.1,
+  12.7,
+  14.0,
+  16.0667,
+  19.0333,
+  19.8667,
+  21.5333,
+  23.4667,
+  25.8,
+  27.7333,
+  30.1333,
+  31.3667,
+  33.0333,
+  34.1667,
+  36.3667,
+  37.5667,
+  40.4667,
+  42.2
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ich habe keine Angst vor der Rutsche! Ich halte mich nur fest!",
+   "untertitel": [
+    "ICH HABE KEINE ANGST",
+    "VOR DER RUTSCHE!",
+    "ICH HALTE MICH NUR FEST!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0.05
+  },
+  {
+   "id": "c1",
+   "wer": "c",
+   "stimme": "k",
+   "text": "Dann rutsch endlich! Ich warte seit heute Morgen!",
+   "untertitel": [
+    "DANN RUTSCH ENDLICH!",
+    "ICH WARTE SEIT",
+    "HEUTE MORGEN!"
+   ],
+   "gefuehl": 0.8,
+   "start": 4.47,
+   "tonhoehe": 1.26
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Das geht nicht! Da unten sind Wolken!",
+   "untertitel": [
+    "DAS GEHT NICHT!",
+    "DA UNTEN SIND WOLKEN!"
+   ],
+   "gefuehl": 0.95,
+   "start": 7.98
+  },
+  {
+   "id": "c2",
+   "wer": "c",
+   "stimme": "k",
+   "text": "Was denn für Wolken?",
+   "untertitel": [
+    "WAS DENN FÜR WOLKEN?"
+   ],
+   "gefuehl": 0.5,
+   "start": 10.67,
+   "tonhoehe": 1.26
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Hilfe! Ein Adler!",
+   "untertitel": [
+    "HILFE!",
+    "EIN ADLER!"
+   ],
+   "gefuehl": 1.0,
+   "start": 12.17
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Rutschen oder runterkommen!",
+   "untertitel": [
+    "RUTSCHEN ODER",
+    "RUNTERKOMMEN!"
+   ],
+   "gefuehl": 0.7,
+   "start": 14.11
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ich sehe Sie gar nicht! So hoch bin ich!",
+   "untertitel": [
+    "ICH SEHE SIE GAR NICHT!",
+    "SO HOCH BIN ICH!"
+   ],
+   "gefuehl": 0.95,
+   "start": 16.12
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Ich stehe neben dir.",
+   "untertitel": [
+    "ICH STEHE",
+    "NEBEN DIR."
+   ],
+   "gefuehl": 0.4,
+   "start": 19.17
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Vorhin war die noch höher!",
+   "untertitel": [
+    "VORHIN WAR DIE",
+    "NOCH HÖHER!"
+   ],
+   "gefuehl": 0.8,
+   "start": 21.62
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Die ist nur für Kinder bis drei.",
+   "untertitel": [
+    "DIE IST NUR FÜR KINDER",
+    "BIS DREI."
+   ],
+   "gefuehl": 0.5,
+   "start": 23.54
+  },
+  {
+   "id": "c3",
+   "wer": "c",
+   "stimme": "k",
+   "text": "Und ich werde gleich vier!",
+   "untertitel": [
+    "UND ICH WERDE",
+    "GLEICH VIER!"
+   ],
+   "gefuehl": 0.8,
+   "start": 25.88,
+   "tonhoehe": 1.26
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Na gut! Dann rutsche ich jetzt!",
+   "untertitel": [
+    "NA GUT!",
+    "DANN RUTSCHE ICH JETZT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 27.85
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Ich lebe noch!",
+   "untertitel": [
+    "ICH LEBE NOCH!"
+   ],
+   "gefuehl": 1.0,
+   "start": 33.12
+  },
+  {
+   "id": "c4",
+   "wer": "c",
+   "stimme": "k",
+   "text": "Jetzt bin ich dran.",
+   "untertitel": [
+    "JETZT BIN ICH DRAN."
+   ],
+   "gefuehl": 0.6,
+   "start": 34.3,
+   "tonhoehe": 1.26
+  },
+  {
+   "id": "c5",
+   "wer": "c",
+   "stimme": "k",
+   "text": "Er hat recht. Da ist ein Adler.",
+   "untertitel": [
+    "ER HAT RECHT.",
+    "DA IST EIN ADLER."
+   ],
+   "gefuehl": 0.5,
+   "start": 38.23,
+   "tonhoehe": 1.26
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Sag ich doch!",
+   "untertitel": [
+    "SAG ICH DOCH!"
+   ],
+   "gefuehl": 0.95,
+   "start": 40.55
+  }
+ ]
+}
