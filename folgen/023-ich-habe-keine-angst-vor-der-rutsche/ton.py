@@ -85,4 +85,4 @@ v=tonlib.st['vo']
 # Megafon fuer o1
 i0,i1=int(W(cap('RUTSCHEN ODER'))*SR),int((W(cap('RUNTERKOMMEN!',0,'t1')))*SR); x=v[i0:i1].copy(); y=np.tanh(bp(x,500,2600)*9)*.16; v[i0:i1]=y
 for d_,g in ((.19,.35),(.38,.18)): tonlib._add('vo',lp(y,1800),W(cap('RUTSCHEN ODER'))+d_,g)
-abstand(9); mischen()
+abstand(13); mischen()
