@@ -28,13 +28,15 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
 ## Was bei den Zuschauern ankommt (Auswertung vom 28.12.2026)
-Verlaufskurven gibt es für 8 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
+Verlaufskurven gibt es für 10 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
 
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
 | Oma | 3852 | 83 % | 63 % / 47 % / 39 % |
 | Ich habe im Museum etwas zerbrochen (30.12.) | 2618 | 87 % | 61 % / 49 % / 40 % |
-| Ich entschuldige mich niemals (31.12., wenige Aufrufe ausgewertet) | 1577 | 101 % | 65 % / 51 % / 46 % |
+| Ich entschuldige mich niemals (Kurve vom 31.12., Aufrufe vom 01.01.) | 1689 | 86 % | 65 % / 51 % / 46 % |
+| Jede Nacht trampelt jemand über mir (01.01.) | 1460 | 78 % | 69 % / 57 % / 28 % |
+| Der klaut mir meinen Parkplatz (01.01.) | 1235 | 76 % | 60 % / 42 % / 35 % |
 | Mein Navi lügt | 1282 | 89 % | 68 % / 55 % / 38 % |
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
 | In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |
@@ -61,7 +63,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 |---|---|
 | Streit zu zweit | zwei Figuren, Schlagabtausch (Folgen 1 bis 16, bis auf 7 und 11) |
 | Erzähler lügt | Kubi erzählt ruhig, die Bilder zeigen das Gegenteil (Folge 17) |
-| Fast ohne Worte | höchstens 3 gesprochene Sätze, alles über Bewegung, Geräusche, Musik |
+| Fast ohne Worte | höchstens 3 gesprochene Sätze, alles über Bewegung, Geräusche, Musik (Folge 22) |
 | Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief (Folge 20) |
 | Sprachnachrichten | Kubi spricht Nachrichten auf, die Lage wird von Mal zu Mal schlimmer |
 | Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
@@ -71,7 +73,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 |---|---|
 | Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
 | durch Kubis Augen | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
-| von oben, Miniatur | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
+| von oben, Miniatur (Vorbild Folge 22) | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
 | Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |
 | eine Einstellung ohne Schnitt | |
 

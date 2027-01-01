@@ -480,6 +480,24 @@
    "laenge_s": 31.6,
    "technik": "Schwarz-Weiss mit Farbtupfern als Shader (film, bild()): Haare, Hoodie und Papagei behalten nach Farbton ihre Farbe; Modi 0 Krimi, 1 Traum, 2 Rot, 3 Nachtblau wiederverwendbar. makePapagei() mit set({mouth,lid,wing,crest}), locke() fuer Bart und Nest, schwingende Lampe mit Lichtkegel, Glatze am Hinterkopf (glatze). Untertitelfarbe gruen fuer wer=p (kit.js). Papagei = Kubis Stimme mit tonhoehe 1.24. drehbuch.py berechnet Schnitte.",
    "hinweis": "Seit 31.12.2026 06:20 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1CQgaF5EQWc2OeCNnrySQ5Cm8xH8Naml-). Nicht noch einmal hochladen."
+  },
+  {
+   "nr": 22,
+   "titel": "Er darf nicht aufwachen",
+   "datum": "2027-01-01",
+   "form": "Fast ohne Worte",
+   "kamera": "Von oben wie in ein Puppenhaus (Miniatur-Unschärfe), dazwischen nah",
+   "look": "Klötzchen bei Nacht, nur Fernsehlicht (Farbe wechselt mit dem Programm)",
+   "idee": "Kubi hängt kopfüber an der Lampe, um dem schnarchenden alten Kubi die Fernbedienung zu klauen. Lampe und Regal krachen herunter, Kubi tarnt sich als Stehlampe, frisst den Kuckuck aus der Uhr, ein Zug wirft das ganze Zimmer durcheinander: Der Alte schläft weiter. Nur der leise Klick beim Umschalten weckt ihn sofort: „Das hab ich geguckt!“ Kubi entdeckt, dass er ihn an- und ausschalten kann, stellt ihm eine gemalte Schnecke vor die Nase und setzt sich mit Popcorn hin. Da ist der Film zu Ende. Aus Frust schaut er das Schneckenrennen und fiebert mit, bis kurz vor dem Ziel der Strom ausfällt. Kubi: „Das hab ich geguckt!“",
+   "orte": [
+    "Wohnzimmer bei Nacht"
+   ],
+   "laenge_s": 33.1,
+   "einstieg": "Kubi hängt kopfüber neben dem Schnarchenden, ein Satz nennt Wunsch und Hindernis, bei 3,3 s kracht alles herunter",
+   "wendung": "Großer Lärm weckt ihn nicht, der kleinste schon. Danach wird Kubi vom langweiligen Programm gepackt und sagt selbst den Satz des Alten. Die kaputte Lampe vom Anfang löst den Stromausfall aus. Keine Endlosschleife",
+   "youtube_id": "",
+   "zahlen": {},
+   "technik": "Nur 4 gesprochene Zeilen, Schnarchen sn(t) gibt den Takt für Bild, Blase und Ton (P = 1,65 s). Miniatur-Unschärfe (TS) und leuchtende Augen im Dunkeln (DU, augen()) in nach(). Fernseher mit drei Programmen (programm()), Rückwand als Gruppe RUECK zum Ausblenden für Blicke nach vorn. Rendern 13 Minuten"
   }
  ],
  "ideen": [
