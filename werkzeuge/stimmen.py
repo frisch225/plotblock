@@ -25,9 +25,9 @@ os.makedirs(d+'/aufnahmen',exist_ok=True); schlecht=[]
 for z in json.load(open(d+'/folge.json'))['zeilen']:
     if z.get('schrei') or (ids and z['id'] not in ids): continue
     best=None
-    for seed,cfg in ((3,.35),(7,.35),(1,.5),(11,.5),(5,.5),(21,.6)):
+    for seed,cfg in ((3,.35),(7,.35),(1,.5),(11,.5),(5,.5),(21,.6),(33,.4),(42,.6)):
         torch.manual_seed(seed); w=tts.generate(z['text'],language_id='de',audio_prompt_path=REF[z.get('stimme',z['wer'])],exaggeration=z.get('gefuehl',.7),cfg_weight=cfg).squeeze().numpy()
-        x=schneiden(w,tts.sr); h=hoeren(x,tts.sr); r=max(difflib.SequenceMatcher(None,norm(q),norm(h)).ratio() for q in (z['text'],z.get('pruef',z['text']))); lang=len(x)/tts.sr>1.2+.13*len(z['text'])
+        x=schneiden(w,tts.sr); h=hoeren(x,tts.sr); r=max(difflib.SequenceMatcher(None,norm(q),norm(h)).ratio() for q in (z['text'],z.get('pruef',z['text']))); lang=len(x)/tts.sr>.6+.085*len(z['text'])
         if lang: r-=.3
         if best is None or r>best[0]: best=(r,x,h,seed)
         if r>=(.82 if 'pruef' in z else .88): break

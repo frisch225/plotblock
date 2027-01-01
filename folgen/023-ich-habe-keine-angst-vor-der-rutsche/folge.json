@@ -4,28 +4,29 @@
  "beschreibung": "Kubi hält sich nur kurz fest. Ganz oben. Seit heute Morgen.\n\n#shorts #comedy #animation",
  "szenen": [
   0,
-  2.7333,
-  4.4,
-  7.9333,
-  10.6,
-  12.1,
-  12.7,
-  14.0,
-  16.0667,
-  19.0333,
-  19.8667,
-  21.5333,
-  23.4667,
-  25.8,
-  27.7333,
-  30.1333,
-  31.3667,
-  33.0333,
-  34.1667,
-  36.3667,
-  37.5667,
-  40.4667,
-  42.2
+  1.9667,
+  3.1333,
+  5.2667,
+  7.4,
+  8.4,
+  9.0333,
+  10.4,
+  11.8667,
+  13.9333,
+  14.6,
+  16.1,
+  17.6333,
+  19.4667,
+  20.4667,
+  22.3333,
+  23.5667,
+  25.2333,
+  26.2667,
+  27.8667,
+  29.0667,
+  29.6667,
+  32.1667,
+  33.5667
  ],
  "zeilen": [
   {
@@ -52,7 +53,7 @@
     "HEUTE MORGEN!"
    ],
    "gefuehl": 0.8,
-   "start": 4.47,
+   "start": 3.21,
    "tonhoehe": 1.26
   },
   {
@@ -65,7 +66,7 @@
     "DA UNTEN SIND WOLKEN!"
    ],
    "gefuehl": 0.95,
-   "start": 7.98
+   "start": 5.316
   },
   {
    "id": "c2",
@@ -76,7 +77,7 @@
     "WAS DENN FÜR WOLKEN?"
    ],
    "gefuehl": 0.5,
-   "start": 10.67,
+   "start": 7.474,
    "tonhoehe": 1.26
   },
   {
@@ -89,7 +90,7 @@
     "EIN ADLER!"
    ],
    "gefuehl": 1.0,
-   "start": 12.17
+   "start": 8.463
   },
   {
    "id": "o1",
@@ -101,7 +102,7 @@
     "RUNTERKOMMEN!"
    ],
    "gefuehl": 0.7,
-   "start": 14.11
+   "start": 10.506
   },
   {
    "id": "k4",
@@ -113,7 +114,7 @@
     "SO HOCH BIN ICH!"
    ],
    "gefuehl": 0.95,
-   "start": 16.12
+   "start": 11.943
   },
   {
    "id": "o2",
@@ -125,7 +126,7 @@
     "NEBEN DIR."
    ],
    "gefuehl": 0.4,
-   "start": 19.17
+   "start": 14.093
   },
   {
    "id": "k5",
@@ -137,7 +138,7 @@
     "NOCH HÖHER!"
    ],
    "gefuehl": 0.8,
-   "start": 21.62
+   "start": 16.181
   },
   {
    "id": "o3",
@@ -149,7 +150,7 @@
     "BIS DREI."
    ],
    "gefuehl": 0.5,
-   "start": 23.54
+   "start": 17.721
   },
   {
    "id": "c3",
@@ -161,7 +162,7 @@
     "GLEICH VIER!"
    ],
    "gefuehl": 0.8,
-   "start": 25.88,
+   "start": 19.532,
    "tonhoehe": 1.26
   },
   {
@@ -174,7 +175,7 @@
     "DANN RUTSCHE ICH JETZT!"
    ],
    "gefuehl": 0.95,
-   "start": 27.85
+   "start": 20.566
   },
   {
    "id": "k7",
@@ -185,7 +186,7 @@
     "ICH LEBE NOCH!"
    ],
    "gefuehl": 1.0,
-   "start": 33.12
+   "start": 25.327
   },
   {
    "id": "c4",
@@ -196,7 +197,7 @@
     "JETZT BIN ICH DRAN."
    ],
    "gefuehl": 0.6,
-   "start": 34.3,
+   "start": 26.379,
    "tonhoehe": 1.26
   },
   {
@@ -209,7 +210,7 @@
     "DA IST EIN ADLER."
    ],
    "gefuehl": 0.5,
-   "start": 38.23,
+   "start": 29.728,
    "tonhoehe": 1.26
   },
   {
@@ -221,7 +222,7 @@
     "SAG ICH DOCH!"
    ],
    "gefuehl": 0.95,
-   "start": 40.55
+   "start": 32.233
   }
  ]
 }

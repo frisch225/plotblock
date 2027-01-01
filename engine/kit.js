@@ -163,7 +163,7 @@ function caption(t) {
   const k = E.back(clamp((t - c.t0) / .13)); let fs = 124; og.font = `${fs}px Lil`; const mw = og.measureText(c.text).width; if (mw > 900) fs *= 900 / mw;
   og.save(); og.translate(W / 2, 1405); og.scale(mix(.7, 1, k), mix(.7, 1, k)); og.rotate(-.02);
   og.font = `${fs}px Lil`; og.textAlign = 'center'; og.textBaseline = 'middle'; og.lineJoin = 'round';
-  og.lineWidth = 30; og.strokeStyle = '#1b1230'; og.strokeText(c.text, 0, 8); og.fillStyle = { o: '#ffd23f', p: '#8dff6b' }[c.who] || '#ffffff'; og.fillText(c.text, 0, 0); og.restore();
+  og.lineWidth = 30; og.strokeStyle = '#1b1230'; og.strokeText(c.text, 0, 8); og.fillStyle = { o: '#ffd23f', p: '#8dff6b', c: '#ff9ad5' }[c.who] || '#ffffff'; og.fillText(c.text, 0, 0); og.restore();
 }
 // start(pose): pose(t, T) sets the whole picture for scene time t (T = real time, for mouths).
 // blitz: scene times at which the picture flashes white for a moment.

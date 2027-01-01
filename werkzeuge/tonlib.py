@@ -80,6 +80,14 @@ def schrei(t0,d=1.08):
     t=T(d); f=560-230*(t/d)+16*np.sin(2*np.pi*8*t); src=2*np.mod(np.cumsum(f)/SR,1)-1+.12*noise(d)
     a=1.0*bp(src,820,1180)+.8*bp(src,1250,1750)+.35*bp(src,2700,3400)+.25*lp(src,700); a=fade(np.tanh(a*2.2)*(1-.75*(t/d)**1.5),.03,.12)
     a*=.15/np.sqrt((a**2).mean()); s=W(t0); _add('vo',a,s,1.); _add('vo',lp(a,1500),s+.11,.35)
+def abstand(db=9):
+    """Vor mischen() aufrufen: senkt Musik und Geraeusche unter jeder Zeile so weit ab, dass die Stimme mindestens db lauter ist."""
+    vo,bg=st['vo']*1.2,st['mus']*.45*.78+st['fx']*.72; g=np.ones(st['N']); r=lambda q: np.sqrt((q**2).mean())+1e-9
+    for z in st['fo']['zeilen']:
+        if z.get('schrei'): continue
+        i=int(_start(z)*SR); j=min(st['N'],i+int(sf.info(f"{st['d']}/aufnahmen/{z['id']}.wav").duration*SR)); a=20*np.log10(r(vo[i:j])/r(bg[i:j]))
+        if a<db: g[i:j]=10**((a-db)/20); print(z['id'],f'{a:.1f} dB, Hintergrund abgesenkt',flush=True)
+    k=int(.06*SR); g=np.convolve(np.pad(g,k,'edge'),np.ones(2*k+1)/(2*k+1),'valid'); st['mus']*=g; st['fx']*=g
 def mischen():
     """Musik wird leiser, sobald gesprochen wird. Schreibt mix.wav (ca. -15 LUFS)."""
     vo,mus,fx=st['vo'],st['mus'],st['fx']
