@@ -495,9 +495,10 @@
    "laenge_s": 33.1,
    "einstieg": "Kubi hängt kopfüber neben dem Schnarchenden, ein Satz nennt Wunsch und Hindernis, bei 3,3 s kracht alles herunter",
    "wendung": "Großer Lärm weckt ihn nicht, der kleinste schon. Danach wird Kubi vom langweiligen Programm gepackt und sagt selbst den Satz des Alten. Die kaputte Lampe vom Anfang löst den Stromausfall aus. Keine Endlosschleife",
-   "youtube_id": "",
+   "youtube_id": "7kmn1y1_nAE",
    "zahlen": {},
-   "technik": "Nur 4 gesprochene Zeilen, Schnarchen sn(t) gibt den Takt für Bild, Blase und Ton (P = 1,65 s). Miniatur-Unschärfe (TS) und leuchtende Augen im Dunkeln (DU, augen()) in nach(). Fernseher mit drei Programmen (programm()), Rückwand als Gruppe RUECK zum Ausblenden für Blicke nach vorn. Rendern 13 Minuten"
+   "technik": "Nur 4 gesprochene Zeilen, Schnarchen sn(t) gibt den Takt für Bild, Blase und Ton (P = 1,65 s). Miniatur-Unschärfe (TS) und leuchtende Augen im Dunkeln (DU, augen()) in nach(). Fernseher mit drei Programmen (programm()), Rückwand als Gruppe RUECK zum Ausblenden für Blicke nach vorn. Rendern 13 Minuten",
+   "hinweis": "Seit 01.01.2027 03:10 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1OlAYCpj-hs00F3zKYZkKU_jz6AxZOG9r). Nicht noch einmal hochladen."
   }
  ],
  "ideen": [
@@ -537,7 +538,9 @@
   "AUSWERTUNG (31.12., 05:45): Verlaufskurve von „Ich entschuldige mich niemals“ (wenige Aufrufe ausgewertet, Hinweis): bei 7 s noch 65 %, Hälfte 51 %, Ende 46 %. Das ist der beste Schluss aller Folgen: eine Forderung („Entschuldige dich!“), die sofort verständlich ist, danach kaum Verlust. 41 % wischen nicht sofort weg, das ist eher wenig.",
   "TECHNIK (31.12., Folge 21): stimmen.py lief zweimal in die Speichergrenze (8 GB) und brach nach rund 9 Zeilen ab: in Bloecken von 5 Zeilen sprechen, dabei nichts anderes rendern. Tempo 1.1 macht kurze Saetze unverstaendlich, 1.0 nehmen. Vor dem Rendern Stimme gegen Geraeusche messen (mindestens 6 dB), sonst gehen Pointen unter. Koepfe sind 1,28 breit: Kamera im Hochformat mindestens 4,5 entfernt.",
   "UPLOAD (31.12., 06:20): Vierter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 21). Vorrat an privaten Videos: 3 (Folgen 19, 20 und 21). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive. 7 Minuten nach dem Upload fehlte das Video noch in der Kanal-Liste (playlistItems), die Video-ID steht aber im Workflow-Lauf.",
-  "AUSWERTUNG (01.01., 02:50, Hinweise): „Ich sollte nur die Blumen gießen“ (Sprachnachrichten) nach 10 Stunden 818 Aufrufe, „Alle Tüten“ (Tierdoku) nach 34 Stunden nur 396. Neue Kurven: Trampeln 69 % bei 7 s, 57 % zur Hälfte, 28 % am Ende; Parkplatz 60, 42 und 35 %. Trampeln hält vorn am besten von allen und verliert in der zweiten Hälfte nach der Auflösung stetig. Parkplatz verliert vorn und hält danach fast alle. Entschuldigung liegt mit mehr ausgewerteten Aufrufen (1395) bei 86 statt 101 %. Vorrat an privaten Videos vor Folge 22: 2 (Folgen 20 und 21)."
+  "AUSWERTUNG (01.01., 02:50, Hinweise): „Ich sollte nur die Blumen gießen“ (Sprachnachrichten) nach 10 Stunden 818 Aufrufe, „Alle Tüten“ (Tierdoku) nach 34 Stunden nur 396. Neue Kurven: Trampeln 69 % bei 7 s, 57 % zur Hälfte, 28 % am Ende; Parkplatz 60, 42 und 35 %. Trampeln hält vorn am besten von allen und verliert in der zweiten Hälfte nach der Auflösung stetig. Parkplatz verliert vorn und hält danach fast alle. Entschuldigung liegt mit mehr ausgewerteten Aufrufen (1395) bei 86 statt 101 %. Vorrat an privaten Videos vor Folge 22: 2 (Folgen 20 und 21).",
+  "UPLOAD (01.01., 03:12): Fünfter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 22). Vorrat an privaten Videos: 3 (Folgen 20, 21 und 22). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive.",
+  "TECHNIK (01.01., Folge 22): Die fertige Datei hatte nach loudnorm Spitzen über 0 dB. Zum Schluss mit alimiter (limit 0.79) nur den Ton neu kodieren, das Bild kopieren. Figuren im Nachtlicht: Fernsehlicht nicht grün wählen, sonst wirkt die Haut krank."
  ],
  "andere_videos": [
   {
