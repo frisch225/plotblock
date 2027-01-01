@@ -1,0 +1,12 @@
+{
+ "nr": 22,
+ "titel": "Er darf nicht aufwachen",
+ "beschreibung": "Kubi braucht nur die Fernbedienung. Leider hält sie jemand fest, der gerade schnarcht.\n\n#shorts #comedy #animation",
+ "szenen": [0,3.3,4.7,6.3,8.1,10.7,13.3,15.5,18,21,23.5,26.5,29.5,32],
+ "zeilen": [
+  {"id":"k1","wer":"k","stimme":"k","text":"Ich brauche nur die Fernbedienung, aber er darf nicht aufwachen!","untertitel":["ICH BRAUCHE NUR","DIE FERNBEDIENUNG,","ABER ER DARF NICHT","AUFWACHEN!"],"gefuehl":0.6,"start":0.05},
+  {"id":"o1","wer":"o","stimme":"o","text":"Das hab ich geguckt!","untertitel":["DAS HAB ICH","GEGUCKT!"],"gefuehl":1.0,"start":16.4,"pruef":"Das habe ich geguckt!"},
+  {"id":"f1","wer":"f","stimme":"o","text":"Und das war unser Film. Gute Nacht!","untertitel":["UND DAS WAR","UNSER FILM.","GUTE NACHT!"],"gefuehl":0.5,"start":24.2,"tonhoehe":1.06},
+  {"id":"k2","wer":"k","stimme":"k","text":"Das hab ich geguckt!","untertitel":["DAS HAB ICH","GEGUCKT!"],"gefuehl":1.0,"start":30.2,"pruef":"Das habe ich geguckt!"}
+ ]
+}
