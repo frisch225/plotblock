@@ -1,0 +1,211 @@
+{
+ "nr": 24,
+ "titel": "Es war nur eine Schraube übrig",
+ "beschreibung": "Kubi hat das Riesenrad aufgebaut. Ganz ohne Anleitung.\n\n#shorts #comedy #animation",
+ "szenen": [
+  0.0,
+  1.8667,
+  3.7333,
+  5.5667,
+  7.5667,
+  9.4667,
+  11.3333,
+  12.0333,
+  14.6,
+  16.5333,
+  18.4667,
+  20.5667,
+  22.6,
+  24.7,
+  25.6,
+  27.5333,
+  29.4667,
+  32.2,
+  34.5,
+  38.1333
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Das Riesenrad rollt weg, und ich bin nicht schuld!",
+   "untertitel": [
+    "DAS RIESENRAD ROLLT WEG,",
+    "UND ICH BIN NICHT SCHULD!"
+   ],
+   "gefuehl": 0.95,
+   "start": 0.05
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Aber da war eine Schraube übrig!",
+   "untertitel": [
+    "ABER DA WAR EINE",
+    "SCHRAUBE ÜBRIG!"
+   ],
+   "gefuehl": 0.8,
+   "start": 1.91
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Nur eine! Die ist bestimmt nur Deko!",
+   "untertitel": [
+    "NUR EINE!",
+    "DIE IST BESTIMMT",
+    "NUR DEKO!"
+   ],
+   "gefuehl": 0.9,
+   "start": 3.76
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Da fällt gerade eine Gondel ab!",
+   "untertitel": [
+    "DA FÄLLT GERADE",
+    "EINE GONDEL AB!"
+   ],
+   "gefuehl": 0.8,
+   "start": 5.71
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Die war auch nur Deko!",
+   "untertitel": [
+    "DIE WAR AUCH",
+    "NUR DEKO!"
+   ],
+   "gefuehl": 0.9,
+   "start": 7.61
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Da vorne steht ein Haus!",
+   "untertitel": [
+    "DA VORNE",
+    "STEHT EIN HAUS!"
+   ],
+   "gefuehl": 0.9,
+   "start": 9.51
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Jetzt nicht mehr!",
+   "untertitel": [
+    "JETZT NICHT MEHR!"
+   ],
+   "gefuehl": 0.8,
+   "start": 12.66
+  },
+  {
+   "id": "p1",
+   "wer": "p",
+   "stimme": "o",
+   "text": "Halten Sie sofort das Riesenrad an!",
+   "untertitel": [
+    "HALTEN SIE SOFORT",
+    "DAS RIESENRAD AN!"
+   ],
+   "gefuehl": 0.8,
+   "tonhoehe": 0.9,
+   "start": 14.71
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Geht nicht! Ich habe Vorfahrt!",
+   "untertitel": [
+    "GEHT NICHT!",
+    "ICH HABE VORFAHRT!"
+   ],
+   "gefuehl": 0.95,
+   "start": 16.59
+  },
+  {
+   "id": "o4",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Gib mir sofort die Schraube.",
+   "untertitel": [
+    "GIB MIR SOFORT",
+    "DIE SCHRAUBE."
+   ],
+   "gefuehl": 0.5,
+   "start": 20.69
+  },
+  {
+   "id": "o5",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Moment. Die ist ja von meinem Stuhl.",
+   "untertitel": [
+    "MOMENT.",
+    "DIE IST JA VON",
+    "MEINEM STUHL."
+   ],
+   "gefuehl": 0.5,
+   "start": 22.84
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Siehst du? Ich bin unschuldig!",
+   "untertitel": [
+    "SIEHST DU?",
+    "ICH BIN UNSCHULDIG!"
+   ],
+   "gefuehl": 0.95,
+   "start": 25.64
+  },
+  {
+   "id": "o6",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Und warum rollt dann das Riesenrad?",
+   "untertitel": [
+    "UND WARUM ROLLT",
+    "DANN DAS RIESENRAD?"
+   ],
+   "gefuehl": 0.6,
+   "start": 27.59
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Vielleicht wegen denen hier.",
+   "untertitel": [
+    "VIELLEICHT",
+    "WEGEN DENEN HIER."
+   ],
+   "gefuehl": 0.5,
+   "start": 30.14
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Bestimmt alles nur Deko.",
+   "untertitel": [
+    "BESTIMMT ALLES",
+    "NUR DEKO."
+   ],
+   "gefuehl": 0.5,
+   "start": 35.24
+  }
+ ]
+}
