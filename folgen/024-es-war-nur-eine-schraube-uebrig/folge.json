@@ -4,34 +4,34 @@
  "beschreibung": "Kubi hat das Riesenrad aufgebaut. Ganz ohne Anleitung.\n\n#shorts #comedy #animation",
  "szenen": [
   0.0,
-  1.8667,
-  3.7333,
-  5.5667,
-  7.5667,
-  9.4667,
-  11.3333,
-  12.0333,
-  14.6,
-  16.5333,
-  18.4667,
-  20.5667,
-  22.6,
-  24.7,
-  25.6,
-  27.5333,
-  29.4667,
-  32.2,
-  34.5,
-  38.1333
+  2.7333,
+  4.2333,
+  6.4667,
+  8.4,
+  9.5,
+  10.9333,
+  11.6,
+  13.1333,
+  15.7667,
+  17.3667,
+  19.2333,
+  20.6333,
+  22.7333,
+  23.6333,
+  25.6667,
+  27.6,
+  29.7667,
+  31.8,
+  34.9667
  ],
  "zeilen": [
   {
    "id": "k1",
    "wer": "k",
    "stimme": "k",
-   "text": "Das Riesenrad rollt weg, und ich bin nicht schuld!",
+   "text": "Das Riesenrad haut ab, und ich bin nicht schuld!",
    "untertitel": [
-    "DAS RIESENRAD ROLLT WEG,",
+    "DAS RIESENRAD HAUT AB,",
     "UND ICH BIN NICHT SCHULD!"
    ],
    "gefuehl": 0.95,
@@ -41,26 +41,25 @@
    "id": "o1",
    "wer": "o",
    "stimme": "o",
-   "text": "Aber da war eine Schraube übrig!",
+   "text": "Aber eine Schraube war noch übrig!",
    "untertitel": [
-    "ABER DA WAR EINE",
-    "SCHRAUBE ÜBRIG!"
+    "ABER EINE SCHRAUBE",
+    "WAR NOCH ÜBRIG!"
    ],
    "gefuehl": 0.8,
-   "start": 1.91
+   "start": 2.777
   },
   {
    "id": "k2",
    "wer": "k",
    "stimme": "k",
-   "text": "Nur eine! Die ist bestimmt nur Deko!",
+   "text": "Nur eine! Und die ist nur Deko!",
    "untertitel": [
     "NUR EINE!",
-    "DIE IST BESTIMMT",
-    "NUR DEKO!"
+    "UND DIE IST NUR DEKO!"
    ],
    "gefuehl": 0.9,
-   "start": 3.76
+   "start": 4.266
   },
   {
    "id": "o2",
@@ -72,7 +71,7 @@
     "EINE GONDEL AB!"
    ],
    "gefuehl": 0.8,
-   "start": 5.71
+   "start": 6.611
   },
   {
    "id": "k3",
@@ -84,7 +83,7 @@
     "NUR DEKO!"
    ],
    "gefuehl": 0.9,
-   "start": 7.61
+   "start": 8.448
   },
   {
    "id": "o3",
@@ -96,7 +95,7 @@
     "STEHT EIN HAUS!"
    ],
    "gefuehl": 0.9,
-   "start": 9.51
+   "start": 9.537
   },
   {
    "id": "k4",
@@ -107,7 +106,7 @@
     "JETZT NICHT MEHR!"
    ],
    "gefuehl": 0.8,
-   "start": 12.66
+   "start": 12.043
   },
   {
    "id": "p1",
@@ -120,7 +119,7 @@
    ],
    "gefuehl": 0.8,
    "tonhoehe": 0.9,
-   "start": 14.71
+   "start": 13.221
   },
   {
    "id": "k5",
@@ -132,7 +131,7 @@
     "ICH HABE VORFAHRT!"
    ],
    "gefuehl": 0.95,
-   "start": 16.59
+   "start": 15.801
   },
   {
    "id": "o4",
@@ -144,7 +143,7 @@
     "DIE SCHRAUBE."
    ],
    "gefuehl": 0.5,
-   "start": 20.69
+   "start": 19.343
   },
   {
    "id": "o5",
@@ -157,7 +156,7 @@
     "MEINEM STUHL."
    ],
    "gefuehl": 0.5,
-   "start": 22.84
+   "start": 20.882
   },
   {
    "id": "k6",
@@ -169,7 +168,7 @@
     "ICH BIN UNSCHULDIG!"
    ],
    "gefuehl": 0.95,
-   "start": 25.64
+   "start": 23.7
   },
   {
    "id": "o6",
@@ -181,7 +180,7 @@
     "DANN DAS RIESENRAD?"
    ],
    "gefuehl": 0.6,
-   "start": 27.59
+   "start": 25.712
   },
   {
    "id": "k7",
@@ -193,7 +192,7 @@
     "WEGEN DENEN HIER."
    ],
    "gefuehl": 0.5,
-   "start": 30.14
+   "start": 28.299
   },
   {
    "id": "k8",
@@ -205,7 +204,7 @@
     "NUR DEKO."
    ],
    "gefuehl": 0.5,
-   "start": 35.24
+   "start": 32.566
   }
  ]
 }
