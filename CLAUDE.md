@@ -28,7 +28,7 @@ YouTube-Kanal **Plotblock** (@plotblock2, Kanal-ID `UCe39o76UHxecEVNOguamzlg`). 
 8. Nach ein paar Minuten auf dem Kanal nachsehen, `youtube_id` in `folgen.json` eintragen, pushen. In `videos/` nur die letzten 3 Folgen behalten.
 
 ## Was bei den Zuschauern ankommt (Auswertung vom 28.12.2026)
-Verlaufskurven gibt es für 10 Folgen, Aufrufe für 11. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
+Verlaufskurven gibt es für 11 Folgen, Aufrufe für 14. Das sind Hinweise, keine Beweise. Bei jeder neuen Kurve prüfen und berichtigen.
 
 | Folge | Aufrufe | im Schnitt gesehen | noch dabei bei 7 s / Hälfte / Ende |
 |---|---|---|---|
@@ -41,11 +41,13 @@ Verlaufskurven gibt es für 10 Folgen, Aufrufe für 11. Das sind Hinweise, keine
 | Der rote Knopf | 1929 | 79 % | 65 % / 49 % / 34 % |
 | In meinem Kühlschrank wohnt jemand | 1199 | 71 % | 60 % / 41 % / 32 % |
 | An meiner Angel hängt etwas Riesiges | 1166 | 68 % | 61 % / 45 % / 31 % |
+| Alle Tüten auf einmal (02.01., nur 82 Aufrufe ausgewertet) | 423 | 48 % | 48 % / 29 % / 16 % |
 | Mein Spiegelbild ist weg | 1487 | 62 % | 57 % / 41 % / 20 % |
 
 - **Ein klarer Konflikt schlägt ein Rätsel.** Oma (jemand verfolgt mich) und Knopf (nicht drücken) versteht man sofort. Beim Spiegelbild muss man mitdenken und lesen, dort springen die meisten ab. Regel: Wer will was, und was steht im Weg, muss nach 3 Sekunden ohne Nachdenken klar sein.
 - **Sekunde 4 bis 9 ist die Klippe.** Nach dem Einstieg verlieren hier fast alle Folgen am steilsten: Spiegelbild 35 % (4,4 bis 6,8 s), Knopf 20 % (4,4 bis 6,3 s), Oma 18 % (6,9 bis 9 s). Bei Spiegelbild (2,0 bis 4,8 s) und Knopf (5,2 bis 6,8 s) spricht um diese Stelle niemand. Regel: Zwischen Sekunde 3 und 9 keine Sprechpause über 0,5 s, und genau dort kommt die erste große Verschärfung.
 - **Schlagabtausch hält besser als eine Ankündigung (28.12., Hinweis).** Das Navi hält zwischen 4 und 9 Sekunden am besten (nur rund 14 % springen ab): Dort kommt Befehl, sofort Widerspruch. Der Kühlschrank verliert zwischen 4,2 und 7,8 s rund 36 %: Dort kündigt Kubi nur seinen Plan an („Heute Nacht schnappe ich ihn mir“) und danach spricht bis Sekunde 10 niemand. Regel: In dieser Zeit keine Pläne ankündigen, sondern Gegenwehr zeigen.
+- **Ein ruhiger Sprecher ohne Widerspruch hält nicht (02.01., Hinweis).** „Alle Tüten“ (Tierdoku) verliert zwischen 4,2 und 7,7 s fast die Hälfte, nur 25 % wischen nicht sofort weg: bisher der schwächste Wert. Eine Tierdoku nur wiederholen, wenn vorn ein Unfall oder Streit passiert.
 - **Nichts Wichtiges nur als Schrift im Bild zeigen.** Was man für die Geschichte braucht, wird auch gesagt oder gespielt.
 - **Der Einstieg entscheidet über die Hälfte.** Rund die Hälfte wischt sofort weiter. Am besten hielt der Panik-Einstieg vom Spiegelbild (58 % blieben, Oma 52 %, Knopf 49 %, Kühlschrank 46 %, Navi 44 %, Angel 38 %). Ideal: Panik-Einstieg plus einfacher Konflikt.
 - **Bei verständlichen Folgen bleibt, wer die Hälfte schafft.** Oma verliert danach nur noch wenig (47 auf 39 %), Knopf etwas mehr (49 auf 34 %), das Spiegelbild halbiert sich (41 auf 20 %). Bloßes Kürzen hilft also weniger als ein stärkerer Anfang. 25 bis 33 Sekunden vorerst beibehalten.
@@ -61,7 +63,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 
 | Erzählform | Kurz |
 |---|---|
-| Streit zu zweit | zwei Figuren, Schlagabtausch (Folgen 1 bis 16, bis auf 7 und 11) |
+| Streit zu zweit | zwei Figuren, Schlagabtausch (Folgen 1 bis 16, bis auf 7 und 11, dann Folge 24) |
 | Erzähler lügt | Kubi erzählt ruhig, die Bilder zeigen das Gegenteil (Folge 17) |
 | Fast ohne Worte | höchstens 3 gesprochene Sätze, alles über Bewegung, Geräusche, Musik (Folge 22) |
 | Nachrichtensendung | Studio und Reporter vor Ort, im Hintergrund geht alles schief (Folge 20) |
@@ -72,7 +74,7 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 
 | Kamera | Look |
 |---|---|
-| Verfolgung, läuft mit | Klötzchen (`engine/kit.js`) |
+| Verfolgung, läuft mit (Vorbild Folge 24, fährt in der Gondel mit) | Klötzchen (`engine/kit.js`) |
 | durch Kubis Augen (Vorbild Folge 23) | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
 | von oben, Miniatur (Vorbild Folge 22) | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
 | Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |

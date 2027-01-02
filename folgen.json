@@ -542,10 +542,11 @@
    ],
    "einstieg": "Kubi in Panik in der Gondel, dann walzt das Rad durchs Kirmestor. Erster Satz nennt Lage und Sturheit",
    "wendung": "Das Beweisstück gehört nicht zum Rad, Kubi bekommt recht und ist trotzdem schuld. Keine Endlosschleife, kein Rollentausch",
-   "youtube_id": "",
+   "youtube_id": "eaX83TpPq4Q",
    "zahlen": {},
    "laenge_s": 35.0,
-   "technik": "Riesenrad in szene.js: rad(x, y, phi) setzt Nabe und Drehung, Gondeln haengen senkrecht, gp() und gcam() rechnen in Koordinaten von Gondel 0. hang(x) setzt das Rad auf den Huegel. Haus aus 40 Teilen (hausTeile(u)) und Einsturz mit fliegt() sind wiederverwendbar, ebenso Abendhimmel, Strasse, haus(), Polizeiauto, Leute (rennt()). Kirmesorgel walzer() in ton.py. Rendern rund 5 Minuten."
+   "technik": "Riesenrad in szene.js: rad(x, y, phi) setzt Nabe und Drehung, Gondeln haengen senkrecht, gp() und gcam() rechnen in Koordinaten von Gondel 0. hang(x) setzt das Rad auf den Huegel. Haus aus 40 Teilen (hausTeile(u)) und Einsturz mit fliegt() sind wiederverwendbar, ebenso Abendhimmel, Strasse, haus(), Polizeiauto, Leute (rennt()). Kirmesorgel walzer() in ton.py. Rendern rund 5 Minuten.",
+   "hinweis": "Seit 02.01.2027 03:10 privat auf YouTube, vom Drive-Workflow hochgeladen (Drive-Datei 1ve-bSngKRwALQv_xaCdRuDJKj1tMY5Jf). Nicht noch einmal hochladen."
   }
  ],
  "ideen": [
@@ -595,7 +596,8 @@
   "TECHNIK (01.01., Folge 23): Gemurmel nach kurzen Sätzen wieder bei 4 von 16 Zeilen, stimmen.py lehnt zu lange Aufnahmen jetzt strenger ab. straffen.py und atempo verschlucken leise Anlaute („Rutsche“, „Vorhin“): danach erneut mit Spracherkennung prüfen. „Rutsche“ versteht die Spracherkennung in der ersten Zeile nicht sicher, der Untertitel hilft.",
   "UPLOAD (01.01., 06:04): Sechster nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 23). Vorrat an privaten Videos: 4 (Folgen 20, 21, 22 und 23). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive.",
   "AUSWERTUNG (02.01., 02:45, Hinweise): „Ich habe Sonne vorhergesagt“ (Nachrichtensendung, Papier) nach 10 Stunden 917 Aufrufe, „Blumen gießen“ 941, „Alle Tüten“ (Tierdoku) 423. Erste Kurve von den Tüten (nur 82 ausgewertete Aufrufe): bei 7 s nur 48 %, Hälfte 29 %, Ende 16 %, im Schnitt 48 % gesehen, nur 25 % wischen nicht weg. Das ist der schwächste Wert aller Folgen. Steilster Abfall zwischen 4,2 und 7,7 s: ruhiger Sprecher, kein Widerspruch. Museum steigt auf 91 % im Schnitt. Für Blumen und Sonne liegt noch keine Kurve vor. Vorrat an privaten Videos vor Folge 24: 3 (Folgen 21, 22 und 23).",
-  "TECHNIK (02.01., Folge 24): „rollt weg“ sprach die Stimme als „holt weg“, mit „haut ab“ klappte es. Nach kurzen Sätzen wieder Gemurmel (k6, k8, o4), von Hand abgeschnitten. Hugging Face drosselte kurz (99 s). Zum Schluss die Spracherkennung über den fertigen Mix laufen lassen: zeigt, ob Musik Sätze verdeckt."
+  "TECHNIK (02.01., Folge 24): „rollt weg“ sprach die Stimme als „holt weg“, mit „haut ab“ klappte es. Nach kurzen Sätzen wieder Gemurmel (k6, k8, o4), von Hand abgeschnitten. Hugging Face drosselte kurz (99 s). Zum Schluss die Spracherkennung über den fertigen Mix laufen lassen: zeigt, ob Musik Sätze verdeckt.",
+  "UPLOAD (02.01., 03:10): Siebter nächtlicher Workflow-Upload in Folge, der sofort klappte (Folge 24). Vorrat an privaten Videos: 4 (Folgen 21, 22, 23 und 24). Folgen 13, 14, 15 und 16 liegen weiter nur in Drive."
  ],
  "andere_videos": [
   {
