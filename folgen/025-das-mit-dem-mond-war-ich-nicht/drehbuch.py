@@ -5,19 +5,19 @@ Z=[ # id, wer, text, gefuehl, tonhoehe, pause danach
  ('k1','k','Der Mond ist abgestürzt, und ich war es nicht!',.95,1,.06),
  ('o1','o','Du hast noch das Seil in der Hand!',.8,1,.06),
  ('k2','k','Das ist gar nicht mein Seil!',.9,1,.08),
- ('m1','m','Du hast mich vom Himmel gezogen!',.8,.86,.22),
- ('e1','e','Fünf Minuten vorher.',.4,.94,.3),
+ ('m1','m','Du hast mich vom Himmel gezogen!',.8,.86,.15),
+ ('e1','e','Fünf Minuten vorher.',.4,.94,.2),
  ('k3','k','Geh endlich aus, du blöde Lampe!',.95,1,.06),
  ('o2','o','Das ist der Mond! Der hat keinen Schalter!',.85,1,.08),
- ('k4','k','Dann ziehe ich eben den Stecker!',.9,1,.75),
- ('e2','e','Eine Stunde vorher.',.4,.94,.3),
+ ('k4','k','Dann ziehe ich eben den Stecker!',.9,1,.68),
+ ('e2','e','Eine Stunde vorher.',.4,.94,.2),
  ('k5','k','Mach das Licht aus! Ich will schlafen!',.95,1,.06),
  ('o3','o','Mach doch einfach den Vorhang zu!',.8,1,.06),
  ('k6','k','Niemals! Der Mond hat angefangen!',.95,1,.3),
- ('e3','e','Ganz am Anfang.',.4,.94,.4),
+ ('e3','e','Ganz am Anfang.',.4,.94,.3),
  ('k7','k','Hilfe, ist das dunkel! Kann bitte jemand Licht anmachen?',.8,1,.3),
  ('m2','m','Aber natürlich, mein Freund.',.6,.86,.3),
- ('k8','k','Danke! Du bist der Beste!',.8,1,.55),
+ ('k8','k','Danke! Du bist der Beste!',.8,1,.48),
  ('k9','k','Jetzt ist es ja schon wieder dunkel!',.8,1,.35),
  ('m3','m','Dann steck doch den Stecker wieder rein!',.8,.86,.2),
 ]
@@ -28,4 +28,4 @@ for i,w,tx,g,h,p in Z:
     z=dict(id=i,wer=w,stimme=ST[w],text=tx,markup=f'[{w} {tx}]',gefuehl=g,pause=p)
     if h!=1: z['tonhoehe']=h
     zs.append(z)
-json.dump(dict(nr=25,titel='Das mit dem Mond war ich nicht',beschreibung='Der Mond liegt im Garten. Kubi hat eine Erklärung. Und ein Seil.\n\n#shorts #comedy #animation',farben=True,nachlauf=1.0,schnitte=SCH,zeilen=zs),open(d+'/folge.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(nr=25,titel='Das mit dem Mond war ich nicht',beschreibung='Der Mond liegt im Garten. Kubi hat eine Erklärung. Und ein Seil.\n\n#shorts #comedy #animation',farben=True,nachlauf=.8,schnitte=SCH,zeilen=zs),open(d+'/folge.json','w'),ensure_ascii=False,indent=1)

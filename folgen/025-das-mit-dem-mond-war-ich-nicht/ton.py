@@ -82,4 +82,6 @@ for z in st['fo']['zeilen']:
 for r,(x0,x1) in dict(R1=('A','A4'),R2=('B','B3'),R3=('C','C3')).items():
     i,j=int(P[x0]*SR),int(Q[x1]*SR); q=(st['vo'][i:j]+.5*st['fx'][i:j])[::-1]; L=Q[r]-P[r]; y=bp(resample(q,int(SR*L)),350,7000); fx(fade(y/np.abs(y).max(),.02,.05),P[r],.30)
     fx(fade(sweep(500,2600,L,1.5)*(.5+.5*np.sin(2*np.pi*27*T(L))),.03,.05),P[r],.055); fx(thud(110,.15,.9),P[r],.6); fx(thud(90,.18,.9),Q[r]-.05,.6)
-abstand(10); mischen()
+abstand(10)
+fx(thud(46,.9,.8),AUF,1.0); fx(krach(.45),AUF,.35)   # Aufschlag bleibt trotz Absenkung spuerbar
+mischen()

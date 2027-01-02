@@ -3,7 +3,7 @@
  "titel": "Das mit dem Mond war ich nicht",
  "beschreibung": "Der Mond liegt im Garten. Kubi hat eine Erklärung. Und ein Seil.\n\n#shorts #comedy #animation",
  "farben": true,
- "nachlauf": 1.0,
+ "nachlauf": 0.8,
  "schnitte": [
   [
    "A",
@@ -113,7 +113,7 @@
    "text": "Du hast mich vom Himmel gezogen!",
    "markup": "[m Du hast mich vom Himmel gezogen!]",
    "gefuehl": 0.8,
-   "pause": 0.22,
+   "pause": 0.15,
    "tonhoehe": 0.86
   },
   {
@@ -123,7 +123,7 @@
    "text": "Fünf Minuten vorher.",
    "markup": "[e Fünf Minuten vorher.]",
    "gefuehl": 0.4,
-   "pause": 0.3,
+   "pause": 0.2,
    "tonhoehe": 0.94
   },
   {
@@ -151,7 +151,7 @@
    "text": "Dann ziehe ich eben den Stecker!",
    "markup": "[k Dann ziehe ich eben den Stecker!]",
    "gefuehl": 0.9,
-   "pause": 0.75
+   "pause": 0.68
   },
   {
    "id": "e2",
@@ -160,7 +160,7 @@
    "text": "Eine Stunde vorher.",
    "markup": "[e Eine Stunde vorher.]",
    "gefuehl": 0.4,
-   "pause": 0.3,
+   "pause": 0.2,
    "tonhoehe": 0.94
   },
   {
@@ -197,7 +197,7 @@
    "text": "Ganz am Anfang.",
    "markup": "[e Ganz am Anfang.]",
    "gefuehl": 0.4,
-   "pause": 0.4,
+   "pause": 0.3,
    "tonhoehe": 0.94
   },
   {
@@ -226,7 +226,7 @@
    "text": "Danke! Du bist der Beste!",
    "markup": "[k Danke! Du bist der Beste!]",
    "gefuehl": 0.8,
-   "pause": 0.55
+   "pause": 0.48
   },
   {
    "id": "k9",
