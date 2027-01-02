@@ -71,11 +71,13 @@ Louis fand, dass Gespräche und Animationen in jedem Video gleich sind. Deshalb 
 | Tierdoku | ruhiger Sprecher beschreibt Kubi wie ein wildes Tier |
 | Verhör | Aussagen und Rückblenden widersprechen sich (Folge 21) |
 | Das Bild lügt | man sieht, was Kubi sich einbildet, die anderen sagen die Wahrheit, dann der Schnitt in die Wirklichkeit (Folge 23) |
+| Rückwärts erzählt | Beginn mit der Katastrophe, dann mehrmals zurückgespult bis zur winzigen Ursache (Folge 25, Spulbild in `szene.js`) |
 
 | Kamera | Look |
 |---|---|
 | Verfolgung, läuft mit (Vorbild Folge 24, fährt in der Gondel mit) | Klötzchen (`engine/kit.js`) |
-| durch Kubis Augen (Vorbild Folge 23) | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`) |
+| durch Kubis Augen (Vorbild Folge 23) | Knetfiguren (`engine/knete.js`, Wort-Untertitel mit `werkzeuge/zeitplan_wort.py`, Vorbild Folge 25) |
+| Kran und Gegenschüsse (Vorbild Folge 25) | |
 | von oben, Miniatur (Vorbild Folge 22) | Schwarz-Weiß oder Farbstich, Nacht (Vorbild Folge 21) |
 | Handy- oder Überwachungskamera | Papier-Optik (`engine/papier.js`, Vorbild Folge 20) |
 | eine Einstellung ohne Schnitt | |
