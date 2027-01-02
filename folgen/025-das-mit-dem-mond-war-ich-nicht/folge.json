@@ -1,0 +1,251 @@
+{
+ "nr": 25,
+ "titel": "Das mit dem Mond war ich nicht",
+ "beschreibung": "Der Mond liegt im Garten. Kubi hat eine Erklärung. Und ein Seil.\n\n#shorts #comedy #animation",
+ "farben": true,
+ "nachlauf": 1.0,
+ "schnitte": [
+  [
+   "A",
+   "k1"
+  ],
+  [
+   "A2",
+   "o1-0.03"
+  ],
+  [
+   "A3",
+   "k2-0.03"
+  ],
+  [
+   "A4",
+   "m1-0.03"
+  ],
+  [
+   "R1",
+   "e1-0.15"
+  ],
+  [
+   "B",
+   "k3-0.1"
+  ],
+  [
+   "B2",
+   "o2-0.03"
+  ],
+  [
+   "B3",
+   "k4-0.03"
+  ],
+  [
+   "R2",
+   "e2-0.1"
+  ],
+  [
+   "C",
+   "k5-0.1"
+  ],
+  [
+   "C2",
+   "o3-0.03"
+  ],
+  [
+   "C3",
+   "k6-0.03"
+  ],
+  [
+   "R3",
+   "e3-0.1"
+  ],
+  [
+   "D",
+   "k7-0.2"
+  ],
+  [
+   "D2",
+   "m2-0.12"
+  ],
+  [
+   "D3",
+   "k8-0.03"
+  ],
+  [
+   "E",
+   "k9-0.3"
+  ],
+  [
+   "E2",
+   "m3-0.1"
+  ]
+ ],
+ "zeilen": [
+  {
+   "id": "k1",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Der Mond ist abgestürzt, und ich war es nicht!",
+   "markup": "[k Der Mond ist abgestürzt, und ich war es nicht!]",
+   "gefuehl": 0.95,
+   "pause": 0.06
+  },
+  {
+   "id": "o1",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Du hast noch das Seil in der Hand!",
+   "markup": "[o Du hast noch das Seil in der Hand!]",
+   "gefuehl": 0.8,
+   "pause": 0.06
+  },
+  {
+   "id": "k2",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Das ist gar nicht mein Seil!",
+   "markup": "[k Das ist gar nicht mein Seil!]",
+   "gefuehl": 0.9,
+   "pause": 0.08
+  },
+  {
+   "id": "m1",
+   "wer": "m",
+   "stimme": "k",
+   "text": "Du hast mich vom Himmel gezogen!",
+   "markup": "[m Du hast mich vom Himmel gezogen!]",
+   "gefuehl": 0.8,
+   "pause": 0.22,
+   "tonhoehe": 0.86
+  },
+  {
+   "id": "e1",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Fünf Minuten vorher.",
+   "markup": "[e Fünf Minuten vorher.]",
+   "gefuehl": 0.4,
+   "pause": 0.3,
+   "tonhoehe": 0.94
+  },
+  {
+   "id": "k3",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Geh endlich aus, du blöde Lampe!",
+   "markup": "[k Geh endlich aus, du blöde Lampe!]",
+   "gefuehl": 0.95,
+   "pause": 0.06
+  },
+  {
+   "id": "o2",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Das ist der Mond! Der hat keinen Schalter!",
+   "markup": "[o Das ist der Mond! Der hat keinen Schalter!]",
+   "gefuehl": 0.85,
+   "pause": 0.08
+  },
+  {
+   "id": "k4",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Dann ziehe ich eben den Stecker!",
+   "markup": "[k Dann ziehe ich eben den Stecker!]",
+   "gefuehl": 0.9,
+   "pause": 0.75
+  },
+  {
+   "id": "e2",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Eine Stunde vorher.",
+   "markup": "[e Eine Stunde vorher.]",
+   "gefuehl": 0.4,
+   "pause": 0.3,
+   "tonhoehe": 0.94
+  },
+  {
+   "id": "k5",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Mach das Licht aus! Ich will schlafen!",
+   "markup": "[k Mach das Licht aus! Ich will schlafen!]",
+   "gefuehl": 0.95,
+   "pause": 0.06
+  },
+  {
+   "id": "o3",
+   "wer": "o",
+   "stimme": "o",
+   "text": "Mach doch einfach den Vorhang zu!",
+   "markup": "[o Mach doch einfach den Vorhang zu!]",
+   "gefuehl": 0.8,
+   "pause": 0.06
+  },
+  {
+   "id": "k6",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Niemals! Der Mond hat angefangen!",
+   "markup": "[k Niemals! Der Mond hat angefangen!]",
+   "gefuehl": 0.95,
+   "pause": 0.3
+  },
+  {
+   "id": "e3",
+   "wer": "e",
+   "stimme": "o",
+   "text": "Ganz am Anfang.",
+   "markup": "[e Ganz am Anfang.]",
+   "gefuehl": 0.4,
+   "pause": 0.4,
+   "tonhoehe": 0.94
+  },
+  {
+   "id": "k7",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Hilfe, ist das dunkel! Kann bitte jemand Licht anmachen?",
+   "markup": "[k Hilfe, ist das dunkel! Kann bitte jemand Licht anmachen?]",
+   "gefuehl": 0.8,
+   "pause": 0.3
+  },
+  {
+   "id": "m2",
+   "wer": "m",
+   "stimme": "k",
+   "text": "Aber natürlich, mein Freund.",
+   "markup": "[m Aber natürlich, mein Freund.]",
+   "gefuehl": 0.6,
+   "pause": 0.3,
+   "tonhoehe": 0.86
+  },
+  {
+   "id": "k8",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Danke! Du bist der Beste!",
+   "markup": "[k Danke! Du bist der Beste!]",
+   "gefuehl": 0.8,
+   "pause": 0.55
+  },
+  {
+   "id": "k9",
+   "wer": "k",
+   "stimme": "k",
+   "text": "Jetzt ist es ja schon wieder dunkel!",
+   "markup": "[k Jetzt ist es ja schon wieder dunkel!]",
+   "gefuehl": 0.8,
+   "pause": 0.35
+  },
+  {
+   "id": "m3",
+   "wer": "m",
+   "stimme": "k",
+   "text": "Dann steck doch den Stecker wieder rein!",
+   "markup": "[m Dann steck doch den Stecker wieder rein!]",
+   "gefuehl": 0.8,
+   "pause": 0.2,
+   "tonhoehe": 0.86
+  }
+ ]
+}
